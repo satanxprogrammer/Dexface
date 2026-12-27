@@ -1,18 +1,24 @@
-# Module: hexface.workspace
-# Purpose: Build Hexface components against the installed HexTk development SDK.
-# Created: 2026-12-09
-# Architecture: Application services share the installed SDK across workspace packages.
+# Dexface's active workspace is intentionally independent of the inherited
+# Hexface/HexTk source tree. Legacy components remain available for staged
+# migration, but are not pulled into the default build.
 [workspace]
-members = ["apps/hexface", "hexface-core", "hex-power_management", "hexface-thunar", "hexface-wm", "hexface-display"]
-default-members = ["apps/hexface", "hexface-core", "hex-power_management", "hexface-thunar", "hexface-wm", "hexface-display"]
+members = ["dextk", "dex-shell"]
+default-members = ["dextk", "dex-shell"]
 resolver = "3"
-exclude = ["hexface-wayland", "hextk-wayland"]
 
-[workspace.dependencies]
-hextk = { package = "hex-toolkit", version = "=0.6.0", path = "/usr/lib/x86_64-linux-gnu/hextk" }
+[workspace.package]
+edition = "2024"
+license = "LGPL-2.0-only"
 
 [profile.dev]
 debug = 0
+incremental = false
 
 [profile.dev.package."*"]
 opt-level = 2
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

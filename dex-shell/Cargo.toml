@@ -1,11 +1,9 @@
 [package]
 name = "dex-shell"
 version = "0.1.0"
-edition = "2024"
-description = "Lightweight desktop shell model and layout for Dexface"
-license = "LGPL-2.0-only"
+edition.workspace = true
+license.workspace = true
+description = "Lightweight desktop shell model and layout for Dexface."
 
 [dependencies]
 dextk = { path = "../dextk" }
-
-[workspace]

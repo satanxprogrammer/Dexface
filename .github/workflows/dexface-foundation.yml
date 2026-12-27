@@ -7,6 +7,7 @@ on:
       - "rewrite/**"
     paths:
       - "Cargo.toml"
+      - ".cargo/config.toml"
       - "dextk/**"
       - "dex-shell/**"
       - ".github/workflows/dexface-foundation.yml"

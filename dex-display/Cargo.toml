@@ -13,4 +13,4 @@ path = "src/main.rs"
 dex-shell = { path = "../dex-shell" }
 dextk = { path = "../dextk" }
 softbuffer = "0.4"
-winit = { version = "0.30", default-features = false, features = ["wayland", "x11"] }
+winit = { version = "0.30", default-features = false, features = ["wayland", "x11", "rwh_06"] }

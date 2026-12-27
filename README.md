@@ -15,7 +15,7 @@ The visual direction is black and white by default, with optional accent colors,
 
 ## Current status
 
-The active root Cargo workspace now contains only the independent `dextk` and `dex-shell` crates. The inherited Hexface components remain in the repository for staged migration, but are deliberately excluded from the default build because they still depend on a system-installed HexTk SDK. The independent crates are a foundation, not yet a complete graphical desktop session.
+The active root Cargo workspace contains the independent `dextk` and `dex-shell` crates. The inherited Hexface components remain in the repository for staged migration, but are deliberately excluded from the default build because they still depend on a system-installed HexTk SDK. Dexface now has a persistent settings store and a `dex-settings` command-line preferences utility. This is a functional foundation, not yet a complete graphical desktop session or compositor.
 
 ## Build and test
 
@@ -23,7 +23,12 @@ From the repository root:
 
 ```sh
 cargo test --workspace
-cargo fmt --all -- --check
+cargo run -p dex-shell --bin dex-settings -- show
+cargo run -p dex-shell --bin dex-settings -- set appearance light
+cargo run -p dex-shell --bin dex-settings -- set panel_position left
+cargo run -p dex-shell --bin dex-settings -- reset
 ```
+
+Preferences are stored in `$XDG_CONFIG_HOME/dexface/settings.conf`, or `~/.config/dexface/settings.conf` when XDG_CONFIG_HOME is not set.
 
 See [DEXFACE_REWRITE.md](DEXFACE_REWRITE.md) for the migration plan.

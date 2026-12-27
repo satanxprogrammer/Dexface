@@ -6,11 +6,13 @@ on:
       - main
       - "rewrite/**"
     paths:
+      - "Cargo.toml"
       - "dextk/**"
       - "dex-shell/**"
       - ".github/workflows/dexface-foundation.yml"
   pull_request:
     paths:
+      - "Cargo.toml"
       - "dextk/**"
       - "dex-shell/**"
       - ".github/workflows/dexface-foundation.yml"
@@ -26,7 +28,9 @@ jobs:
         uses: actions/checkout@v4
       - name: Install stable Rust
         uses: dtolnay/rust-toolchain@stable
-      - name: Test DexTK
-        run: cargo test --manifest-path dextk/Cargo.toml
-      - name: Test DexShell
-        run: cargo test --manifest-path dex-shell/Cargo.toml
+        with:
+          components: rustfmt
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+      - name: Test standalone workspace
+        run: cargo test --workspace

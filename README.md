@@ -15,13 +15,15 @@ The visual direction is black and white by default, with optional accent colors,
 
 ## Current status
 
-The standalone `dextk` and `dex-shell` crates are the first independent foundations. The inherited Hexface desktop components are still present and still require HexTk. They have not yet been fully migrated to DexTK, and a complete graphical session is not claimed at this stage.
+The active root Cargo workspace now contains only the independent `dextk` and `dex-shell` crates. The inherited Hexface components remain in the repository for staged migration, but are deliberately excluded from the default build because they still depend on a system-installed HexTk SDK. The independent crates are a foundation, not yet a complete graphical desktop session.
 
-## Standalone crate tests
+## Build and test
+
+From the repository root:
 
 ```sh
-cargo test --manifest-path dextk/Cargo.toml
-cargo test --manifest-path dex-shell/Cargo.toml
+cargo test --workspace
+cargo fmt --all -- --check
 ```
 
 See [DEXFACE_REWRITE.md](DEXFACE_REWRITE.md) for the migration plan.

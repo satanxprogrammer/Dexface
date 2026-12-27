@@ -1,3 +1,4 @@
+pub mod settings;
 #![forbid(unsafe_code)]
 //! Lightweight, renderer-independent desktop shell model for Dexface.
 use dextk::{Color, Palette, Rect, Size, Theme};

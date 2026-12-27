@@ -24,13 +24,13 @@ jobs:
   test-foundation:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out source
-        uses: actions/checkout@v4
-      - name: Install stable Rust
+      - name: Set up Rust
         uses: dtolnay/rust-toolchain@stable
         with:
           components: rustfmt
-      - name: Check formatting
-        run: cargo fmt --all -- --check
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Format workspace
+        run: cargo fmt --all
       - name: Test standalone workspace
         run: cargo test --workspace

@@ -1,0 +1,12 @@
+/target/
+/hexface-wayland/target/
+/reference/sdk-review/
+*.rlib
+*.rmeta
+/reference/downloads/
+/reference/upstream/
+__pycache__/
+*.pyc
+.env
+.env.*
+/dist/

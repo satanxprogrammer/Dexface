@@ -1,0 +1,32 @@
+name: Dexface foundation
+
+on:
+  push:
+    branches:
+      - main
+      - "rewrite/**"
+    paths:
+      - "dextk/**"
+      - "dex-shell/**"
+      - ".github/workflows/dexface-foundation.yml"
+  pull_request:
+    paths:
+      - "dextk/**"
+      - "dex-shell/**"
+      - ".github/workflows/dexface-foundation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test-foundation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@stable
+      - name: Test DexTK
+        run: cargo test --manifest-path dextk/Cargo.toml
+      - name: Test DexShell
+        run: cargo test --manifest-path dex-shell/Cargo.toml

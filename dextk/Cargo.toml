@@ -1,0 +1,11 @@
+[package]
+name = "dextk"
+version = "0.1.0"
+edition = "2024"
+description = "A lightweight, backend-neutral Rust UI toolkit for the Dexface desktop."
+license = "LGPL-2.0-only"
+
+[lib]
+path = "src/lib.rs"
+
+[workspace]

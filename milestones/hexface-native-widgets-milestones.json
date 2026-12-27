@@ -1,0 +1,4507 @@
+{
+  "schema_version": 1,
+  "implementation_scoring": {
+    "status_percent": {
+      "existing": 100,
+      "partial": 50,
+      "gap": 0,
+      "retained": 0,
+      "source-needed": 0
+    },
+    "weighting": "equal-per-contract",
+    "testing_counts": false,
+    "basis": "Full implementation earns 100%, partial implementation 50% and gaps 0%. Inventory, reuse and tests earn no credit.",
+    "denominator": "Every listed control group counts once.",
+    "scope": "Native widget migration is separate from component behavior parity. Tests are excluded."
+  },
+  "desktop_name": "Hexface",
+  "review_date": "2026-12-15",
+  "hextk_version": "0.6.0-14",
+  "hextk_git_head": "System package",
+  "scope": "Native HexTk controls and the Wayland settings dashboard across ten milestones.",
+  "baseline": [
+    {
+      "id": "thunar",
+      "version": "4.20.7",
+      "directory": "thunar-4.20.7",
+      "root": "hexface-thunar/upstream/thunar-4.20.7",
+      "archive": "reference/downloads/thunar-4.20.7.tar.bz2",
+      "archive_sha256": "e0dfbb732c3d7c9174d1c0216dd6177f1d4e9297e623dbced32efd3f3e8682e5",
+      "url": "https://archive.xfce.org/src/xfce/thunar/4.20/thunar-4.20.7.tar.bz2"
+    },
+    {
+      "id": "appfinder",
+      "directory": "xfce4-appfinder-4.20.0",
+      "version": "4.20.0",
+      "root": "reference/upstream/xfce4-appfinder-4.20.0",
+      "archive": "reference/downloads/xfce4-appfinder-4.20.0.tar.bz2",
+      "archive_sha256": "82ca82f77dc83e285db45438c2fe31df445148aa986ffebf2faabee4af9e7304",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-appfinder/4.20/xfce4-appfinder-4.20.0.tar.bz2"
+    },
+    {
+      "id": "xfce4-power-manager",
+      "directory": "xfce4-power-manager-4.20.1",
+      "version": "4.20.1",
+      "root": "hex-power_management/upstream/xfce4-power-manager-4.20.1",
+      "archive": "reference/downloads/xfce4-power-manager-4.20.1.tar.bz2",
+      "archive_sha256": "4fe18ef5f89c5ca9b96dde84dbd88ca7e36af1caf70ddd6429dc72128007edf7",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-power-manager/4.20/xfce4-power-manager-4.20.1.tar.bz2"
+    },
+    {
+      "id": "notifyd",
+      "directory": "xfce4-notifyd-0.9.7",
+      "version": "0.9.7",
+      "root": "reference/upstream/xfce4-notifyd-0.9.7",
+      "archive": "reference/downloads/xfce4-notifyd-0.9.7.tar.bz2",
+      "archive_sha256": "170d18fd5f40cce823ffc7ae3d7e21644007c3f45808ab4835f0401d21b3516a",
+      "url": "https://archive.xfce.org/src/apps/xfce4-notifyd/0.9/xfce4-notifyd-0.9.7.tar.bz2"
+    },
+    {
+      "id": "desktop",
+      "directory": "xfdesktop-4.20.3",
+      "version": "4.20.3",
+      "root": "reference/upstream/xfdesktop-4.20.3",
+      "archive": "reference/downloads/xfdesktop-4.20.3.tar.bz2",
+      "archive_sha256": "165a986bb2f6efa25a3829f01ab6e9e92fe1b82dad141844adc18eb05f8d5c38",
+      "url": "https://archive.xfce.org/src/xfce/xfdesktop/4.20/xfdesktop-4.20.3.tar.bz2"
+    },
+    {
+      "id": "panel",
+      "directory": "xfce4-panel-4.20.8",
+      "version": "4.20.8",
+      "root": "reference/upstream/xfce4-panel-4.20.8",
+      "archive": "reference/downloads/xfce4-panel-4.20.8.tar.bz2",
+      "archive_sha256": "d69cb1f377953aeb1fb9bdbcef12c246bea66586e3f2868f3b758e0e8ce3d3fe",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-panel/4.20/xfce4-panel-4.20.8.tar.bz2"
+    },
+    {
+      "id": "settings",
+      "directory": "xfce4-settings-4.20.5",
+      "version": "4.20.5",
+      "root": "reference/upstream/xfce4-settings-4.20.5",
+      "archive": "reference/downloads/xfce4-settings-4.20.5.tar.bz2",
+      "archive_sha256": "a5fbe0e511cce29d603320ade575ad4001bd570e60f37760233237ba478affe8",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-settings/4.20/xfce4-settings-4.20.5.tar.bz2"
+    }
+  ],
+  "evidence": {
+    "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-list-model.c": {
+      "path": "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-list-model.c",
+      "sha256": "5cc04c0fca8a540d9242b566c5ae86c094051dca248cd414ebfc5c0e0f1c10ee",
+      "anchors": [
+        {
+          "line": 211,
+          "text": "thunar_list_model_get_folders_first (ThunarListModel *store);"
+        },
+        {
+          "line": 144,
+          "text": "thunar_list_model_set_sort_column_id (GtkTreeSortable *sortable,"
+        }
+      ],
+      "package": "thunar",
+      "relative_path": "thunar/thunar-list-model.c",
+      "url": "https://archive.xfce.org/src/xfce/thunar/4.20/thunar-4.20.7.tar.bz2"
+    },
+    "hexface-thunar/ui/native.rs": {
+      "path": "hexface-thunar/ui/native.rs",
+      "sha256": "54b196c9132193489bd188c795ca655ef2e596f3109098f79a04bfaf0007e7a9",
+      "anchors": [
+        {
+          "line": 367,
+          "text": "crate::CheckMenuItem::new_with_label"
+        },
+        {
+          "line": 733,
+          "text": "fn native_folder_views()"
+        },
+        {
+          "line": 586,
+          "text": "check.set_inconsistent"
+        },
+        {
+          "line": 316,
+          "text": "let dialog = cells"
+        }
+      ]
+    },
+    "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-permissions-chooser.c": {
+      "path": "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-permissions-chooser.c",
+      "sha256": "25bc411b42a67be5c6dd2959030ef5e09ecd2de7bc6dfcedf8377d888092a04c",
+      "anchors": [
+        {
+          "line": 95,
+          "text": "thunar_permissions_chooser_change_mode (ThunarPermissionsChooser *chooser,"
+        }
+      ],
+      "package": "thunar",
+      "relative_path": "thunar/thunar-permissions-chooser.c",
+      "url": "https://archive.xfce.org/src/xfce/thunar/4.20/thunar-4.20.7.tar.bz2"
+    },
+    "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-properties-dialog.c": {
+      "path": "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-properties-dialog.c",
+      "sha256": "fa16a1edb7a780940132da47f3b9401d1bad1752daae3f747267f32cc21c37cf",
+      "anchors": [
+        {
+          "line": 304,
+          "text": "thunar_properties_dialog_init (ThunarPropertiesDialog *dialog)"
+        },
+        {
+          "line": 1599,
+          "text": "thunar_properties_dialog_update_multiple (ThunarPropertiesDialog *dialog)"
+        }
+      ],
+      "package": "thunar",
+      "relative_path": "thunar/thunar-properties-dialog.c",
+      "url": "https://archive.xfce.org/src/xfce/thunar/4.20/thunar-4.20.7.tar.bz2"
+    },
+    "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c": {
+      "path": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+      "sha256": "b56ea448e29496e18e5f056f350ec9113eb96b258c8946e69d70cdbff00c0994",
+      "anchors": [
+        {
+          "text": "xfce_appfinder_window_category_changed (GtkTreeSelection    *selection,",
+          "line": 1801
+        },
+        {
+          "text": "xfce_appfinder_window_category_set_categories (XfceAppfinderModel  *signal_from_model,",
+          "line": 1848
+        },
+        {
+          "text": "xfce_appfinder_window_entry_changed_idle (gpointer data)",
+          "line": 1408
+        },
+        {
+          "text": "xfce_appfinder_window_sort_items (GtkTreeModel *model,",
+          "line": 2306
+        },
+        {
+          "text": "xfce_appfinder_window_sort_items_frecency  (GtkTreeModel *model,",
+          "line": 2355
+        },
+        {
+          "text": "xfce_appfinder_window_entry_changed (XfceAppfinderWindow *window)",
+          "line": 1506
+        },
+        {
+          "text": "xfce_appfinder_window_item_visible (GtkTreeModel *model,",
+          "line": 1958
+        },
+        {
+          "text": "xfce_appfinder_window_item_changed (XfceAppfinderWindow *window)",
+          "line": 1975
+        },
+        {
+          "text": "window->completion = completion = gtk_entry_completion_new ();",
+          "line": 304
+        },
+        {
+          "text": "if (xfconf_channel_get_bool (window->channel, \"/disable-completion\", FALSE))",
+          "line": 319
+        },
+        {
+          "text": "xfce_appfinder_window_completion_match_func (GtkEntryCompletion *completion,",
+          "line": 1385
+        },
+        {
+          "text": "xfce_appfinder_window_completion_match_selected (GtkEntryCompletion *widget,",
+          "line": 1764
+        },
+        {
+          "text": "xfce_appfinder_window_set_expanded (XfceAppfinderWindow *window,",
+          "line": 2258
+        },
+        {
+          "text": "xfce_appfinder_window_entry_icon_released (GtkEntry             *entry,",
+          "line": 1789
+        },
+        {
+          "text": "gtk_entry_completion_insert_prefix (window->completion);",
+          "line": 2296
+        },
+        {
+          "text": "window->last_window_height = xfconf_channel_get_int (window->channel, \"/last/window-height\", DEFAULT_WINDOW_HEIGHT);",
+          "line": 237
+        },
+        {
+          "text": "xfce_appfinder_window_focus_out (GtkWidget *widget)",
+          "line": 476
+        },
+        {
+          "text": "xfce_appfinder_window_unmap (GtkWidget *widget)",
+          "line": 487
+        },
+        {
+          "text": "xfce_appfinder_window_window_state_event (GtkWidget           *widget,",
+          "line": 572
+        },
+        {
+          "text": "xfce_appfinder_window_keep_open (XfceAppfinderWindow *window,",
+          "line": 2242
+        },
+        {
+          "text": "xfce_appfinder_window_view (XfceAppfinderWindow *window)",
+          "line": 789
+        },
+        {
+          "text": "xfce_appfinder_window_set_item_width (XfceAppfinderWindow *window)",
+          "line": 602
+        },
+        {
+          "text": "xfce_appfinder_window_update_image (XfceAppfinderWindow *window,",
+          "line": 1346
+        },
+        {
+          "text": "xfce_appfinder_window_icon_theme_changed (XfceAppfinderWindow *window)",
+          "line": 2015
+        },
+        {
+          "text": "xfce_appfinder_window_key_press_event (GtkWidget   *widget,",
+          "line": 510
+        },
+        {
+          "text": "xfce_appfinder_window_entry_key_press_event (GtkWidget           *entry,",
+          "line": 1567
+        },
+        {
+          "text": "xfce_appfinder_window_treeview_key_press_event (GtkWidget           *widget,",
+          "line": 1678
+        },
+        {
+          "text": "xfce_appfinder_get_navigation_key (GdkEventKey *event)",
+          "line": 2426
+        },
+        {
+          "text": "xfce_appfinder_window_view_button_press_event (GtkWidget           *widget,",
+          "line": 686
+        },
+        {
+          "text": "xfce_appfinder_window_view_motion_notify_event (GtkWidget           *widget,",
+          "line": 732
+        },
+        {
+          "text": "xfce_appfinder_window_drag_begin (GtkWidget           *widget,",
+          "line": 1629
+        },
+        {
+          "text": "xfce_appfinder_window_drag_data_get (GtkWidget           *widget,",
+          "line": 1655
+        },
+        {
+          "text": "xfce_appfinder_window_row_activated (XfceAppfinderWindow *window)",
+          "line": 2006
+        },
+        {
+          "text": "xfce_appfinder_window_entry_activate (GtkEditable         *entry,",
+          "line": 1519
+        },
+        {
+          "text": "xfce_appfinder_window_launch_clicked (XfceAppfinderWindow *window)",
+          "line": 2114
+        },
+        {
+          "text": "xfce_appfinder_window_execute (XfceAppfinderWindow *window,",
+          "line": 2122
+        },
+        {
+          "text": "xfce_appfinder_window_popup_menu_launch_action (GtkWidget           *mi,",
+          "line": 1130
+        },
+        {
+          "text": "xfce_appfinder_window_popup_menu (GtkWidget           *view,",
+          "line": 1162
+        },
+        {
+          "text": "gchar *action_name = li->data;",
+          "line": 1226
+        },
+        {
+          "text": "xfce_appfinder_window_execute_command (const gchar          *text,",
+          "line": 2050
+        },
+        {
+          "text": "expanded = xfce_expand_variables (text, NULL);",
+          "line": 2085
+        },
+        {
+          "text": "if (G_LIKELY (g_shell_parse_argv (expanded, NULL, &argv, error)))",
+          "line": 2092
+        },
+        {
+          "text": "xfce_appfinder_parse_envp (gchar **cmd)",
+          "line": 2384
+        },
+        {
+          "text": "xfce_appfinder_window_popup_menu_execute (GtkWidget           *mi,",
+          "line": 992
+        },
+        {
+          "text": "gtk_entry_set_icon_from_icon_name (GTK_ENTRY (window->entry), GTK_ENTRY_ICON_PRIMARY,",
+          "line": 2193
+        },
+        {
+          "text": "if (result && close_on_succeed)",
+          "line": 2205
+        },
+        {
+          "text": "xfce_appfinder_window_popup_menu_toggle_bookmark (GtkWidget           *mi,",
+          "line": 958
+        },
+        {
+          "text": "xfce_appfinder_window_update_frecency (XfceAppfinderWindow *window,",
+          "line": 2212
+        },
+        {
+          "text": "xfce_appfinder_window_popup_menu_edit (GtkWidget           *mi,",
+          "line": 1001
+        },
+        {
+          "text": "xfce_appfinder_window_popup_menu_revert (GtkWidget           *mi,",
+          "line": 1030
+        },
+        {
+          "text": "mi = gtk_menu_item_new ();",
+          "line": 1290
+        },
+        {
+          "text": "xfce_appfinder_window_popup_menu_hide (GtkWidget           *mi,",
+          "line": 1067
+        },
+        {
+          "text": "mi = gtk_menu_item_new ();",
+          "line": 1321
+        },
+        {
+          "text": "xfce_appfinder_window_property_changed (XfconfChannel       *channel,",
+          "line": 1902
+        }
+      ],
+      "package": "appfinder",
+      "relative_path": "src/appfinder-window.c",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-appfinder/4.20/xfce4-appfinder-4.20.0.tar.bz2"
+    },
+    "apps/xfce_session/launcher.rs": {
+      "path": "apps/xfce_session/launcher.rs",
+      "sha256": "4f0410494dc9393305800c470c61ff6fb3627a9c6e75b46ae2e99c23ac0b258e",
+      "anchors": [
+        {
+          "line": 126,
+          "text": "crate::SearchEntry::new"
+        },
+        {
+          "line": 145,
+          "text": "crate::ListBox::new"
+        },
+        {
+          "line": 163,
+          "text": "let list = ListBox::new();"
+        },
+        {
+          "line": 165,
+          "text": "let grid = IconView::new()?;"
+        }
+      ]
+    },
+    "apps/hexface/tests/fixtures/appfinder.py": {
+      "path": "apps/hexface/tests/fixtures/appfinder.py",
+      "sha256": "f125f88c187a09278ae7e1c2332aa1cbf523d95fa4a022f519e1663f5121e6ca",
+      "anchors": [
+        {
+          "line": 434,
+          "text": "def search("
+        },
+        {
+          "line": 237,
+          "text": "def catalog("
+        },
+        {
+          "line": 497,
+          "text": "if window_tests:"
+        },
+        {
+          "line": 237,
+          "text": "def catalog():"
+        },
+        {
+          "line": 434,
+          "text": "def search(window_tests=False):"
+        },
+        {
+          "line": 842,
+          "text": "def launch():"
+        },
+        {
+          "line": 505,
+          "text": "def move_cell(i):"
+        }
+      ]
+    },
+    "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-category-model.c": {
+      "path": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-category-model.c",
+      "sha256": "e31c28deaa20af4d07299b2214f56212bbda1ed231d9ab3ad10ae1cc3c8c7feb",
+      "anchors": [
+        {
+          "text": "xfce_appfinder_category_model_set_categories (XfceAppfinderCategoryModel *model,",
+          "line": 513
+        },
+        {
+          "text": "xfce_appfinder_category_model_row_separator_func (GtkTreeModel *tree_model,",
+          "line": 592
+        },
+        {
+          "text": "xfce_appfinder_category_model_find_category (XfceAppfinderCategoryModel *model,",
+          "line": 644
+        },
+        {
+          "text": "xfce_appfinder_category_model_icon_theme_changed (XfceAppfinderCategoryModel *model)",
+          "line": 613
+        }
+      ],
+      "package": "appfinder",
+      "relative_path": "src/appfinder-category-model.c",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-appfinder/4.20/xfce4-appfinder-4.20.0.tar.bz2"
+    },
+    "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-model.c": {
+      "path": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-model.c",
+      "sha256": "ca47161f97ff7e28a594fb6927a5f8c541cd7d849400f321cc6492e3079df7e1",
+      "anchors": [
+        {
+          "text": "xfce_appfinder_model_init (XfceAppfinderModel *model)",
+          "line": 275
+        },
+        {
+          "text": "xfce_appfinder_model_collect_items (GarconMenu           *menu,",
+          "line": 1758
+        },
+        {
+          "text": "xfce_appfinder_model_collect_menu (GarconMenu    *menu,",
+          "line": 1851
+        },
+        {
+          "text": "xfce_appfinder_model_collect_item (const gchar    *desktop_id,",
+          "line": 1699
+        },
+        {
+          "text": "xfce_appfinder_model_item_new (GarconMenuItem *menu_item)",
+          "line": 1058
+        },
+        {
+          "text": "xfce_appfinder_model_get_visible_command (XfceAppfinderModel *model,",
+          "line": 2526
+        },
+        {
+          "text": "xfce_appfinder_model_collect_thread (gpointer user_data)",
+          "line": 2044
+        },
+        {
+          "text": "xfce_appfinder_model_collect_idle (gpointer user_data)",
+          "line": 866
+        },
+        {
+          "text": "xfce_appfinder_model_finalize (GObject *object)",
+          "line": 398
+        },
+        {
+          "text": "xfce_appfinder_model_get (gboolean sort_by_frecency,",
+          "line": 2376
+        },
+        {
+          "text": "xfce_appfinder_model_item_changed (GarconMenuItem     *menu_item,",
+          "line": 1090
+        },
+        {
+          "text": "xfce_appfinder_model_directory_changed (GarconMenu *menu)",
+          "line": 1740
+        },
+        {
+          "text": "xfce_appfinder_model_menu_changed_idle (gpointer data)",
+          "line": 1890
+        },
+        {
+          "text": "xfce_appfinder_model_menu_changed (GarconMenu         *menu,",
+          "line": 2030
+        },
+        {
+          "text": "xfce_appfinder_model_get_categories (XfceAppfinderModel *model)",
+          "line": 2424
+        },
+        {
+          "text": "xfce_appfinder_model_get_visible (XfceAppfinderModel        *model,",
+          "line": 2465
+        },
+        {
+          "text": "xfce_appfinder_model_item_key (GarconMenuItem *item)",
+          "line": 1003
+        },
+        {
+          "text": "casefold = g_utf8_casefold (normalized, -1);",
+          "line": 1047
+        },
+        {
+          "text": "xfce_appfinder_model_fuzzy_match (const gchar *source,",
+          "line": 3107
+        },
+        {
+          "text": "xfce_appfinder_model_item_compare (gconstpointer a,",
+          "line": 952
+        },
+        {
+          "text": "xfce_appfinder_model_item_compare_frecency (gconstpointer a,",
+          "line": 2171
+        },
+        {
+          "text": "xfce_appfinder_model_calculate_frecency (guint   frequency,",
+          "line": 2265
+        },
+        {
+          "text": "xfce_appfinder_model_update_frecency (XfceAppfinderModel *model,",
+          "line": 2289
+        },
+        {
+          "text": "xfce_appfinder_model_get_menu_item_name (XfceAppfinderModel *model,",
+          "line": 548
+        },
+        {
+          "text": "xfce_appfinder_model_generic_names_changed (XfceAppfinderModel *model)",
+          "line": 2912
+        },
+        {
+          "text": "xfce_appfinder_model_get_value (GtkTreeModel *tree_model,",
+          "line": 565
+        },
+        {
+          "text": "xfce_appfinder_model_load_pixbuf (const gchar           *icon_name,",
+          "line": 2639
+        },
+        {
+          "text": "xfce_appfinder_model_get_icon_for_command (XfceAppfinderModel *model,",
+          "line": 2792
+        },
+        {
+          "text": "xfce_appfinder_model_execute (XfceAppfinderModel  *model,",
+          "line": 2554
+        },
+        {
+          "text": "command = xfce_expand_desktop_entry_field_codes (command, NULL, icon,",
+          "line": 2600
+        },
+        {
+          "text": "if (garcon_menu_item_get_prefers_non_default_gpu (item))",
+          "line": 2611
+        },
+        {
+          "text": "succeed = xfce_spawn (screen,",
+          "line": 2621
+        },
+        {
+          "text": "#define NEW_HISTORY_PATH \"xfce4/appfinder/history\"",
+          "line": 38
+        },
+        {
+          "text": "xfce_appfinder_model_collect_history (XfceAppfinderModel *model,",
+          "line": 1666
+        },
+        {
+          "text": "xfce_appfinder_model_history_insert (XfceAppfinderModel *model,",
+          "line": 1286
+        },
+        {
+          "text": "xfce_appfinder_model_save_command (XfceAppfinderModel  *model,",
+          "line": 2731
+        },
+        {
+          "text": "xfce_appfinder_model_history_changed (GFileMonitor       *monitor,",
+          "line": 1323
+        },
+        {
+          "text": "xfce_appfinder_model_history_monitor (XfceAppfinderModel *model,",
+          "line": 1419
+        },
+        {
+          "text": "xfce_appfinder_model_history_clear (XfceAppfinderModel *model)",
+          "line": 2946
+        },
+        {
+          "text": "xfce_appfinder_model_bookmarks_collect (XfceAppfinderModel *model,",
+          "line": 1458
+        },
+        {
+          "text": "xfce_appfinder_model_bookmarks_changed (GFileMonitor       *monitor,",
+          "line": 1492
+        },
+        {
+          "text": "xfce_appfinder_model_bookmarks_monitor (XfceAppfinderModel *model,",
+          "line": 1597
+        },
+        {
+          "text": "xfce_appfinder_model_bookmark_toggle (XfceAppfinderModel  *model,",
+          "line": 2965
+        },
+        {
+          "text": "xfce_appfinder_model_frecency_collect (XfceAppfinderModel  *model,",
+          "line": 2216
+        },
+        {
+          "text": "filename = xfce_resource_save_location (XFCE_RESOURCE_CACHE, FRECENCY_PATH, TRUE);",
+          "line": 2363
+        }
+      ],
+      "package": "appfinder",
+      "relative_path": "src/appfinder-model.c",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-appfinder/4.20/xfce4-appfinder-4.20.0.tar.bz2"
+    },
+    "hex-appfinder/window.rs": {
+      "path": "hex-appfinder/window.rs",
+      "sha256": "406291f321659468cca38e87e68e08c62f28fbc95c421dc648619cf8c2eb7df7",
+      "anchors": [
+        {
+          "line": 303,
+          "text": "fn configure_results("
+        },
+        {
+          "line": 320,
+          "text": "self.grid.set_columns("
+        },
+        {
+          "line": 418,
+          "text": "let row = self.list.insert("
+        },
+        {
+          "line": 404,
+          "text": "self.store.insert_with_values"
+        }
+      ]
+    },
+    "hex-appfinder/wayland.rs": {
+      "path": "hex-appfinder/wayland.rs",
+      "sha256": "1ca988be1d7bd93f7f8e069187f3b1be0e751f976e8929ea1a033932b77a8b67",
+      "anchors": [
+        {
+          "line": 214,
+          "text": "fn paint("
+        },
+        {
+          "line": 173,
+          "text": "fn paint_rows("
+        },
+        {
+          "line": 106,
+          "text": "let search = SearchEntry::new("
+        },
+        {
+          "line": 110,
+          "text": "let toggle = ToggleButton::new("
+        },
+        {
+          "line": 317,
+          "text": "fn field_click("
+        },
+        {
+          "line": 197,
+          "text": "list.select_row(Some(&row))?;"
+        },
+        {
+          "line": 397,
+          "text": ".create_popup("
+        }
+      ]
+    },
+    "hex-power_management/upstream/xfce4-power-manager-4.20.1/settings/xfpm-settings.c": {
+      "path": "hex-power_management/upstream/xfce4-power-manager-4.20.1/settings/xfpm-settings.c",
+      "sha256": "b87568a5e62c60ad1e8607afa3de8aca7c83a4eab05cc9634cc252f4f3ba2370",
+      "anchors": [
+        {
+          "line": 1431,
+          "text": "xfpm_settings_dialog_new (XfconfChannel *channel,"
+        },
+        {
+          "line": 270,
+          "text": "sleep_value_changed_cb (GtkWidget *scale,"
+        },
+        {
+          "line": 300,
+          "text": "off_value_changed_cb (GtkWidget *scale,"
+        },
+        {
+          "line": 1051,
+          "text": "update_device_details (UpDevice *device)"
+        },
+        {
+          "line": 1696,
+          "text": "xfpm_settings_show_device_id (gchar *device_id)"
+        }
+      ],
+      "package": "xfce4-power-manager",
+      "relative_path": "settings/xfpm-settings.c",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-power-manager/4.20/xfce4-power-manager-4.20.1.tar.bz2"
+    },
+    "hex-power_management/ui/wayland.rs": {
+      "path": "hex-power_management/ui/wayland.rs",
+      "sha256": "153ccc21d41626f8bee2f40076e8768e8e54d129b14abca8b7e3c56b07dfb367",
+      "anchors": [
+        {
+          "line": 209,
+          "text": "fn button(&mut self"
+        },
+        {
+          "line": 639,
+          "text": "format!(\"number-{key}\")"
+        },
+        {
+          "line": 652,
+          "text": "Op::Adjust(key.clone(), left)"
+        },
+        {
+          "line": 215,
+          "text": "Some(Button::new(title))"
+        },
+        {
+          "line": 605,
+          "text": "let check = CheckButton::new(title);"
+        },
+        {
+          "line": 1095,
+          "text": "check.button().clicked()?;"
+        },
+        {
+          "line": 627,
+          "text": "let spin = SpinButton::with_range("
+        },
+        {
+          "line": 1342,
+          "text": "spin.update()?;"
+        },
+        {
+          "line": 1039,
+          "text": "fn step_number("
+        },
+        {
+          "line": 172,
+          "text": "let adjustment = Adjustment::new("
+        },
+        {
+          "line": 1012,
+          "text": "scale.move_slider("
+        },
+        {
+          "line": 834,
+          "text": "Op::Slider(None, slider(0, max, n)?)"
+        }
+      ]
+    },
+    "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notify-daemon.c": {
+      "path": "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notify-daemon.c",
+      "sha256": "491fc22db672eee0b93b3afa5b4aabfa85ed7879f83fa0959d7e623f1591c0b2",
+      "anchors": [
+        {
+          "text": "self->bus_name_id = g_bus_own_name (G_BUS_TYPE_SESSION,",
+          "line": 582
+        },
+        {
+          "text": "self->notifyd_bus_name_id = g_bus_own_name(G_BUS_TYPE_SESSION,",
+          "line": 590
+        },
+        {
+          "text": "xfce_notify_bus_name_lost_cb (GDBusConnection *connection,",
+          "line": 570
+        },
+        {
+          "text": "const gchar *const capabilities[] = {",
+          "line": 914
+        },
+        {
+          "text": "\"Xfce Notify Daemon\",",
+          "line": 1686
+        },
+        {
+          "text": "g_signal_connect(xndaemon->xfce_old_iface_skeleton, \"handle-quit\",",
+          "line": 538
+        },
+        {
+          "text": "g_signal_connect(xndaemon->xfce_iface_skeleton, \"handle-quit\",",
+          "line": 552
+        },
+        {
+          "text": "xfce_notify_old_quit(XfceNotifyOldGBus *skeleton, GDBusMethodInvocation *invocation, XfceNotifyDaemon *xndaemon) {",
+          "line": 1704
+        },
+        {
+          "text": "notify_notify(XfceNotifyFdoGBus *skeleton,",
+          "line": 1170
+        },
+        {
+          "text": "while ((item = g_variant_iter_next_value (&iter)))",
+          "line": 1226
+        },
+        {
+          "text": "cur_action_id = actions_data;",
+          "line": 1368
+        },
+        {
+          "text": "xfce_notify_daemon_generate_id(XfceNotifyDaemon *xndaemon)",
+          "line": 707
+        },
+        {
+          "text": "guint OUT_id = replaces_id != 0 ? replaces_id : xfce_notify_daemon_generate_id(xndaemon);",
+          "line": 1210
+        },
+        {
+          "text": "if (replaces_id > 0) {",
+          "line": 1405
+        },
+        {
+          "text": "xfce_notification_update(notification,",
+          "line": 1505
+        },
+        {
+          "text": "xfce_notify_daemon_closed(XfceNotification *notification,",
+          "line": 730
+        },
+        {
+          "text": "XfceNotification *notification = g_tree_lookup(xndaemon->active_notifications,",
+          "line": 1667
+        },
+        {
+          "text": "xfce_notify_fdo_gbus_complete_close_notification(skeleton, invocation);",
+          "line": 1674
+        },
+        {
+          "text": "xfce_notify_fdo_gbus_emit_notification_closed(skeleton, OUT_id, XFCE_NOTIFY_CLOSE_REASON_UNKNOWN);",
+          "line": 1640
+        },
+        {
+          "text": "if (g_strcmp0 (key, \"urgency\") == 0)",
+          "line": 1236
+        },
+        {
+          "text": "else if ((g_strcmp0 (key, \"image-data\") == 0) ||",
+          "line": 1243
+        },
+        {
+          "text": "else if ((g_strcmp0 (key, \"icon-data\") == 0) ||",
+          "line": 1251
+        },
+        {
+          "text": "else if ((g_strcmp0 (key, \"image-path\") == 0) ||",
+          "line": 1259
+        },
+        {
+          "text": "else if ((g_strcmp0 (key, \"desktop_entry\") == 0) ||",
+          "line": 1265
+        },
+        {
+          "text": "else if (g_strcmp0 (key, \"transient\") == 0)",
+          "line": 1282
+        },
+        {
+          "text": "if (desktop_id)",
+          "line": 1332
+        },
+        {
+          "text": "notify_update_known_applications (XfconfChannel *channel, gchar *new_app_name)",
+          "line": 1012
+        },
+        {
+          "text": "notify_application_is_muted (XfconfChannel *channel, gchar *new_app_name)",
+          "line": 1063
+        },
+        {
+          "text": "if (urgency == XFCE_NOTIFY_URGENCY_CRITICAL && g_hash_table_contains(xndaemon->denied_critical_notifications, new_app_name)) {",
+          "line": 1337
+        },
+        {
+          "text": "if (urgency != XFCE_NOTIFY_URGENCY_CRITICAL &&",
+          "line": 1467
+        },
+        {
+          "text": "xfce_notification_update(notification,",
+          "line": 1478
+        },
+        {
+          "text": "// this case, we'll do the update, but set a very short expiration",
+          "line": 1474
+        },
+        {
+          "text": "if (g_strcmp0(property, DND_ENABLED_PROP) == 0) {",
+          "line": 1911
+        },
+        {
+          "text": "else if (g_strcmp0(key, \"sound-file\") == 0) {",
+          "line": 1297
+        },
+        {
+          "text": "} else if (g_strcmp0(key, \"sound-name\") == 0) {",
+          "line": 1305
+        },
+        {
+          "text": "} else if (g_strcmp0(key, \"suppress-sound\") == 0) {",
+          "line": 1313
+        },
+        {
+          "text": "switch (xndaemon->display_fields) {",
+          "line": 1445
+        },
+        {
+          "text": "case XFCE_NOTIFY_DISPLAY_ICON_SUMMARY:",
+          "line": 1450
+        },
+        {
+          "text": "case XFCE_NOTIFY_DISPLAY_ICON_APPNAME:",
+          "line": 1454
+        },
+        {
+          "text": "if (image_data != NULL) {",
+          "line": 1356
+        },
+        {
+          "text": "} else if (desktop_id != NULL) {",
+          "line": 1364
+        },
+        {
+          "text": "else if (g_strcmp0 (key, \"value\") == 0)",
+          "line": 1273
+        },
+        {
+          "text": "} else if (g_strcmp0 (key, \"x-canonical-private-icon-only\") == 0)",
+          "line": 1291
+        },
+        {
+          "text": "xfce_notify_daemon_set_theme(XfceNotifyDaemon *xndaemon,",
+          "line": 1723
+        },
+        {
+          "text": "notify_update_theme_for_window (XfceNotifyDaemon *xndaemon, GtkWidget *window, gboolean redraw)",
+          "line": 963
+        },
+        {
+          "text": "if (xndaemon->min_width_enabled) {",
+          "line": 1611
+        },
+        {
+          "text": "if (expire_timeout == -1 || !xndaemon->expire_timeout_allow_override) {",
+          "line": 1343
+        },
+        {
+          "text": "} else if (g_strcmp0(property, DO_FADEOUT_PROP) == 0) {",
+          "line": 1920
+        },
+        {
+          "text": "GdkSeat *seat = gdk_display_get_default_seat(display);",
+          "line": 1566
+        },
+        {
+          "text": "case XFCE_NOTIFY_SHOW_ON_PRIMARY_MONITOR: {",
+          "line": 1577
+        },
+        {
+          "text": "case XFCE_NOTIFY_SHOW_ON_ALL_MONITORS: {",
+          "line": 1586
+        },
+        {
+          "text": "xfce_notify_daemon_place_notification_window(XfceNotifyDaemon *xndaemon,",
+          "line": 783
+        },
+        {
+          "text": "gboolean is_center = xndaemon->notify_location == XFCE_NOTIFY_POS_TOP_CENTER",
+          "line": 831
+        },
+        {
+          "text": "if (xfce_notify_daemon_is_window_position_free(xndaemon, monitor_num, &widget_geom, &overlap_rect)) {",
+          "line": 848
+        },
+        {
+          "text": "if (widget_geom.y + widget_geom.height > workarea_height) {",
+          "line": 860
+        },
+        {
+          "text": "xfce_notify_daemon_update_workarea_positions(XfceNotifyDaemon *xndaemon, gint old_nmonitor, gint new_nmonitor) {",
+          "line": 397
+        },
+        {
+          "text": "xfce_notify_rootwin_watch_workarea(GdkXEvent *gxevent,",
+          "line": 428
+        },
+        {
+          "text": "xfce_notify_daemon_screen_changed(GdkScreen *screen,",
+          "line": 452
+        },
+        {
+          "text": "xfce_notify_daemon_update_reserved_rectangles(gpointer key,",
+          "line": 891
+        },
+        {
+          "text": "recheck_window_monitor(gpointer data) {",
+          "line": 1127
+        },
+        {
+          "text": "switch (xndaemon->log_level) {",
+          "line": 1384
+        },
+        {
+          "text": "switch (xndaemon->log_level_apps) {",
+          "line": 1393
+        },
+        {
+          "text": "if (xndaemon->notification_log &&",
+          "line": 1410
+        },
+        {
+          "text": "if (notification == NULL ||",
+          "line": 1424
+        },
+        {
+          "text": "log_id = xfce_notify_log_insert(xndaemon->log,",
+          "line": 1430
+        },
+        {
+          "text": "if (log_max_size > 0) {",
+          "line": 1119
+        },
+        {
+          "text": "if (reason == XFCE_NOTIFY_CLOSE_REASON_DISMISSED && xndaemon->log != NULL) {",
+          "line": 749
+        },
+        {
+          "text": "xfce_notify_daemon_settings_changed(XfconfChannel *channel,",
+          "line": 1816
+        },
+        {
+          "text": "xfce_notify_daemon_settings_init(void) {",
+          "line": 1930
+        },
+        {
+          "text": "xfce_notify_daemon_load_config (XfceNotifyDaemon *xndaemon,",
+          "line": 1957
+        }
+      ],
+      "package": "notifyd",
+      "relative_path": "xfce4-notifyd/xfce-notify-daemon.c",
+      "url": "https://archive.xfce.org/src/apps/xfce4-notifyd/0.9/xfce4-notifyd-0.9.7.tar.bz2"
+    },
+    "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notify-window.c": {
+      "path": "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notify-window.c",
+      "sha256": "874c902d7ab9081a9da6a3687f82a88869418b2dcdd26c823a470aef824f1ba0",
+      "anchors": [
+        {
+          "text": "xfce_notify_window_set_summary(XfceNotifyWindow *window,",
+          "line": 1212
+        },
+        {
+          "text": "xfce_notify_window_set_body(XfceNotifyWindow *window,",
+          "line": 1232
+        },
+        {
+          "text": "xfce_notify_window_set_icon_name (XfceNotifyWindow *window,",
+          "line": 1255
+        },
+        {
+          "text": "xfce_notify_window_set_icon_pixbuf(XfceNotifyWindow *window,",
+          "line": 1297
+        },
+        {
+          "text": "xfce_notify_window_set_icon_only(XfceNotifyWindow *window,",
+          "line": 1499
+        },
+        {
+          "text": "xfce_notify_window_set_gauge_value(XfceNotifyWindow *window, guint value) {",
+          "line": 1541
+        },
+        {
+          "text": "xfce_notify_window_set_gauge_value_set(XfceNotifyWindow *window, gboolean gauge_value_set) {",
+          "line": 1587
+        },
+        {
+          "text": "xfce_notify_window_set_actions(XfceNotifyWindow *window, XfceNotificationActions *actions) {",
+          "line": 1398
+        },
+        {
+          "text": "xfce_notify_window_button_clicked(GtkWidget *widget,",
+          "line": 1182
+        },
+        {
+          "text": "xfce_notify_window_button_release(GtkWidget *widget,",
+          "line": 983
+        },
+        {
+          "text": "xfce_notify_window_draw (GtkWidget *widget,",
+          "line": 895
+        },
+        {
+          "text": "xfce_notify_window_ensure_widgets(XfceNotifyWindow *window) {",
+          "line": 1648
+        },
+        {
+          "text": "if (window->expire_id == 0 && window->expire_timeout > 0 && window->urgency != XFCE_NOTIFY_URGENCY_CRITICAL) {",
+          "line": 544
+        },
+        {
+          "text": "xfce_notify_window_set_expire_timeout(XfceNotifyWindow *window,",
+          "line": 1350
+        },
+        {
+          "text": "xfce_notify_window_set_urgency(XfceNotifyWindow *window,",
+          "line": 1372
+        },
+        {
+          "text": "xfce_notify_window_enter_leave(GtkWidget *widget,",
+          "line": 942
+        },
+        {
+          "text": "xfce_notify_window_motion_notify(GtkWidget *widget,",
+          "line": 959
+        },
+        {
+          "text": "xfce_notify_window_reset_fade_and_slide(XfceNotifyWindow *window) {",
+          "line": 1164
+        },
+        {
+          "text": "xfce_notify_window_expire_timeout(gpointer data)",
+          "line": 1031
+        },
+        {
+          "text": "xfce_notify_window_fade_timeout(gpointer data)",
+          "line": 1076
+        },
+        {
+          "text": "xfce_notify_window_set_geometry(XfceNotifyWindow *window, GdkRectangle *rectangle, GdkRectangle *monitor_workarea) {",
+          "line": 1774
+        },
+        {
+          "text": "xfce_notify_window_realize(GtkWidget *widget)",
+          "line": 804
+        },
+        {
+          "text": "gdk_window_set_override_redirect(gtk_widget_get_window(widget), window->override_redirect);",
+          "line": 817
+        },
+        {
+          "text": "gtk_layer_init_for_window(GTK_WINDOW(window));",
+          "line": 458
+        },
+        {
+          "text": "gtk_layer_set_layer(GTK_WINDOW(window), GTK_LAYER_SHELL_LAYER_OVERLAY);",
+          "line": 462
+        },
+        {
+          "text": "gtk_layer_set_anchor(GTK_WINDOW(window), GTK_LAYER_SHELL_EDGE_LEFT, TRUE);",
+          "line": 484
+        }
+      ],
+      "package": "notifyd",
+      "relative_path": "xfce4-notifyd/xfce-notify-window.c",
+      "url": "https://archive.xfce.org/src/apps/xfce4-notifyd/0.9/xfce4-notifyd-0.9.7.tar.bz2"
+    },
+    "hexface-notifications/content.rs": {
+      "path": "hexface-notifications/content.rs",
+      "sha256": "72f5a48afac6e5e867e872aec34024f4dedf1fee15807ff538716446b6d3f6b1",
+      "anchors": [
+        {
+          "line": 419,
+          "text": "fn gauge("
+        },
+        {
+          "line": 421,
+          "text": "let bar = hex_toolkit::ProgressBar::new();"
+        }
+      ]
+    },
+    "hexface-notifications/wayland.rs": {
+      "path": "hexface-notifications/wayland.rs",
+      "sha256": "61d22cb57dc79160980b4cdb691ac3584cd72229586ba8a89b85c3b2a07ca502",
+      "anchors": [
+        {
+          "line": 339,
+          "text": "if let Some(v) = n.hints.value"
+        },
+        {
+          "line": 252,
+          "text": "fn paint_entry("
+        },
+        {
+          "line": 342,
+          "text": "let bar = content::gauge("
+        },
+        {
+          "line": 18,
+          "text": "fn action_button("
+        },
+        {
+          "line": 581,
+          "text": "t.ticket == hit.ticket"
+        },
+        {
+          "line": 416,
+          "text": "self.choices[index].clicked()"
+        },
+        {
+          "line": 586,
+          "text": "if let Err(error) = button.clicked()"
+        }
+      ]
+    },
+    "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notification.c": {
+      "path": "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notification.c",
+      "sha256": "0556ff2cffb81bc02c12b0d443c2031f9d30aab4507d25dcf417ee7e0e8e10af",
+      "anchors": [
+        {
+          "text": "xfce_notification_update(XfceNotification *notification,",
+          "line": 715
+        },
+        {
+          "text": "xfce_notification_play_sound(XfceNotification *notification) {",
+          "line": 611
+        },
+        {
+          "text": "xfce_notification_set_sound_props(XfceNotification *notification, ca_proplist *sound_props) {",
+          "line": 630
+        },
+        {
+          "text": "xfce_notification_window_action_invoked(XfceNotifyWindow *window,",
+          "line": 644
+        },
+        {
+          "text": "xfce_notification_create_windows(XfceNotification *notification,",
+          "line": 800
+        }
+      ],
+      "package": "notifyd",
+      "relative_path": "xfce4-notifyd/xfce-notification.c",
+      "url": "https://archive.xfce.org/src/apps/xfce4-notifyd/0.9/xfce4-notifyd-0.9.7.tar.bz2"
+    },
+    "reference/upstream/xfdesktop-4.20.3/src/xfdesktop-application.c": {
+      "path": "reference/upstream/xfdesktop-4.20.3/src/xfdesktop-application.c",
+      "sha256": "768f16156ea918722a8bfef367d729dd3b603e7e55adad3d7a0f4a7ed31bf121",
+      "anchors": [
+        {
+          "text": "const GOptionEntry main_entries[]",
+          "line": 277
+        },
+        {
+          "text": "options_to_actions[]",
+          "line": 1251
+        },
+        {
+          "text": "xfdesktop_application_command_line(",
+          "line": 130
+        },
+        {
+          "text": "screen_monitor_added(",
+          "line": 989
+        },
+        {
+          "text": "screen_monitor_removed(",
+          "line": 1001
+        },
+        {
+          "text": "g_application_hold(G_APPLICATION(app))",
+          "line": 555
+        },
+        {
+          "text": "session_die(",
+          "line": 117
+        },
+        {
+          "text": "xfdesktop_application_shutdown(",
+          "line": 126
+        },
+        {
+          "text": "xfdesktop_handle_quit_signals(",
+          "line": 122
+        },
+        {
+          "text": "ACTION_NEXT",
+          "line": 86
+        },
+        {
+          "text": "xfdesktop_application_set_icon_style(",
+          "line": 158
+        },
+        {
+          "text": "do_menu_popup(",
+          "line": 1310
+        },
+        {
+          "text": "xfce_desktop_button_press_event(",
+          "line": 146
+        },
+        {
+          "text": "xfce_desktop_popup_menu(",
+          "line": 152
+        },
+        {
+          "text": "xfdesktop_application_startup(",
+          "line": 124
+        },
+        {
+          "text": "OPTION_VERSION",
+          "line": 92
+        },
+        {
+          "text": "gtk_layer_is_supported()",
+          "line": 1019
+        },
+        {
+          "text": "zwlr_layer_shell_v1",
+          "line": 1020
+        },
+        {
+          "text": "xfw_windowing_get() == XFW_WINDOWING_WAYLAND",
+          "line": 1017
+        },
+        {
+          "text": "mirror_set_monitors_compare(",
+          "line": 897
+        },
+        {
+          "text": "build_monitor_mirror_sets(",
+          "line": 919
+        },
+        {
+          "text": "xfce_sm_client_set_restart_style(app->sm_client, XFCE_SM_CLIENT_RESTART_IMMEDIATELY)",
+          "line": 1050
+        },
+        {
+          "text": "xfce_sm_client_set_restart_style(app->sm_client, XFCE_SM_CLIENT_RESTART_NORMAL)",
+          "line": 640
+        },
+        {
+          "text": "session_die(XfdesktopApplication *app) {",
+          "line": 433
+        }
+      ],
+      "package": "desktop",
+      "relative_path": "src/xfdesktop-application.c",
+      "url": "https://archive.xfce.org/src/xfce/xfdesktop/4.20/xfdesktop-4.20.3.tar.bz2"
+    },
+    "reference/upstream/xfdesktop-4.20.3/src/xfdesktop-file-icon-manager.c": {
+      "path": "reference/upstream/xfdesktop-4.20.3/src/xfdesktop-file-icon-manager.c",
+      "sha256": "a73bbc34213a79a12724d312be9bd8414fdbc99d7235146d9e19ec22644dc5d7",
+      "anchors": [
+        {
+          "text": "update_icon_monitors(",
+          "line": 1563
+        },
+        {
+          "text": "config_chooser_radio_toggled(",
+          "line": 1348
+        },
+        {
+          "text": "invalid-%s.yaml",
+          "line": 497
+        },
+        {
+          "text": "xfdesktop_file_icon_manager_activate_icons(",
+          "line": 273
+        },
+        {
+          "text": "xfdesktop_file_icon_manager_get_context_menu(",
+          "line": 269
+        },
+        {
+          "text": "xfdesktop_file_icon_manager_icon_moved(",
+          "line": 282
+        },
+        {
+          "text": "update_icon_position(",
+          "line": 317
+        },
+        {
+          "text": "xfdesktop_file_icon_manager_start_grid_resize(",
+          "line": 296
+        },
+        {
+          "text": "select_drag_action(",
+          "line": 2748
+        },
+        {
+          "text": "handle_files_drop_data(",
+          "line": 3019
+        },
+        {
+          "text": "xfdesktop_file_icon_manager_drag_drop_ask(",
+          "line": 259
+        },
+        {
+          "text": "fetch_xds_property(",
+          "line": 2972
+        },
+        {
+          "text": "handle_xdnd_direct_save_drop(",
+          "line": 3438
+        },
+        {
+          "text": "handle_xdnd_direct_save_drop_data(",
+          "line": 3109
+        },
+        {
+          "text": "handle_application_octet_stream_drop_data(",
+          "line": 3243
+        },
+        {
+          "text": "handle_netscape_url_drop_data(",
+          "line": 3296
+        },
+        {
+          "text": "xfdesktop_file_icon_menu_create_launcher(",
+          "line": 1079
+        },
+        {
+          "text": "xfdesktop_file_icon_menu_edit_launcher(",
+          "line": 1044
+        },
+        {
+          "text": "xfdesktop_file_icon_menu_other_app(",
+          "line": 815
+        },
+        {
+          "text": "xfdesktop_file_icon_menu_set_default_app(",
+          "line": 829
+        },
+        {
+          "text": "xfdesktop_file_icon_menu_fill_template_menu(",
+          "line": 1177
+        },
+        {
+          "text": "xfdesktop_file_icon_manager_create_folder(",
+          "line": 1102
+        },
+        {
+          "text": "xfdesktop_file_icon_manager_rename(",
+          "line": 683
+        },
+        {
+          "text": "xfdesktop_file_icon_manager_delete_selected(",
+          "line": 724
+        },
+        {
+          "text": "file_icon_manager_action_trash(",
+          "line": 2569
+        },
+        {
+          "text": "file_icon_manager_action_delete(",
+          "line": 2577
+        }
+      ],
+      "package": "desktop",
+      "relative_path": "src/xfdesktop-file-icon-manager.c",
+      "url": "https://archive.xfce.org/src/xfce/xfdesktop/4.20/xfdesktop-4.20.3.tar.bz2"
+    },
+    "hex-desktop/wayland_interaction.rs": {
+      "path": "hex-desktop/wayland_interaction.rs",
+      "sha256": "c52df040d56d553bf539b3cfada373f41121f70775d7bf58a58cdc4d71005007",
+      "anchors": [
+        {
+          "line": 773,
+          "text": "fn context_rows("
+        },
+        {
+          "line": 1837,
+          "text": "pub fn paint("
+        },
+        {
+          "line": 138,
+          "text": "let menu = NativeMenu::new"
+        },
+        {
+          "line": 152,
+          "text": "let item = MenuItem::new_with_label"
+        },
+        {
+          "line": 1072,
+          "text": "item.activate()?;"
+        },
+        {
+          "line": 1830,
+          "text": "for seat in retired"
+        },
+        {
+          "line": 253,
+          "text": "let grid = IconView::new()?;"
+        },
+        {
+          "line": 264,
+          "text": "grid.set_cursor(&path"
+        },
+        {
+          "line": 267,
+          "text": "grid.select_path(&path)?;"
+        },
+        {
+          "line": 597,
+          "text": "let placed = grid.place(&ids, &saved)?;"
+        },
+        {
+          "text": "Shortcut::Settings",
+          "line": 1111
+        },
+        {
+          "line": 1123,
+          "text": "settings-dashboard-requested"
+        }
+      ]
+    },
+    "reference/upstream/xfdesktop-4.20.3/src/xfdesktop-icon-view.c": {
+      "path": "reference/upstream/xfdesktop-4.20.3/src/xfdesktop-icon-view.c",
+      "sha256": "d0d674f5a3887715cc45cdf1d8103e03a16c371f5610a99c6e43c8db6994b5fb",
+      "anchors": [
+        {
+          "text": "xfdesktop_icon_view_size_grid(",
+          "line": 531
+        },
+        {
+          "text": "xfdesktop_icon_view_get_next_free_grid_position_for_grid(",
+          "line": 544
+        },
+        {
+          "text": "xfdesktop_icon_view_set_gravity(",
+          "line": 1250
+        },
+        {
+          "text": "xfdesktop_icon_view_button_press(",
+          "line": 440
+        },
+        {
+          "text": "xfdesktop_icon_view_button_release(",
+          "line": 442
+        },
+        {
+          "text": "xfdesktop_icon_view_motion_notify(",
+          "line": 450
+        },
+        {
+          "text": "xfdesktop_icon_view_select_between(",
+          "line": 568
+        },
+        {
+          "text": "xfdesktop_icon_view_set_single_click(",
+          "line": 1242
+        },
+        {
+          "text": "xfdesktop_icon_view_set_single_click_underline_hover(",
+          "line": 1246
+        },
+        {
+          "text": "xfdesktop_icon_view_keyboard_navigate(",
+          "line": 1787
+        },
+        {
+          "text": "xfdesktop_icon_view_move_cursor(",
+          "line": 564
+        },
+        {
+          "text": "xfdesktop_icon_view_key_press(",
+          "line": 444
+        },
+        {
+          "text": "xfdesktop_icon_view_drag_drop(",
+          "line": 477
+        },
+        {
+          "text": "xfdesktop_icon_view_focus_in(",
+          "line": 446
+        },
+        {
+          "text": "scale_factor_changed_cb(",
+          "line": 2777
+        }
+      ],
+      "package": "desktop",
+      "relative_path": "src/xfdesktop-icon-view.c",
+      "url": "https://archive.xfce.org/src/xfce/xfdesktop/4.20/xfdesktop-4.20.3.tar.bz2"
+    },
+    "reference/upstream/xfdesktop-4.20.3/common/xfdesktop-keyboard-shortcuts.c": {
+      "path": "reference/upstream/xfdesktop-4.20.3/common/xfdesktop-keyboard-shortcuts.c",
+      "sha256": "ce7a67178908f95cf0cd2e5cb43928985ed7f9425106f96cf87c88d5b97c2279",
+      "anchors": [
+        {
+          "text": "desktop_entries[]",
+          "line": 74
+        },
+        {
+          "text": "icon_view_entries[]",
+          "line": 87
+        },
+        {
+          "text": "watch_accel_map_file(",
+          "line": 70
+        }
+      ],
+      "package": "desktop",
+      "relative_path": "common/xfdesktop-keyboard-shortcuts.c",
+      "url": "https://archive.xfce.org/src/xfce/xfdesktop/4.20/xfdesktop-4.20.3.tar.bz2"
+    },
+    "reference/upstream/xfce4-panel-4.20.8/plugins/separator/separator.c": {
+      "path": "reference/upstream/xfce4-panel-4.20.8/plugins/separator/separator.c",
+      "sha256": "246646fd0b6c34b0fa41c557a49f7ee4342f50bd124a5ddd0cdd4cd9c85fc460",
+      "anchors": [
+        {
+          "text": "separator_plugin",
+          "line": 44
+        },
+        {
+          "text": "style = gtk_builder_get_object (builder, \"style\")",
+          "line": 373
+        }
+      ],
+      "package": "panel",
+      "relative_path": "plugins/separator/separator.c",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-panel/4.20/xfce4-panel-4.20.8.tar.bz2"
+    },
+    "apps/xfce_session/plugins.rs": {
+      "path": "apps/xfce_session/plugins.rs",
+      "sha256": "4c9661882857a44abefa94f462bf785ceaa1f3bea2872a6897f80b46e2cc04dc",
+      "anchors": [
+        {
+          "line": 1101,
+          "text": "fn separator_widget("
+        },
+        {
+          "line": 578,
+          "text": "let mode = clock_modes(settings.mode)?;"
+        },
+        {
+          "line": 1117,
+          "text": "let line = hex_toolkit::Separator::new"
+        },
+        {
+          "line": 1140,
+          "text": "slot.pack_start(OwnedWidget::new(line)"
+        },
+        {
+          "line": 1163,
+          "text": "hex_toolkit::panel_plugins::separator_marks("
+        },
+        {
+          "line": 1241,
+          "text": "fn separator_expands_without_stretching_the_rule"
+        },
+        {
+          "line": 19,
+          "text": "fn clock_modes("
+        },
+        {
+          "line": 31,
+          "text": "mode.append(Some(value.key()), label)?;"
+        },
+        {
+          "line": 608,
+          "text": "&mode.get_active_id().ok_or"
+        },
+        {
+          "line": 1211,
+          "text": "fn clock_choice_round_trips_independently_of_custom_fields"
+        },
+        {
+          "text": "let base = Entry::new(",
+          "line": 629
+        },
+        {
+          "text": "let styles = crate::settings_controls::separator",
+          "line": 780
+        },
+        {
+          "line": 640,
+          "text": "\"directorymenu-picker\""
+        },
+        {
+          "line": 667,
+          "text": "base: pick::directory(&base)?"
+        },
+        {
+          "line": 790,
+          "text": "\"separator-apply\""
+        }
+      ]
+    },
+    "reference/upstream/xfce4-panel-4.20.8/plugins/clock/clock.c": {
+      "path": "reference/upstream/xfce4-panel-4.20.8/plugins/clock/clock.c",
+      "sha256": "37d592385f5a863ae8ae3bf57e5835d3c6524ec6cec8d714558c4810cef7f560",
+      "anchors": [
+        {
+          "text": "clock_plugin_validate_timezone",
+          "line": 863
+        }
+      ],
+      "package": "panel",
+      "relative_path": "plugins/clock/clock.c",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-panel/4.20/xfce4-panel-4.20.8.tar.bz2"
+    },
+    "reference/upstream/xfce4-panel-4.20.8/plugins/clock/clock-fuzzy.c": {
+      "path": "reference/upstream/xfce4-panel-4.20.8/plugins/clock/clock-fuzzy.c",
+      "sha256": "17f1690b32a23cc448440c80885eb7c8efca36fd1e6f39f2d61b38c08b38530a",
+      "anchors": [
+        {
+          "text": "xfce_clock_fuzzy_get_property (",
+          "line": 36
+        }
+      ],
+      "package": "panel",
+      "relative_path": "plugins/clock/clock-fuzzy.c",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-panel/4.20/xfce4-panel-4.20.8.tar.bz2"
+    },
+    "hex-appfinder/completion.rs": {
+      "path": "hex-appfinder/completion.rs",
+      "sha256": "8537fdc4e8cc3da824b95fd46d0e26bbeb607b0f62c571a17901df984f295848",
+      "anchors": [
+        {
+          "line": 141,
+          "text": "fn complete_prefix("
+        }
+      ]
+    },
+    "hex-appfinder/input.rs": {
+      "path": "hex-appfinder/input.rs",
+      "sha256": "228e7af6eedde2bb1d686701b392b0c7b86162c3e7995049d437b3526fd198a9",
+      "anchors": [
+        {
+          "line": 232,
+          "text": "cats[next].activate()"
+        },
+        {
+          "line": 352,
+          "text": "pub(super) fn bind_results("
+        }
+      ]
+    },
+    "apps/hexface/tests/fixtures/appfinder_wayland.py": {
+      "path": "apps/hexface/tests/fixtures/appfinder_wayland.py",
+      "sha256": "5660e8a91f18bb3c78422745852f24708e3fe178edc06a5365c0025dda8c4d58",
+      "anchors": [
+        {
+          "line": 203,
+          "text": "def click_header(x):"
+        },
+        {
+          "line": 196,
+          "text": "key(40)  # eacute"
+        },
+        {
+          "line": 239,
+          "text": "wait(lambda: state().get(\"popup\") is not None)"
+        },
+        {
+          "line": 245,
+          "text": "state()[\"popup\"] is None"
+        }
+      ]
+    },
+    "hex-desktop/wayland_scene.rs": {
+      "path": "hex-desktop/wayland_scene.rs",
+      "sha256": "7f534ebef8278fa46198d3413a14b55e307d6bb99924817199eb69b5c8569f04",
+      "anchors": [
+        {
+          "line": 283,
+          "text": "pub(crate) fn render_widget("
+        }
+      ]
+    },
+    "hex-power_management/test_wayland_ui.py": {
+      "path": "hex-power_management/test_wayland_ui.py",
+      "sha256": "ab17351039ea84ec9458d6ceb71693eadab01a19398f47ff5b65be164f77951f",
+      "anchors": [
+        {
+          "line": 180,
+          "text": "toggle=\"toggle-/lock/sleep-activation\""
+        },
+        {
+          "line": 179,
+          "text": "assert \"apply-/lock/saver-activation/delay\" not in"
+        },
+        {
+          "line": 85,
+          "text": "# 22222 > 3600"
+        },
+        {
+          "line": 92,
+          "text": "# 1 < 9"
+        },
+        {
+          "line": 108,
+          "text": "def assert_scale():"
+        },
+        {
+          "line": 207,
+          "text": "wait(lambda:int(level.read_text())==51"
+        }
+      ]
+    },
+    "hexface-notifications/theme.rs": {
+      "path": "hexface-notifications/theme.rs",
+      "sha256": "0a9f243fb2ed0f413834422d45ef32a967d1ed7bc7570d89e1f4d3995ba30553",
+      "anchors": [
+        {
+          "line": 117,
+          "text": "#notification-progress trough progress"
+        }
+      ]
+    },
+    "apps/xfce_session/notifications.rs": {
+      "path": "apps/xfce_session/notifications.rs",
+      "sha256": "6e39188c8e9dcf51b5430cc6df4989ec8b937e435f660c3b047f57364efb018b",
+      "anchors": [
+        {
+          "line": 345,
+          "text": "content::gauge(value, &provider)?"
+        }
+      ]
+    },
+    "hexface-notifications/test_service.py": {
+      "path": "hexface-notifications/test_service.py",
+      "sha256": "f979e80fa14c448e1bcb3667feefd575586baf63bdff42db3bfab548795668a5",
+      "anchors": [
+        {
+          "line": 449,
+          "text": "for percent in [-10,0,50,100,150]:"
+        }
+      ]
+    },
+    "hexface-notifications/test_platform.py": {
+      "path": "hexface-notifications/test_platform.py",
+      "sha256": "884ed3ad2a74938ab40c4fd32800992a01c87054e3398784699b64147e842838",
+      "anchors": [
+        {
+          "line": 158,
+          "text": "for percent in (0,50,100):"
+        },
+        {
+          "line": 136,
+          "text": "stale replacement release"
+        },
+        {
+          "line": 174,
+          "text": "single dismissal passed"
+        }
+      ]
+    },
+    "hexface-notifications/test_lifetime.py": {
+      "path": "hexface-notifications/test_lifetime.py",
+      "sha256": "7dd0e2a43c072aef6e8a0500807a77dba763ae9aaeaed12c2d6ab0dc1cbc69dc",
+      "anchors": [
+        {
+          "line": 44,
+          "text": "def check_timeout():"
+        }
+      ]
+    },
+    "apps/hexface/tests/hex_desktop_wayland_native_interaction.rs": {
+      "path": "apps/hexface/tests/hex_desktop_wayland_native_interaction.rs",
+      "sha256": "5f548835809e42d85ea17cf7431663da508cf83096527f284954046492a3f4d2",
+      "anchors": [
+        {
+          "line": 686,
+          "text": "for point in ["
+        },
+        {
+          "line": 746,
+          "text": "captions(&nested"
+        },
+        {
+          "line": 921,
+          "text": "Removing a file while its popup is open"
+        },
+        {
+          "line": 810,
+          "text": "Saved column one"
+        },
+        {
+          "line": 841,
+          "text": "Shift+Right"
+        },
+        {
+          "line": 844,
+          "text": "painted(s, &second, false, true)"
+        },
+        {
+          "line": 900,
+          "text": "drop finished at admission"
+        },
+        {
+          "line": 433,
+          "text": "fn outlined_icon("
+        },
+        {
+          "line": 1048,
+          "text": "fn settings_dashboard_filters_launches_and_rejects_retired_rows"
+        },
+        {
+          "line": 637,
+          "text": "fn native_inventory_has_readable_nested_menus"
+        }
+      ]
+    },
+    "tests/verify_panel_control.rs": {
+      "path": "tests/verify_panel_control.rs",
+      "sha256": "115420402e84a49f09b8760641a28bafbf694344629e58a7838762e4ad77e378",
+      "anchors": [
+        {
+          "line": 1118,
+          "text": "fn managed_plugins_configure_live_reorder_remove_and_open_native_calendar"
+        },
+        {
+          "line": 1335,
+          "text": "clock settings applied through native controls"
+        }
+      ]
+    },
+    "hex-desktop/caption.rs": {
+      "path": "hex-desktop/caption.rs",
+      "sha256": "ba766050989f66285795c7648589dc2bfb8cc6147927f03e4bfe3d0838466cee",
+      "anchors": [
+        {
+          "line": 103,
+          "text": "pub(super) fn outline("
+        },
+        {
+          "line": 8,
+          "text": "pub(crate) fn label("
+        },
+        {
+          "line": 65,
+          "text": "fn desktop_captions_have_black_edges"
+        }
+      ]
+    },
+    "reference/upstream/xfce4-settings-4.20.5/dialogs/appearance-settings/main.c": {
+      "path": "reference/upstream/xfce4-settings-4.20.5/dialogs/appearance-settings/main.c",
+      "sha256": "df8b2403ef4ee1af4d07a6997cd227ce939df4cb45c1520fb59017832a96d47a",
+      "anchors": [
+        {
+          "text": "\"gtk_fontname_button\"",
+          "line": 1575
+        },
+        {
+          "text": "\"gtk_monospace_fontname_button\"",
+          "line": 1580
+        }
+      ],
+      "relative_path": "dialogs/appearance-settings/main.c",
+      "package": "settings",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-settings/4.20/xfce4-settings-4.20.5.tar.bz2"
+    },
+    "apps/xfce_session/appearance.rs": {
+      "path": "apps/xfce_session/appearance.rs",
+      "sha256": "968877bbda2ebece6a69c2712a668bb284b03b99b33bbfe4e95ce7c969eaf971",
+      "anchors": [
+        {
+          "text": "\"appearance-font\"",
+          "line": 36
+        },
+        {
+          "text": "\"appearance-monospace\"",
+          "line": 52
+        },
+        {
+          "text": "&preferences.desktop_color",
+          "line": 464
+        },
+        {
+          "text": "\"desktop-directory\"",
+          "line": 473
+        },
+        {
+          "line": 44,
+          "text": "\"interface-font-picker\""
+        },
+        {
+          "line": 60,
+          "text": "\"monospace-font-picker\""
+        },
+        {
+          "line": 112,
+          "text": "font_dpi: u32::try_from"
+        },
+        {
+          "line": 493,
+          "text": "\"desktop-color-picker\""
+        },
+        {
+          "line": 508,
+          "text": "\"desktop-folder-picker\""
+        },
+        {
+          "line": 528,
+          "text": "Some(pick::directory(&directory)?)"
+        }
+      ]
+    },
+    "reference/upstream/xfdesktop-4.20.3/settings/xfdesktop-background-settings.c": {
+      "path": "reference/upstream/xfdesktop-4.20.3/settings/xfdesktop-background-settings.c",
+      "sha256": "3aa0be149fda0c81aa6d10fb01bbe73cdd15f274f22fcb4fecf81d6563f36850",
+      "anchors": [
+        {
+          "text": "gtk_color_chooser_set_rgba",
+          "line": 1289
+        },
+        {
+          "text": "create_file_chooser_button(",
+          "line": 221
+        },
+        {
+          "text": "gtk_file_chooser_get_filename",
+          "line": 992
+        }
+      ],
+      "relative_path": "settings/xfdesktop-background-settings.c",
+      "package": "desktop",
+      "url": "https://archive.xfce.org/src/xfce/xfdesktop/4.20/xfdesktop-4.20.3.tar.bz2"
+    },
+    "reference/upstream/xfce4-panel-4.20.8/panel/panel-preferences-dialog.c": {
+      "path": "reference/upstream/xfce4-panel-4.20.8/panel/panel-preferences-dialog.c",
+      "sha256": "5b55bfd1d274f3f37cc773c0018a637461c6328781d9b880ade9b288da117336",
+      "anchors": [
+        {
+          "text": "\"background-rgba\"",
+          "line": 525
+        },
+        {
+          "text": "\"background-image\"",
+          "line": 299
+        },
+        {
+          "text": "(dialog, \"mode\", \"active\"",
+          "line": 513
+        },
+        {
+          "text": "(dialog, \"autohide-behavior\", \"active\"",
+          "line": 516
+        }
+      ],
+      "relative_path": "panel/panel-preferences-dialog.c",
+      "package": "panel",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-panel/4.20/xfce4-panel-4.20.8.tar.bz2"
+    },
+    "hex-desktop/preferences_ui.rs": {
+      "path": "hex-desktop/preferences_ui.rs",
+      "sha256": "a29e35898ca94f9af29b3b1feacb5377b2c290be84c716a88336c8c3a692c7af",
+      "anchors": [
+        {
+          "text": "Value (colors:",
+          "line": 262
+        },
+        {
+          "text": "\"Wallpaper folder\"",
+          "line": 307
+        },
+        {
+          "text": "\"Browse folder previews\"",
+          "line": 330
+        },
+        {
+          "text": "crate::settings_choosers::directory(&self.view.folder)?",
+          "line": 1086
+        },
+        {
+          "line": 805,
+          "text": "self.view.color.widget().set_visible"
+        },
+        {
+          "line": 322,
+          "text": "folder_picker.connect_file_set"
+        }
+      ]
+    },
+    "apps/xfce_session/customization.rs": {
+      "path": "apps/xfce_session/customization.rs",
+      "sha256": "a83b4d1237fe34ed9b7d28e240e0362ff030966fe598b137f3fc54ad49c6469c",
+      "anchors": [
+        {
+          "text": "\"panel-background-color\"",
+          "line": 660
+        },
+        {
+          "text": "\"panel-foreground-color\"",
+          "line": 675
+        },
+        {
+          "text": "\"panel-background-image\"",
+          "line": 690
+        },
+        {
+          "line": 651,
+          "text": "pick::panel_style"
+        },
+        {
+          "line": 667,
+          "text": "\"panel-background-picker\""
+        },
+        {
+          "line": 682,
+          "text": "\"panel-foreground-picker\""
+        },
+        {
+          "line": 700,
+          "text": "\"panel-image-picker\""
+        },
+        {
+          "line": 752,
+          "text": "updated_appearance.image_ready()?"
+        }
+      ]
+    },
+    "reference/upstream/xfce4-settings-4.20.5/dialogs/color-settings/main.c": {
+      "path": "reference/upstream/xfce4-settings-4.20.5/dialogs/color-settings/main.c",
+      "sha256": "aa24cb448613be57fe8eb7caf584fb5ecd9e5bf4dd7b2b311936618e6c4ae691",
+      "anchors": [
+        {
+          "text": "color_settings_file_chooser_get_icc_profile",
+          "line": 115
+        }
+      ],
+      "relative_path": "dialogs/color-settings/main.c",
+      "package": "settings",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-settings/4.20/xfce4-settings-4.20.5.tar.bz2"
+    },
+    "apps/xfce_session/color_settings.rs": {
+      "path": "apps/xfce_session/color_settings.rs",
+      "sha256": "c6ba50c5bce37638c5df78e7fd21f9a043643ebcddadd0cf6183bbf1648eca84",
+      "anchors": [
+        {
+          "text": "\"color-file\"",
+          "line": 398
+        },
+        {
+          "text": "\"color-import\"",
+          "line": 419
+        },
+        {
+          "line": 486,
+          "text": "pick::profile("
+        },
+        {
+          "line": 578,
+          "text": "IMPORT_BUTTON => ColorEdit::Import"
+        }
+      ]
+    },
+    "reference/upstream/xfce4-panel-4.20.8/plugins/directorymenu/directorymenu.c": {
+      "path": "reference/upstream/xfce4-panel-4.20.8/plugins/directorymenu/directorymenu.c",
+      "sha256": "9e7b84d7ade2ccdecaf44b2fef8bf02276a90a450eaed203f2c8d719d3105d16",
+      "anchors": [
+        {
+          "text": "\"base-directory\"",
+          "line": 132
+        }
+      ],
+      "relative_path": "plugins/directorymenu/directorymenu.c",
+      "package": "panel",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-panel/4.20/xfce4-panel-4.20.8.tar.bz2"
+    },
+    "apps/xfce_session/panel.rs": {
+      "path": "apps/xfce_session/panel.rs",
+      "sha256": "e8d0bfd3ee925dc6e34c69c6a5d1ac05d5aa75610aa49a7c6b7057b45de682ef",
+      "anchors": [
+        {
+          "text": "crate::settings_controls::placement(",
+          "line": 787
+        },
+        {
+          "text": "(\"Orientation\", &mode)",
+          "line": 788
+        },
+        {
+          "text": "let autohide = crate::settings_controls::autohide",
+          "line": 851
+        },
+        {
+          "line": 787,
+          "text": "crate::settings_controls::placement("
+        },
+        {
+          "line": 788,
+          "text": "(\"Orientation\", &mode)"
+        },
+        {
+          "line": 851,
+          "text": "let autohide = crate::settings_controls::autohide"
+        }
+      ]
+    },
+    "reference/upstream/xfce4-panel-4.20.8/plugins/tasklist/tasklist.c": {
+      "path": "reference/upstream/xfce4-panel-4.20.8/plugins/tasklist/tasklist.c",
+      "sha256": "a5cac5cec99485c13be945b73773cf80a83cfe4adf61567fb514119245305f5c",
+      "anchors": [
+        {
+          "text": "TASKLIST_DIALOG_BIND (\"sort-order\"",
+          "line": 254
+        }
+      ],
+      "relative_path": "plugins/tasklist/tasklist.c",
+      "package": "panel",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-panel/4.20/xfce4-panel-4.20.8.tar.bz2"
+    },
+    "apps/xfce_session/tasks.rs": {
+      "path": "apps/xfce_session/tasks.rs",
+      "sha256": "bd34841b77934670c004eb7a1fe641c4d7d4d8891896f4e0b55bc65845742a26",
+      "anchors": [
+        {
+          "text": "let order = crate::settings_controls::sorting",
+          "line": 1203
+        },
+        {
+          "line": 1203,
+          "text": "let order = crate::settings_controls::sorting"
+        }
+      ]
+    },
+    "reference/upstream/xfce4-settings-4.20.5/dialogs/display-settings/main.c": {
+      "path": "reference/upstream/xfce4-settings-4.20.5/dialogs/display-settings/main.c",
+      "sha256": "b37358e44201bf21b497965ec4d8ec055ea59fe588d3207d8d8db56b3cf115b2",
+      "anchors": [
+        {
+          "text": "xfce_display_settings_set_position (settings, n, x, y)",
+          "line": 1353
+        }
+      ],
+      "relative_path": "dialogs/display-settings/main.c",
+      "package": "settings",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-settings/4.20/xfce4-settings-4.20.5.tar.bz2"
+    },
+    "apps/xfce_session/display_settings.rs": {
+      "path": "apps/xfce_session/display_settings.rs",
+      "sha256": "159b152a8d5aabe824dffd51d7d7aa82718e90f1baba716d5f5b48fb111964fb",
+      "anchors": [
+        {
+          "text": "crate::settings_controls::position(snapshot.maximum[0]",
+          "line": 597
+        },
+        {
+          "text": "crate::settings_controls::position(snapshot.maximum[1]",
+          "line": 599
+        },
+        {
+          "text": "fn display_confirmation(",
+          "line": 433
+        },
+        {
+          "line": 597,
+          "text": "crate::settings_controls::position(snapshot.maximum[0]"
+        },
+        {
+          "line": 599,
+          "text": "crate::settings_controls::position(snapshot.maximum[1]"
+        }
+      ]
+    },
+    "reference/upstream/xfce4-settings-4.20.5/xfce4-settings-manager/xfce-settings-manager-dialog.c": {
+      "path": "reference/upstream/xfce4-settings-4.20.5/xfce4-settings-manager/xfce-settings-manager-dialog.c",
+      "sha256": "f87de2f53f7c6cb76ac8aea0dc1ed59e018664542878db858ace474ea7cc373f",
+      "anchors": [
+        {
+          "text": "gtk_search_entry_new ()",
+          "line": 243
+        },
+        {
+          "text": "xfce_settings_manager_dialog_spawn (XfceSettingsManagerDialog",
+          "line": 842
+        }
+      ],
+      "relative_path": "xfce4-settings-manager/xfce-settings-manager-dialog.c",
+      "package": "settings",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-settings/4.20/xfce4-settings-4.20.5.tar.bz2"
+    },
+    "apps/xfce_session/settings_dashboard.rs": {
+      "path": "apps/xfce_session/settings_dashboard.rs",
+      "sha256": "714f23d76260febd791e32cc238b4e4c35f490cd3d98a05293a641a2d4f99a1d",
+      "anchors": [
+        {
+          "text": "fn settings_manager(",
+          "line": 16
+        },
+        {
+          "text": "fn launch_settings_module(",
+          "line": 176
+        }
+      ]
+    },
+    "apps/hexface/src/settings_catalog.rs": {
+      "path": "apps/hexface/src/settings_catalog.rs",
+      "sha256": "3febeb982d6eda2665c5272c8c4cdcea1f3443209c89e0106479a31ba2f5c566",
+      "anchors": [
+        {
+          "text": "pub fn matches(",
+          "line": 32
+        },
+        {
+          "text": "pub fn revalidate(",
+          "line": 311
+        },
+        {
+          "line": 205,
+          "text": "pub fn resolve("
+        }
+      ]
+    },
+    "apps/hexface/src/settings_choosers.rs": {
+      "path": "apps/hexface/src/settings_choosers.rs",
+      "sha256": "344f20c0280ecb0af8869000d65bd63be7c49ecc33fe08480e950bc397d9609d",
+      "anchors": [
+        {
+          "line": 21,
+          "text": "FontButton::new("
+        },
+        {
+          "line": 305,
+          "text": "fn font_accept_cancel_and_reset_are_independent"
+        },
+        {
+          "line": 96,
+          "text": "ColorButton::new()"
+        },
+        {
+          "line": 327,
+          "text": "fn swatches_preserve_alpha_locks_and_panel_style"
+        },
+        {
+          "line": 163,
+          "text": "FileChooserButton::new("
+        },
+        {
+          "line": 427,
+          "text": "fn png_and_icc_selections_only_stage_local_paths"
+        },
+        {
+          "line": 237,
+          "text": "FileChooserNative::new("
+        },
+        {
+          "line": 138,
+          "text": "pub(crate) fn directory("
+        },
+        {
+          "line": 389,
+          "text": "fn folder_selection_is_local_and_cancel_preserves_draft"
+        }
+      ]
+    },
+    "apps/hexface/tests/appearance_gtk_policy.rs": {
+      "path": "apps/hexface/tests/appearance_gtk_policy.rs",
+      "sha256": "3a6596d01988022f6470790cc93e1fc3c1d5cd9e888b6169b3aa07da0c77bd5b",
+      "anchors": [
+        {
+          "line": 63,
+          "text": "fn installed_theme_icon_cursor_and_font_validation"
+        }
+      ]
+    },
+    "apps/hexface/tests/hex_desktop_preferences.rs": {
+      "path": "apps/hexface/tests/hex_desktop_preferences.rs",
+      "sha256": "b57f1468a1359300dde3a5a0f92933b20540af853e50ce9e7e18ef9f9d238e70",
+      "anchors": [
+        {
+          "line": 117,
+          "text": "fn numeric_enum_boolean_and_rgba_edits"
+        }
+      ]
+    },
+    "apps/hexface/tests/panel_customization_native.rs": {
+      "path": "apps/hexface/tests/panel_customization_native.rs",
+      "sha256": "1c7bac551f3fbf0ef54784cb3330456eb91c1d9df63af6734b23cd095445e369",
+      "anchors": [
+        {
+          "line": 401,
+          "text": "fn native_background_color_image"
+        },
+        {
+          "line": 3238,
+          "text": "fn native_directory_and_window_menus"
+        },
+        {
+          "line": 3356,
+          "text": "fn native_separator_styles_negotiate_spans_visibility_and_fractional_orientations"
+        },
+        {
+          "line": 1268,
+          "text": "fn native_task_groups_filter_applications_outputs_workspaces_urgency_and_live_title_order"
+        }
+      ]
+    },
+    "apps/xfce_session/settings_access.rs": {
+      "path": "apps/xfce_session/settings_access.rs",
+      "sha256": "6749b76ee53cefb2ecdf820db36f019f1c946c9a25fa1b8780fc35245ca54ad3",
+      "anchors": [
+        {
+          "line": 289,
+          "text": ".get_ancestor::<ComboBoxText>()"
+        }
+      ]
+    },
+    "apps/hexface/tests/panel_customization.rs": {
+      "path": "apps/hexface/tests/panel_customization.rs",
+      "sha256": "ccb28b950b6f7f3c95a19f3e300ab3c85e9de3c1304ac211115bd15a895cbf4b",
+      "anchors": [
+        {
+          "line": 75,
+          "text": "fn appearance_validates_colors_pngs"
+        }
+      ]
+    },
+    "apps/hexface/tests/hex_desktop_native.rs": {
+      "path": "apps/hexface/tests/hex_desktop_native.rs",
+      "sha256": "c77836dab33cd2e2bcb9dbde969586f057a779b93066c82e57dc7f4c1b4a4b15",
+      "anchors": [
+        {
+          "line": 9487,
+          "text": "fn native_xd47_folder_preview"
+        }
+      ]
+    },
+    "apps/hexface/tests/color_settings_native.rs": {
+      "path": "apps/hexface/tests/color_settings_native.rs",
+      "sha256": "83274998e6489fb5656e484a02317a1187ea764e045b73f6ae488b8b42c325d6",
+      "anchors": [
+        {
+          "line": 328,
+          "text": "fn native_keyboard_import_default"
+        }
+      ]
+    },
+    "apps/hexface/tests/color_policy.rs": {
+      "path": "apps/hexface/tests/color_policy.rs",
+      "sha256": "2564ce74566d9f9b7388bd0f3942e52aa45cf0b780223af4c7b944bc1f786205",
+      "anchors": [
+        {
+          "line": 38,
+          "text": "fn corrupt_truncated_unsupported_intent"
+        }
+      ]
+    },
+    "apps/hexface/src/settings_controls.rs": {
+      "path": "apps/hexface/src/settings_controls.rs",
+      "sha256": "25b907e44ac60092d0685e3abbc978ba32f266d5b6ef6964177d8418cf63512b",
+      "anchors": [
+        {
+          "line": 56,
+          "text": "fn placement("
+        },
+        {
+          "line": 31,
+          "text": "fn orientations("
+        },
+        {
+          "line": 192,
+          "text": "fn edge_changes_offer_only_supported_orientations"
+        },
+        {
+          "line": 97,
+          "text": "fn autohide("
+        },
+        {
+          "line": 218,
+          "text": "fn choices_round_trip_saved_ids_without_duplicate_changes"
+        },
+        {
+          "line": 135,
+          "text": "fn sorting("
+        },
+        {
+          "line": 154,
+          "text": "fn separator("
+        },
+        {
+          "line": 164,
+          "text": "fn position("
+        },
+        {
+          "line": 173,
+          "text": "fn coordinate("
+        },
+        {
+          "line": 260,
+          "text": "fn coordinates_commit_signed_integers_and_reject_invalid_drafts"
+        }
+      ]
+    },
+    "apps/hexface/tests/panel_layout.rs": {
+      "path": "apps/hexface/tests/panel_layout.rs",
+      "sha256": "15a494b80d2a0f96ce3a221582755756cbe02790f2f38d14f391af942922c8c9",
+      "anchors": [
+        {
+          "line": 42,
+          "text": "fn all_edges_and_floating_positions_follow_exact_density_and_negative_origins"
+        }
+      ]
+    },
+    "apps/hexface/tests/panel_visibility.rs": {
+      "path": "apps/hexface/tests/panel_visibility.rs",
+      "sha256": "149aa6d701780266b69402c7861588288e226626570aea2f205e90cea8194213",
+      "anchors": [
+        {
+          "line": 24,
+          "text": "fn never_always_and_intelligent_obey_delays_and_cancel_obsolete_targets"
+        }
+      ]
+    },
+    "apps/hexface/tests/panel_tasks.rs": {
+      "path": "apps/hexface/tests/panel_tasks.rs",
+      "sha256": "b7e9efcde69deedf4bdac7b423fe218c2a565e62d1616f03e854c74b31ae5e01",
+      "anchors": [
+        {
+          "line": 137,
+          "text": "fn every_sort_is_stable_under_stacking_changes"
+        }
+      ]
+    },
+    "apps/xfce_session/application_panel.rs": {
+      "path": "apps/xfce_session/application_panel.rs",
+      "sha256": "31e56de943a21609231d1e67701c7b783bcfad7036a1d1dce270a5e2fb17b732",
+      "anchors": [
+        {
+          "line": 105,
+          "text": "settings.show_title = false;"
+        }
+      ]
+    },
+    "apps/hexface/tests/panel_session_menus.rs": {
+      "path": "apps/hexface/tests/panel_session_menus.rs",
+      "sha256": "049907480e1c53142942e37afa3a062c059cc0edff2bd31045f354afe7f32fd5",
+      "anchors": [
+        {
+          "line": 438,
+          "text": "fn separator_styles_rotate_and_remain_inside_tiny_or_fractional_density_bounds"
+        }
+      ]
+    },
+    "apps/hexface/tests/display_modes.rs": {
+      "path": "apps/hexface/tests/display_modes.rs",
+      "sha256": "7ff3addb893c872452a219f514111e6b3c3bfc254966b78677d4add5c544b894",
+      "anchors": [
+        {
+          "line": 14,
+          "text": "fn plans_normalize_negative_coordinates_rotate_and_reflect_with_exact_primary"
+        }
+      ]
+    },
+    "apps/hexface/tests/settings_display_native.rs": {
+      "path": "apps/hexface/tests/settings_display_native.rs",
+      "sha256": "70b55efd2649c54974004049919ae551ca0eb04d27c8860d71ccaaaa92cb78b2",
+      "anchors": [
+        {
+          "line": 322,
+          "text": "fn native_display_editor_applies_mirror_reverts"
+        }
+      ]
+    },
+    "apps/xfce_session/settings_wayland.rs": {
+      "path": "apps/xfce_session/settings_wayland.rs",
+      "sha256": "d8e3f9a4401a76313dd582738bae81ef7cd4c2534841d8f8a54c4bf1f9796d21",
+      "anchors": [
+        {
+          "line": 84,
+          "text": "SearchEntry::new("
+        },
+        {
+          "line": 131,
+          "text": "fn filter("
+        },
+        {
+          "line": 532,
+          "text": "let list = ListBox::new()"
+        },
+        {
+          "line": 199,
+          "text": "fn activate("
+        },
+        {
+          "line": 233,
+          "text": "fn check_children("
+        }
+      ]
+    },
+    "apps/hexface/src/panel_applications.rs": {
+      "path": "apps/hexface/src/panel_applications.rs",
+      "sha256": "022b4b1085c7d5ae3c05aca4ba6e8091a2d4e83305414eda445cd48271a7c5c3",
+      "anchors": [
+        {
+          "line": 1314,
+          "text": "fn watch_wayland("
+        }
+      ]
+    },
+    "apps/hexface/tests/settings_catalog.rs": {
+      "path": "apps/hexface/tests/settings_catalog.rs",
+      "sha256": "a23443d53082fe531b468e49a518b5187caf61c88a2a36a32136a7028d0a2341",
+      "anchors": [
+        {
+          "line": 131,
+          "text": "fn discovery_revalidates_removed_or_changed_settings_entries_before_launch"
+        }
+      ]
+    },
+    "apps/xfce_session/navigation.rs": {
+      "path": "apps/xfce_session/navigation.rs",
+      "sha256": "1535ed9aaf6d3d1918aecb2b13c923b3a4708ada37b005bad49a8a47cd4d51f7",
+      "anchors": [
+        {
+          "line": 440,
+          "text": "self.task_view.first_task_space()"
+        }
+      ]
+    }
+  },
+  "behaviors": [
+    {
+      "id": "GW01",
+      "area": "M01 · Thunar",
+      "behavior": "Checkable menus",
+      "comment": "CheckMenuItem shows enabled options and the active view independently of the highlighted command.",
+      "contract_kind": "hextk-extension",
+      "priority": "P0",
+      "trigger": "Open the View menu, toolbar editor or status options",
+      "expected": "CheckMenuItem shows enabled options and the active view independently of the highlighted command.",
+      "edge_cases": "Moving the cursor must leave the checked setting unchanged.",
+      "rust_plan": "CheckMenuItem shows enabled options and the active view independently of the highlighted command.",
+      "acceptance": "Move the menu cursor, toggle Preview and reopen View. Verify the state follows the setting.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-list-model.c",
+          "anchor": 1
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-thunar/ui/native.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-thunar/ui/native.rs",
+          "anchor": 1
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --offline --locked -p hexface --lib native::tests::native_folder_views",
+          "HEXTK_GPU=cpu python3 -B hexface-thunar/test_browser.py target/bundle/current --chrome",
+          "HEXTK_GPU=cpu python3 -B tools/run_wayland_fixture.py --sway \"$(realpath ../xd57-audit/compositor/root/usr/bin/sway)\" --library-dir \"$(realpath ../xd57-audit/compositor/root/usr/lib/x86_64-linux-gnu)\" -- /usr/bin/python3 -B hexface-thunar/test_browser.py target/bundle/current --wayland"
+        ]
+      }
+    },
+    {
+      "id": "GW02",
+      "area": "M01 · Thunar",
+      "behavior": "Mixed permissions",
+      "comment": "CheckButton shows the mixed state for a selection with different permissions. Unchanged bits stay untouched.",
+      "contract_kind": "hextk-extension",
+      "priority": "P0",
+      "trigger": "Select files with different permissions",
+      "expected": "CheckButton shows the mixed state for a selection with different permissions. Unchanged bits stay untouched.",
+      "edge_cases": "Keep untouched bits and distinguish an unchecked option from a mixed selection.",
+      "rust_plan": "CheckButton shows the mixed state for a selection with different permissions. Unchanged bits stay untouched.",
+      "acceptance": "Select files with different modes. Change a single permission and compare the remaining bits.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-permissions-chooser.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-thunar/ui/native.rs",
+          "anchor": 2
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-thunar/ui/native.rs",
+          "anchor": 1
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --offline --locked -p hexface --lib native::tests::native_folder_views",
+          "HEXTK_GPU=cpu python3 -B hexface-thunar/test_browser.py target/bundle/current --dialogs",
+          "HEXTK_GPU=cpu python3 -B tools/run_wayland_fixture.py --sway \"$(realpath ../xd57-audit/compositor/root/usr/bin/sway)\" --library-dir \"$(realpath ../xd57-audit/compositor/root/usr/lib/x86_64-linux-gnu)\" -- /usr/bin/python3 -B hexface-thunar/test_browser.py target/bundle/current --wayland"
+        ]
+      }
+    },
+    {
+      "id": "GW03",
+      "area": "M01 · Thunar",
+      "behavior": "Dialog tabs",
+      "comment": "Notebook displays the selected properties page and switches pages without a folder tab close button.",
+      "contract_kind": "hextk-extension",
+      "priority": "P0",
+      "trigger": "Switch properties pages",
+      "expected": "Notebook displays the selected properties page and switches pages without a folder tab close button.",
+      "edge_cases": "Keep the active page visible and do not add a tab close button.",
+      "rust_plan": "Notebook displays the selected properties page and switches pages without a folder tab close button.",
+      "acceptance": "Change pages with the mouse and keyboard. Verify that the dialog retains pending edits.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-properties-dialog.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-thunar/ui/native.rs",
+          "anchor": 3
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-thunar/ui/native.rs",
+          "anchor": 1
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --offline --locked -p hexface --lib native::tests::native_folder_views",
+          "HEXTK_GPU=cpu python3 -B hexface-thunar/test_browser.py target/bundle/current --dialogs",
+          "HEXTK_GPU=cpu python3 -B tools/run_wayland_fixture.py --sway \"$(realpath ../xd57-audit/compositor/root/usr/bin/sway)\" --library-dir \"$(realpath ../xd57-audit/compositor/root/usr/lib/x86_64-linux-gnu)\" -- /usr/bin/python3 -B hexface-thunar/test_browser.py target/bundle/current --wayland"
+        ]
+      }
+    },
+    {
+      "id": "GW04",
+      "area": "M02 · App Finder",
+      "behavior": "X11 search and Run field",
+      "comment": "SearchEntry owns the search field and clear icon. Keep Run completion and the adjacent mode button.",
+      "contract_kind": "hextk-extension",
+      "priority": "P0",
+      "trigger": "Edit the query, clear it or switch to Run",
+      "expected": "SearchEntry owns the search field and clear icon. Keep Run completion and the adjacent mode button.",
+      "edge_cases": "Discard the suggested suffix when returning to search. A closed popup cannot launch a command.",
+      "rust_plan": "SearchEntry owns the search field and clear icon. Keep Run completion and the adjacent mode button.",
+      "acceptance": "Edit a query, clear it, switch to Run and test completion, cancellation and keyboard focus.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 2
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 5
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 6
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 7
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/xfce_session/launcher.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hex-appfinder/completion.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/tests/fixtures/appfinder.py",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/tests/fixtures/appfinder.py",
+          "anchor": 2
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "python3 -B apps/hexface/tests/fixtures/appfinder.py target/debug/hex-appfinder target/debug/hextk-desktop-session --search",
+          "python3 -B apps/hexface/tests/fixtures/appfinder.py target/debug/hex-appfinder target/debug/hextk-desktop-session --windows"
+        ]
+      }
+    },
+    {
+      "id": "GW05",
+      "area": "M02 · App Finder",
+      "behavior": "X11 category navigation",
+      "comment": "ListBox rows expose selection directly. A native separator divides the built-in groups from application categories.",
+      "contract_kind": "hextk-extension",
+      "priority": "P0",
+      "trigger": "Click a category or use the arrow keys",
+      "expected": "ListBox rows expose selection directly. A native separator divides the built-in groups from application categories.",
+      "edge_cases": "Restore by category identity after a reload. A removed category must release focus.",
+      "rust_plan": "ListBox rows expose selection directly. A native separator divides the built-in groups from application categories.",
+      "acceptance": "Filter by category, reload the catalog and check the remembered row and accessible name.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-category-model.c",
+          "anchor": 0
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-category-model.c",
+          "anchor": 1
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-model.c",
+          "anchor": 14
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-model.c",
+          "anchor": 15
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/xfce_session/launcher.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hex-appfinder/input.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/tests/fixtures/appfinder.py",
+          "anchor": 1
+        },
+        {
+          "file": "apps/hexface/tests/fixtures/appfinder.py",
+          "anchor": 2
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "python3 -B apps/hexface/tests/fixtures/appfinder.py target/debug/hex-appfinder target/debug/hextk-desktop-session --catalog",
+          "python3 -B apps/hexface/tests/fixtures/appfinder.py target/debug/hex-appfinder target/debug/hextk-desktop-session --windows"
+        ]
+      }
+    },
+    {
+      "id": "GW06",
+      "area": "M02 · App Finder",
+      "behavior": "X11 result list",
+      "comment": "ListBox rows keep selection and focus tied to the application ID as results change.",
+      "contract_kind": "hextk-extension",
+      "priority": "P0",
+      "trigger": "Choose list mode and filter the applications",
+      "expected": "ListBox rows keep selection and focus tied to the application ID as results change.",
+      "edge_cases": "Keep keyboard selection, context actions and drag targets on the same result.",
+      "rust_plan": "ListBox rows keep selection and focus tied to the application ID as results change.",
+      "acceptance": "Filter and reorder results. Activate with Enter, open the context menu and drag a launcher.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 20
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 21
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-model.c",
+          "anchor": 23
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-model.c",
+          "anchor": 24
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/xfce_session/launcher.rs",
+          "anchor": 2
+        },
+        {
+          "file": "hex-appfinder/window.rs",
+          "anchor": 2
+        },
+        {
+          "file": "hex-appfinder/input.rs",
+          "anchor": 1
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/tests/fixtures/appfinder.py",
+          "anchor": 3
+        },
+        {
+          "file": "apps/hexface/tests/fixtures/appfinder.py",
+          "anchor": 4
+        },
+        {
+          "file": "apps/hexface/tests/fixtures/appfinder.py",
+          "anchor": 5
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "python3 -B apps/hexface/tests/fixtures/appfinder.py target/debug/hex-appfinder target/debug/hextk-desktop-session --catalog",
+          "python3 -B apps/hexface/tests/fixtures/appfinder.py target/debug/hex-appfinder target/debug/hextk-desktop-session --search",
+          "python3 -B apps/hexface/tests/fixtures/appfinder.py target/debug/hex-appfinder target/debug/hextk-desktop-session --windows",
+          "python3 -B apps/hexface/tests/fixtures/appfinder.py target/debug/hex-appfinder target/debug/hextk-desktop-session --launch",
+          "python3 -B apps/hexface/tests/fixtures/appfinder.py target/debug/hex-appfinder target/debug/hextk-desktop-session --integration"
+        ]
+      }
+    },
+    {
+      "id": "GW07",
+      "area": "M02 · App Finder",
+      "behavior": "X11 result grid",
+      "comment": "IconView reflows the grid on resize and keeps selection and drag targets on the same application.",
+      "contract_kind": "hextk-extension",
+      "priority": "P0",
+      "trigger": "Choose grid mode and resize the application window",
+      "expected": "IconView reflows the grid on resize and keeps selection and drag targets on the same application.",
+      "edge_cases": "Preserve the selected application even when it changes row and column.",
+      "rust_plan": "IconView reflows the grid on resize and keeps selection and drag targets on the same application.",
+      "acceptance": "Resize while filtering, switch views and drag the selected application.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 20
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 21
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-model.c",
+          "anchor": 23
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-model.c",
+          "anchor": 24
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/xfce_session/launcher.rs",
+          "anchor": 3
+        },
+        {
+          "file": "hex-appfinder/window.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hex-appfinder/window.rs",
+          "anchor": 3
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/tests/fixtures/appfinder.py",
+          "anchor": 6
+        },
+        {
+          "file": "apps/hexface/tests/fixtures/appfinder.py",
+          "anchor": 4
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "python3 -B apps/hexface/tests/fixtures/appfinder.py target/debug/hex-appfinder target/debug/hextk-desktop-session --windows",
+          "python3 -B apps/hexface/tests/fixtures/appfinder.py target/debug/hex-appfinder target/debug/hextk-desktop-session --search"
+        ]
+      }
+    },
+    {
+      "id": "GW08",
+      "area": "M02 · App Finder",
+      "behavior": "Wayland search and Run controls",
+      "comment": "SearchEntry preserves the query and caret across scale changes. ToggleButton switches between Find and Run.",
+      "contract_kind": "hextk-extension",
+      "priority": "P0",
+      "trigger": "Edit the Wayland search field and toggle Run",
+      "expected": "SearchEntry preserves the query and caret across scale changes. ToggleButton switches between Find and Run.",
+      "edge_cases": "Keep edits and the caret aligned at fractional scales.",
+      "rust_plan": "SearchEntry preserves the query and caret across scale changes. ToggleButton switches between Find and Run.",
+      "acceptance": "Edit Unicode text, switch modes and clear the query at 125% and 200% scale.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 12
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 13
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 14
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hex-appfinder/wayland.rs",
+          "anchor": 2
+        },
+        {
+          "file": "hex-appfinder/wayland.rs",
+          "anchor": 3
+        },
+        {
+          "file": "hex-appfinder/wayland.rs",
+          "anchor": 4
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/tests/fixtures/appfinder_wayland.py",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/tests/fixtures/appfinder_wayland.py",
+          "anchor": 1
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "HEXTK_GPU=cpu python3 -B tools/run_wayland_fixture.py --sway \"$(realpath ../xd57-audit/compositor/root/usr/bin/sway)\" --library-dir \"$(realpath ../xd57-audit/compositor/root/usr/lib/x86_64-linux-gnu)\" -- /usr/bin/python3 -B apps/hexface/tests/fixtures/appfinder_wayland.py target/bundle/current/hex-appfinder",
+          "HEXTK_GPU=cpu python3 -B tools/run_wayland_fixture.py --sway \"$(realpath ../xd57-audit/compositor/root/usr/bin/sway)\" --library-dir \"$(realpath ../xd57-audit/compositor/root/usr/lib/x86_64-linux-gnu)\" -- /usr/bin/python3 -B apps/hexface/tests/fixtures/appfinder_wayland.py target/bundle/current/hex-appfinder --limited"
+        ]
+      }
+    },
+    {
+      "id": "GW09",
+      "area": "M02 · App Finder",
+      "behavior": "Wayland results and suggestions",
+      "comment": "ListBox renders results and Run suggestions. The compositor places the completion popup.",
+      "contract_kind": "hextk-extension",
+      "priority": "P0",
+      "trigger": "Filter applications or type a command",
+      "expected": "ListBox renders results and Run suggestions. The compositor places the completion popup.",
+      "edge_cases": "Dismiss the popup before closing the parent. Avoid duplicate submissions.",
+      "rust_plan": "ListBox renders results and Run suggestions. The compositor places the completion popup.",
+      "acceptance": "Scroll, accept or cancel a suggestion, then launch a result once.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 8
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 9
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 10
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-window.c",
+          "anchor": 11
+        },
+        {
+          "file": "reference/upstream/xfce4-appfinder-4.20.0/src/appfinder-model.c",
+          "anchor": 5
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hex-appfinder/wayland.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hex-appfinder/wayland.rs",
+          "anchor": 5
+        },
+        {
+          "file": "hex-appfinder/wayland.rs",
+          "anchor": 6
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/tests/fixtures/appfinder_wayland.py",
+          "anchor": 2
+        },
+        {
+          "file": "apps/hexface/tests/fixtures/appfinder_wayland.py",
+          "anchor": 3
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "HEXTK_GPU=cpu python3 -B tools/run_wayland_fixture.py --sway \"$(realpath ../xd57-audit/compositor/root/usr/bin/sway)\" --library-dir \"$(realpath ../xd57-audit/compositor/root/usr/lib/x86_64-linux-gnu)\" -- /usr/bin/python3 -B apps/hexface/tests/fixtures/appfinder_wayland.py target/bundle/current/hex-appfinder",
+          "HEXTK_GPU=cpu python3 -B tools/run_wayland_fixture.py --sway \"$(realpath ../xd57-audit/compositor/root/usr/bin/sway)\" --library-dir \"$(realpath ../xd57-audit/compositor/root/usr/lib/x86_64-linux-gnu)\" -- /usr/bin/python3 -B apps/hexface/tests/fixtures/appfinder_wayland.py target/bundle/current/hex-appfinder --limited"
+        ]
+      }
+    },
+    {
+      "id": "GW10",
+      "area": "M03 · Power management",
+      "behavior": "Wayland buttons and toggles",
+      "comment": "Button and CheckButton follow Wayland device changes. Locked settings stay read-only.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Change a switch in power settings",
+      "expected": "Button and CheckButton follow Wayland device changes. Locked settings stay read-only.",
+      "edge_cases": "Respect locked keys, absent devices and service updates.",
+      "rust_plan": "Button and CheckButton follow Wayland device changes. Locked settings stay read-only.",
+      "acceptance": "Check focus, toggle a setting and confirm locked options remain disabled.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "hex-power_management/upstream/xfce4-power-manager-4.20.1/settings/xfpm-settings.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hex-power_management/ui/wayland.rs",
+          "anchor": 3
+        },
+        {
+          "file": "hex-power_management/ui/wayland.rs",
+          "anchor": 4
+        },
+        {
+          "file": "hex-power_management/ui/wayland.rs",
+          "anchor": 5
+        },
+        {
+          "file": "hex-desktop/wayland_scene.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hex-power_management/test_wayland_ui.py",
+          "anchor": 0
+        },
+        {
+          "file": "hex-power_management/test_wayland_ui.py",
+          "anchor": 1
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "HEXTK_GPU=cpu python3 -B tools/run_wayland_fixture.py --sway \"$(realpath ../xd57-audit/compositor/root/usr/bin/sway)\" --library-dir \"$(realpath ../xd57-audit/compositor/root/usr/lib/x86_64-linux-gnu)\" --grim \"$(realpath ../xd57-audit/compositor/root/usr/bin/grim)\" -- /usr/bin/python3 -B hex-power_management/test_wayland_ui.py target/bundle/current"
+        ]
+      }
+    },
+    {
+      "id": "GW11",
+      "area": "M03 · Power management",
+      "behavior": "Wayland numeric settings",
+      "comment": "SpinButton uses the configured limits and units. Apply saves the bounded value and Escape restores the saved number.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Edit a timeout or limit in power settings",
+      "expected": "SpinButton uses the configured limits and units. Apply saves the bounded value and Escape restores the saved number.",
+      "edge_cases": "Use the configured bounds and units. Escape restores the saved value.",
+      "rust_plan": "SpinButton uses the configured limits and units. Apply saves the bounded value and Escape restores the saved number.",
+      "acceptance": "Type an out-of-range timeout and verify clamping, cancellation and persistence.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "hex-power_management/upstream/xfce4-power-manager-4.20.1/settings/xfpm-settings.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hex-power_management/ui/wayland.rs",
+          "anchor": 6
+        },
+        {
+          "file": "hex-power_management/ui/wayland.rs",
+          "anchor": 7
+        },
+        {
+          "file": "hex-power_management/ui/wayland.rs",
+          "anchor": 8
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hex-power_management/test_wayland_ui.py",
+          "anchor": 2
+        },
+        {
+          "file": "hex-power_management/test_wayland_ui.py",
+          "anchor": 3
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "HEXTK_GPU=cpu python3 -B tools/run_wayland_fixture.py --sway \"$(realpath ../xd57-audit/compositor/root/usr/bin/sway)\" --library-dir \"$(realpath ../xd57-audit/compositor/root/usr/lib/x86_64-linux-gnu)\" --grim \"$(realpath ../xd57-audit/compositor/root/usr/bin/grim)\" -- /usr/bin/python3 -B hex-power_management/test_wayland_ui.py target/bundle/current"
+        ]
+      }
+    },
+    {
+      "id": "GW12",
+      "area": "M03 · Power management",
+      "behavior": "Wayland sliders",
+      "comment": "Scale and Adjustment control dim levels and live brightness. Dragging and arrow keys update the same value.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Drag a continuous power setting",
+      "expected": "Scale and Adjustment control dim levels and live brightness. Dragging and arrow keys update the same value.",
+      "edge_cases": "Avoid updates to disconnected devices or locked properties.",
+      "rust_plan": "Scale and Adjustment control dim levels and live brightness. Dragging and arrow keys update the same value.",
+      "acceptance": "Use arrow keys and pointer dragging. Verify the displayed and stored values agree.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "hex-power_management/upstream/xfce4-power-manager-4.20.1/settings/xfpm-settings.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hex-power_management/ui/wayland.rs",
+          "anchor": 9
+        },
+        {
+          "file": "hex-power_management/ui/wayland.rs",
+          "anchor": 10
+        },
+        {
+          "file": "hex-power_management/ui/wayland.rs",
+          "anchor": 11
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hex-power_management/test_wayland_ui.py",
+          "anchor": 4
+        },
+        {
+          "file": "hex-power_management/test_wayland_ui.py",
+          "anchor": 5
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "HEXTK_GPU=cpu python3 -B tools/run_wayland_fixture.py --sway \"$(realpath ../xd57-audit/compositor/root/usr/bin/sway)\" --library-dir \"$(realpath ../xd57-audit/compositor/root/usr/lib/x86_64-linux-gnu)\" --grim \"$(realpath ../xd57-audit/compositor/root/usr/bin/grim)\" -- /usr/bin/python3 -B hex-power_management/test_wayland_ui.py target/bundle/current"
+        ]
+      }
+    },
+    {
+      "id": "GW13",
+      "area": "M04 · Notifications",
+      "behavior": "Progress indicators",
+      "comment": "Both hosts use ProgressBar with separate light and dark colors for the track and fill. Values are limited to 0–100%.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Display a progress notification",
+      "expected": "Both hosts use ProgressBar with separate light and dark colors for the track and fill. Values are limited to 0–100%.",
+      "edge_cases": "Clamp values, preserve the empty state and check fill contrast in each theme.",
+      "rust_plan": "Both hosts use ProgressBar with separate light and dark colors for the track and fill. Values are limited to 0–100%.",
+      "acceptance": "Compare 0%, 50% and 100% in light and dark themes on both hosts.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notify-daemon.c",
+          "anchor": 41
+        },
+        {
+          "file": "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notify-daemon.c",
+          "anchor": 42
+        },
+        {
+          "file": "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notify-window.c",
+          "anchor": 4
+        },
+        {
+          "file": "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notify-window.c",
+          "anchor": 5
+        },
+        {
+          "file": "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notify-window.c",
+          "anchor": 6
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-notifications/content.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hexface-notifications/theme.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/xfce_session/notifications.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-notifications/wayland.rs",
+          "anchor": 2
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-notifications/test_service.py",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-notifications/test_platform.py",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "/usr/bin/python3 -B hexface-notifications/test_service.py target/debug/hexface-notifications",
+          "HEXTK_GPU=cpu python3 -B tools/run_wayland_fixture.py --sway \"$(realpath ../xd57-audit/compositor/root/usr/bin/sway)\" --library-dir \"$(realpath ../xd57-audit/compositor/root/usr/lib/x86_64-linux-gnu)\" --grim \"$(realpath ../xd57-audit/compositor/root/usr/bin/grim)\" -- /usr/bin/python3 -B hexface-notifications/test_platform.py target/bundle/current/hexface-notifications --wayland"
+        ]
+      }
+    },
+    {
+      "id": "GW14",
+      "area": "M04 · Notifications",
+      "behavior": "Wayland actions and dismissal",
+      "comment": "Native buttons handle actions and dismissal on Wayland. A press belongs to one surface and one notification revision.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Click an action or dismiss a notification",
+      "expected": "Native buttons handle actions and dismissal on Wayland. A press belongs to one surface and one notification revision.",
+      "edge_cases": "Discard stale events after a notice is replaced or closed on another output.",
+      "rust_plan": "Native buttons handle actions and dismissal on Wayland. A press belongs to one surface and one notification revision.",
+      "acceptance": "Resize or replace a notice, then verify activation or dismissal emits a single event.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notify-daemon.c",
+          "anchor": 10
+        },
+        {
+          "file": "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notification.c",
+          "anchor": 3
+        },
+        {
+          "file": "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notify-window.c",
+          "anchor": 7
+        },
+        {
+          "file": "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notify-window.c",
+          "anchor": 8
+        },
+        {
+          "file": "reference/upstream/xfce4-notifyd-0.9.7/xfce4-notifyd/xfce-notify-window.c",
+          "anchor": 9
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-notifications/wayland.rs",
+          "anchor": 3
+        },
+        {
+          "file": "hexface-notifications/wayland.rs",
+          "anchor": 4
+        },
+        {
+          "file": "hexface-notifications/wayland.rs",
+          "anchor": 5
+        },
+        {
+          "file": "hexface-notifications/wayland.rs",
+          "anchor": 6
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-notifications/test_platform.py",
+          "anchor": 1
+        },
+        {
+          "file": "hexface-notifications/test_platform.py",
+          "anchor": 2
+        },
+        {
+          "file": "hexface-notifications/test_lifetime.py",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "HEXTK_GPU=cpu python3 -B tools/run_wayland_fixture.py --sway \"$(realpath ../xd57-audit/compositor/root/usr/bin/sway)\" --library-dir \"$(realpath ../xd57-audit/compositor/root/usr/lib/x86_64-linux-gnu)\" --grim \"$(realpath ../xd57-audit/compositor/root/usr/bin/grim)\" -- /usr/bin/python3 -B hexface-notifications/test_platform.py target/bundle/current/hexface-notifications --wayland",
+          "/usr/bin/python3 -B hexface-notifications/test_service.py target/debug/hexface-notifications",
+          "/usr/bin/python3 -B hexface-notifications/test_lifetime.py target/debug/hexface-notifications"
+        ]
+      }
+    },
+    {
+      "id": "GW15",
+      "area": "M05 · Desktop",
+      "behavior": "Wayland context menus",
+      "comment": "Menu and MenuItem handle desktop popups. Hexface keeps seat ownership, anchors each submenu and closes stale targets.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Open a desktop or icon menu",
+      "expected": "Menu and MenuItem handle desktop popups. Hexface keeps seat ownership, anchors each submenu and closes stale targets.",
+      "edge_cases": "Keep the popup on its output. Close it when the target disappears.",
+      "rust_plan": "Menu and MenuItem handle desktop popups. Hexface keeps seat ownership, anchors each submenu and closes stale targets.",
+      "acceptance": "Open near each edge, navigate by keyboard and dismiss without activating the desktop.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfdesktop-4.20.3/src/xfdesktop-application.c",
+          "anchor": 11
+        },
+        {
+          "file": "reference/upstream/xfdesktop-4.20.3/src/xfdesktop-application.c",
+          "anchor": 12
+        },
+        {
+          "file": "reference/upstream/xfdesktop-4.20.3/src/xfdesktop-application.c",
+          "anchor": 13
+        },
+        {
+          "file": "reference/upstream/xfdesktop-4.20.3/src/xfdesktop-file-icon-manager.c",
+          "anchor": 4
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hex-desktop/wayland_interaction.rs",
+          "anchor": 2
+        },
+        {
+          "file": "hex-desktop/wayland_interaction.rs",
+          "anchor": 3
+        },
+        {
+          "file": "hex-desktop/wayland_interaction.rs",
+          "anchor": 4
+        },
+        {
+          "file": "hex-desktop/wayland_interaction.rs",
+          "anchor": 5
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/tests/hex_desktop_wayland_native_interaction.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/tests/hex_desktop_wayland_native_interaction.rs",
+          "anchor": 1
+        },
+        {
+          "file": "apps/hexface/tests/hex_desktop_wayland_native_interaction.rs",
+          "anchor": 2
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --manifest-path hexface-wayland/Cargo.toml --locked --offline -p hexface --test hex_desktop_wayland_native_interaction --no-run",
+          "python3 -B tools/run_wayland_fixture.py --sway \"$(command -v sway)\" --grim \"$(command -v grim)\" -- \"$(find hexface-wayland/target/debug/deps -name 'hex_desktop_wayland_native_interaction-*' -type f -executable -print -quit)\" --ignored --test-threads=1"
+        ]
+      }
+    },
+    {
+      "id": "GW16",
+      "area": "M05 · Desktop",
+      "behavior": "Wayland icon selection",
+      "comment": "IconView preserves saved positions and separates selection from focus. White labels have a black outline.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Select desktop icons with the mouse or keyboard",
+      "expected": "IconView preserves saved positions and separates selection from focus. White labels have a black outline.",
+      "edge_cases": "Keep selection distinct from keyboard focus and preserve icon positions.",
+      "rust_plan": "IconView preserves saved positions and separates selection from focus. White labels have a black outline.",
+      "acceptance": "Move focus, extend a selection, click away and drag icons at fractional scale.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfdesktop-4.20.3/src/xfdesktop-icon-view.c",
+          "anchor": 9
+        },
+        {
+          "file": "reference/upstream/xfdesktop-4.20.3/src/xfdesktop-icon-view.c",
+          "anchor": 10
+        },
+        {
+          "file": "reference/upstream/xfdesktop-4.20.3/src/xfdesktop-icon-view.c",
+          "anchor": 11
+        },
+        {
+          "file": "reference/upstream/xfdesktop-4.20.3/common/xfdesktop-keyboard-shortcuts.c",
+          "anchor": 0
+        },
+        {
+          "file": "reference/upstream/xfdesktop-4.20.3/common/xfdesktop-keyboard-shortcuts.c",
+          "anchor": 1
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hex-desktop/wayland_interaction.rs",
+          "anchor": 6
+        },
+        {
+          "file": "hex-desktop/wayland_interaction.rs",
+          "anchor": 7
+        },
+        {
+          "file": "hex-desktop/wayland_interaction.rs",
+          "anchor": 8
+        },
+        {
+          "file": "hex-desktop/caption.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hex-desktop/caption.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hex-desktop/wayland_interaction.rs",
+          "anchor": 9
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hex-desktop/caption.rs",
+          "anchor": 2
+        },
+        {
+          "file": "apps/hexface/tests/hex_desktop_wayland_native_interaction.rs",
+          "anchor": 7
+        },
+        {
+          "file": "apps/hexface/tests/hex_desktop_wayland_native_interaction.rs",
+          "anchor": 3
+        },
+        {
+          "file": "apps/hexface/tests/hex_desktop_wayland_native_interaction.rs",
+          "anchor": 4
+        },
+        {
+          "file": "apps/hexface/tests/hex_desktop_wayland_native_interaction.rs",
+          "anchor": 5
+        },
+        {
+          "file": "apps/hexface/tests/hex_desktop_wayland_native_interaction.rs",
+          "anchor": 6
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --manifest-path hexface-wayland/Cargo.toml --locked --offline -p hexface --test hex_desktop_wayland_native_interaction --no-run",
+          "python3 -B tools/run_wayland_fixture.py --sway \"$(command -v sway)\" --grim \"$(command -v grim)\" -- \"$(find hexface-wayland/target/debug/deps -name 'hex_desktop_wayland_native_interaction-*' -type f -executable -print -quit)\" --ignored --test-threads=1",
+          "cargo test --locked --offline -p hexface --lib desktop_captions"
+        ]
+      }
+    },
+    {
+      "id": "GW17",
+      "area": "M06 · Panel and plugins",
+      "behavior": "Standard panel separators",
+      "comment": "Separator centers a thin line on either panel axis. Dots, handles and expanding spacers remain available.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Insert a plain separator or rotate the panel",
+      "expected": "Separator centers a thin line on either panel axis. Dots, handles and expanding spacers remain available.",
+      "edge_cases": "Reflow in either orientation and preserve flexible spacing.",
+      "rust_plan": "Separator centers a thin line on either panel axis. Dots, handles and expanding spacers remain available.",
+      "acceptance": "Rotate and resize the panel. Check divider thickness and flexible spacing.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-panel-4.20.8/plugins/separator/separator.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/xfce_session/plugins.rs",
+          "anchor": 2
+        },
+        {
+          "file": "apps/xfce_session/plugins.rs",
+          "anchor": 3
+        },
+        {
+          "file": "apps/xfce_session/plugins.rs",
+          "anchor": 4
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/xfce_session/plugins.rs",
+          "anchor": 5
+        },
+        {
+          "file": "tests/verify_panel_control.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --locked --offline -p hexface --lib native_controls",
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test panel_control managed_plugins_configure_live_reorder_remove_and_open_native_calendar"
+        ]
+      }
+    },
+    {
+      "id": "GW18",
+      "area": "M06 · Panel and plugins",
+      "behavior": "Clock mode selector",
+      "comment": "ComboBoxText lists all five clock modes. Custom formats and time zones remain editable and save independently.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Edit the clock display mode",
+      "expected": "ComboBoxText lists all five clock modes. Custom formats and time zones remain editable and save independently.",
+      "edge_cases": "Keep custom time zones and formatting independent of the selected mode.",
+      "rust_plan": "ComboBoxText lists all five clock modes. Custom formats and time zones remain editable and save independently.",
+      "acceptance": "Switch modes, save and reopen the clock settings. Confirm custom formats survive.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-panel-4.20.8/plugins/clock/clock.c",
+          "anchor": 0
+        },
+        {
+          "file": "reference/upstream/xfce4-panel-4.20.8/plugins/clock/clock-fuzzy.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/xfce_session/plugins.rs",
+          "anchor": 6
+        },
+        {
+          "file": "apps/xfce_session/plugins.rs",
+          "anchor": 7
+        },
+        {
+          "file": "apps/xfce_session/plugins.rs",
+          "anchor": 8
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/xfce_session/plugins.rs",
+          "anchor": 9
+        },
+        {
+          "file": "tests/verify_panel_control.rs",
+          "anchor": 1
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --locked --offline -p hexface --lib native_controls",
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test panel_control managed_plugins_configure_live_reorder_remove_and_open_native_calendar"
+        ]
+      }
+    },
+    {
+      "id": "GW19",
+      "area": "M07 · Color and font choosers",
+      "behavior": "Interface and monospace fonts",
+      "comment": "FontButton previews both fonts separately. Cancel keeps the draft and clearing a name restores the default.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Edit either font in Appearance.",
+      "expected": "Show the saved family, style and size. Apply only the chosen font and keep DPI independent.",
+      "edge_cases": "Keep unavailable font names intact until replaced. Cancel discards the tentative choice.",
+      "rust_plan": "FontButton previews both fonts separately. Cancel keeps the draft and clearing a name restores the default.",
+      "acceptance": "Change one font, cancel the other, apply and reopen. Confirm that the other font and DPI are unchanged.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-settings-4.20.5/dialogs/appearance-settings/main.c",
+          "anchor": 0
+        },
+        {
+          "file": "reference/upstream/xfce4-settings-4.20.5/dialogs/appearance-settings/main.c",
+          "anchor": 1
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/hexface/src/settings_choosers.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/xfce_session/appearance.rs",
+          "anchor": 4
+        },
+        {
+          "file": "apps/xfce_session/appearance.rs",
+          "anchor": 5
+        },
+        {
+          "file": "apps/xfce_session/appearance.rs",
+          "anchor": 6
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/src/settings_choosers.rs",
+          "anchor": 1
+        },
+        {
+          "file": "apps/hexface/tests/appearance_gtk_policy.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --locked --offline -p hexface --lib settings_choosers -- --test-threads=1",
+          "cargo test --locked --offline -p hexface --test hex_desktop_preferences --test color_settings --test panel_customization --test appearance_gtk_policy"
+        ]
+      }
+    },
+    {
+      "id": "GW20",
+      "area": "M07 · Color and font choosers",
+      "behavior": "Desktop and panel colors",
+      "comment": "ColorButton edits desktop RGBA and panel RGB. ComboBoxText selects the panel style independently of opacity.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Choose a desktop color or edit panel background and foreground colors.",
+      "expected": "The swatch and numeric value agree. The selected monitor, workspace or panel receives the change.",
+      "edge_cases": "Respect locked settings. Preserve RGBA where available and keep panel opacity independent of RGB.",
+      "rust_plan": "ColorButton edits desktop RGBA and panel RGB. ComboBoxText selects the panel style independently of opacity.",
+      "acceptance": "Pick and cancel a swatch, then save a precise color. Reopen the panel and desktop editors and check both values.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfdesktop-4.20.3/settings/xfdesktop-background-settings.c",
+          "anchor": 0
+        },
+        {
+          "file": "reference/upstream/xfce4-panel-4.20.8/panel/panel-preferences-dialog.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/hexface/src/settings_choosers.rs",
+          "anchor": 2
+        },
+        {
+          "file": "hex-desktop/preferences_ui.rs",
+          "anchor": 4
+        },
+        {
+          "file": "apps/xfce_session/appearance.rs",
+          "anchor": 7
+        },
+        {
+          "file": "apps/xfce_session/customization.rs",
+          "anchor": 3
+        },
+        {
+          "file": "apps/xfce_session/customization.rs",
+          "anchor": 4
+        },
+        {
+          "file": "apps/xfce_session/customization.rs",
+          "anchor": 5
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/src/settings_choosers.rs",
+          "anchor": 3
+        },
+        {
+          "file": "apps/hexface/tests/hex_desktop_preferences.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/tests/panel_customization_native.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --locked --offline -p hexface --lib settings_choosers -- --test-threads=1",
+          "cargo test --locked --offline -p hexface --test hex_desktop_preferences --test color_settings --test panel_customization --test appearance_gtk_policy",
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test panel_customization_native native_background_color_image"
+        ]
+      }
+    },
+    {
+      "id": "GW21",
+      "area": "M08 · File and directory choosers",
+      "behavior": "Wallpaper folders and panel images",
+      "comment": "FileChooserButton opens wallpaper folders for preview and stages panel PNGs. Apply checks the image before saving.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Browse for a wallpaper folder or a panel background PNG.",
+      "expected": "Choosing a folder populates the existing wallpaper browser. Choosing an image stages it for the selected panel.",
+      "edge_cases": "Cancel keeps the last selection. A missing folder or invalid image leaves the active background intact.",
+      "rust_plan": "FileChooserButton opens wallpaper folders for preview and stages panel PNGs. Apply checks the image before saving.",
+      "acceptance": "Choose a folder with spaces, preview an image and cancel. Apply a valid panel PNG and reject a corrupt file.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfdesktop-4.20.3/settings/xfdesktop-background-settings.c",
+          "anchor": 1
+        },
+        {
+          "file": "reference/upstream/xfce4-panel-4.20.8/panel/panel-preferences-dialog.c",
+          "anchor": 1
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/xfce_session/settings_access.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/src/settings_choosers.rs",
+          "anchor": 4
+        },
+        {
+          "file": "hex-desktop/preferences_ui.rs",
+          "anchor": 5
+        },
+        {
+          "file": "apps/xfce_session/customization.rs",
+          "anchor": 6
+        },
+        {
+          "file": "apps/xfce_session/customization.rs",
+          "anchor": 7
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/src/settings_choosers.rs",
+          "anchor": 5
+        },
+        {
+          "file": "apps/hexface/tests/panel_customization.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/tests/hex_desktop_native.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --locked --offline -p hexface --lib settings_choosers -- --test-threads=1",
+          "cargo test --locked --offline -p hexface --test hex_desktop_preferences --test color_settings --test panel_customization --test appearance_gtk_policy",
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test hex_desktop_native native_xd47_folder_preview"
+        ]
+      }
+    },
+    {
+      "id": "GW22",
+      "area": "M08 · File and directory choosers",
+      "behavior": "ICC profile import",
+      "comment": "FileChooserNative filters local ICC and ICM files. Import validates the selected file before any assignment.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Import a profile from Color Settings.",
+      "expected": "Show a filtered chooser and pass the selected file to the existing import checks.",
+      "edge_cases": "Cancel, unreadable files and unsupported locations preserve the current profile and output assignment.",
+      "rust_plan": "FileChooserNative filters local ICC and ICM files. Import validates the selected file before any assignment.",
+      "acceptance": "Cancel the chooser, reject a malformed profile, then import a valid one. Verify the active display profile stays unchanged until assignment.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-settings-4.20.5/dialogs/color-settings/main.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/hexface/src/settings_choosers.rs",
+          "anchor": 6
+        },
+        {
+          "file": "apps/xfce_session/color_settings.rs",
+          "anchor": 2
+        },
+        {
+          "file": "apps/xfce_session/color_settings.rs",
+          "anchor": 3
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/src/settings_choosers.rs",
+          "anchor": 5
+        },
+        {
+          "file": "apps/hexface/tests/color_settings_native.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/tests/color_policy.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --locked --offline -p hexface --lib settings_choosers -- --test-threads=1",
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test color_settings_native native_keyboard_import_default",
+          "cargo test --locked --offline -p hexface --test color_policy --test hex_desktop_backdrop"
+        ]
+      }
+    },
+    {
+      "id": "GW23",
+      "area": "M08 · File and directory choosers",
+      "behavior": "Desktop and plugin directories",
+      "comment": "Desktop files and the Directory Menu use separate folder pickers. Apply checks new paths and preserves saved values on error.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Change where desktop files appear or choose a plugin base directory.",
+      "expected": "Start in the saved folder and show only valid directory choices. Each setting changes independently.",
+      "edge_cases": "Handle removed folders, cancellation and inaccessible locations without erasing the previous value.",
+      "rust_plan": "Desktop files and the Directory Menu use separate folder pickers. Apply checks new paths and preserves saved values on error.",
+      "acceptance": "Select directories with non-ASCII names, cancel one change and reopen both editors. A regular file cannot be accepted as a folder.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-panel-4.20.8/plugins/directorymenu/directorymenu.c",
+          "anchor": 0
+        },
+        {
+          "file": "reference/upstream/xfdesktop-4.20.3/settings/xfdesktop-background-settings.c",
+          "anchor": 2
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/hexface/src/settings_choosers.rs",
+          "anchor": 7
+        },
+        {
+          "file": "apps/xfce_session/appearance.rs",
+          "anchor": 8
+        },
+        {
+          "file": "apps/xfce_session/appearance.rs",
+          "anchor": 9
+        },
+        {
+          "file": "apps/xfce_session/plugins.rs",
+          "anchor": 12
+        },
+        {
+          "file": "apps/xfce_session/plugins.rs",
+          "anchor": 13
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/src/settings_choosers.rs",
+          "anchor": 8
+        },
+        {
+          "file": "apps/hexface/tests/panel_customization_native.rs",
+          "anchor": 1
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --locked --offline -p hexface --lib settings_choosers -- --test-threads=1",
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test panel_customization_native native_directory_and_window_menus"
+        ]
+      }
+    },
+    {
+      "id": "GW24",
+      "area": "M09 · Panel, taskbar and display controls",
+      "behavior": "Panel placement and orientation",
+      "comment": "The edge selector limits orientation to compatible choices. Apply preserves the original monitor binding.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Move a panel to a new edge or switch to floating placement.",
+      "expected": "Show the saved position and restrict orientation to valid combinations. Preserve the panel’s output.",
+      "edge_cases": "Switching edges updates orientation without overwriting saved floating coordinates.",
+      "rust_plan": "The edge selector limits orientation to compatible choices. Apply preserves the original monitor binding.",
+      "acceptance": "Move between all four edges, then float the panel. Reopen the editor and verify placement, orientation and monitor.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-panel-4.20.8/panel/panel-preferences-dialog.c",
+          "anchor": 2
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/hexface/src/settings_controls.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/src/settings_controls.rs",
+          "anchor": 1
+        },
+        {
+          "file": "apps/xfce_session/panel.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/xfce_session/panel.rs",
+          "anchor": 1
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/src/settings_controls.rs",
+          "anchor": 2
+        },
+        {
+          "file": "apps/hexface/tests/panel_layout.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --locked --offline -p hexface --lib settings_controls",
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test panel_layout"
+        ]
+      }
+    },
+    {
+      "id": "GW25",
+      "area": "M09 · Panel, taskbar and display controls",
+      "behavior": "Panel autohide",
+      "comment": "The autohide selector restores the saved mode. Apply saves the mode and both delays together.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Change autohide in panel preferences.",
+      "expected": "Only one policy is active. Saving it retains the show and hide delays.",
+      "edge_cases": "Changing the choice without applying it leaves the running panel unchanged.",
+      "rust_plan": "The autohide selector restores the saved mode. Apply saves the mode and both delays together.",
+      "acceptance": "Select every mode with the keyboard, apply, reopen and verify the saved policy and delays.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-panel-4.20.8/panel/panel-preferences-dialog.c",
+          "anchor": 3
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/hexface/src/settings_controls.rs",
+          "anchor": 3
+        },
+        {
+          "file": "apps/xfce_session/panel.rs",
+          "anchor": 2
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/src/settings_controls.rs",
+          "anchor": 4
+        },
+        {
+          "file": "apps/hexface/tests/panel_visibility.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --locked --offline -p hexface --lib settings_controls",
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test panel_visibility"
+        ]
+      }
+    },
+    {
+      "id": "GW26",
+      "area": "M09 · Panel, taskbar and display controls",
+      "behavior": "Taskbar sort order",
+      "comment": "Grouped radio buttons show the active sort order. Only the newly selected option updates the task list.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Choose a sort order in the task list settings.",
+      "expected": "The selected option reflects the active sort mode and updates the task list once.",
+      "edge_cases": "Reopening settings or reselecting the current item must not reorder tasks again.",
+      "rust_plan": "Grouped radio buttons show the active sort order. Only the newly selected option updates the task list.",
+      "acceptance": "Move between choices using arrow keys, reopen settings and verify the order and selection.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-panel-4.20.8/plugins/tasklist/tasklist.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/xfce_session/navigation.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/src/settings_controls.rs",
+          "anchor": 5
+        },
+        {
+          "file": "apps/xfce_session/tasks.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/src/settings_controls.rs",
+          "anchor": 4
+        },
+        {
+          "file": "apps/hexface/tests/panel_customization_native.rs",
+          "anchor": 3
+        },
+        {
+          "file": "apps/hexface/tests/panel_tasks.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --locked --offline -p hexface --lib settings_controls",
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test panel_tasks",
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test panel_customization_native native_task_groups_filter"
+        ]
+      }
+    },
+    {
+      "id": "GW27",
+      "area": "M09 · Panel, taskbar and display controls",
+      "behavior": "Separator style selection",
+      "comment": "Radio buttons select one separator style. Apply saves the style, size and expansion setting together.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Configure a panel separator.",
+      "expected": "Exactly one style is selected. Changing style respects the current size and expansion setting.",
+      "edge_cases": "Editing one instance leaves all other separators unchanged.",
+      "rust_plan": "Radio buttons select one separator style. Apply saves the style, size and expansion setting together.",
+      "acceptance": "Change style with mouse and keyboard, reopen settings and verify the saved style on both panel axes.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-panel-4.20.8/plugins/separator/separator.c",
+          "anchor": 1
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/xfce_session/application_panel.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/src/settings_controls.rs",
+          "anchor": 6
+        },
+        {
+          "file": "apps/xfce_session/plugins.rs",
+          "anchor": 14
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/src/settings_controls.rs",
+          "anchor": 4
+        },
+        {
+          "file": "apps/hexface/tests/panel_customization_native.rs",
+          "anchor": 2
+        },
+        {
+          "file": "apps/hexface/tests/panel_session_menus.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [
+        "GW17"
+      ],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --locked --offline -p hexface --lib settings_controls",
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test panel_session_menus",
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test panel_customization_native native_separator_styles"
+        ]
+      }
+    },
+    {
+      "id": "GW28",
+      "area": "M09 · Panel, taskbar and display controls",
+      "behavior": "Display coordinates",
+      "comment": "Signed X and Y spin buttons use the display limits. Invalid or fractional coordinates stop Apply.",
+      "contract_kind": "hextk-extension",
+      "priority": "P1",
+      "trigger": "Edit the position of a connected display.",
+      "expected": "Accept only integer coordinates supported by the display layout. Allow precise keyboard adjustments.",
+      "edge_cases": "Preserve valid negative positions. Reject invalid offsets before applying a layout and handle a disconnected output.",
+      "rust_plan": "Signed X and Y spin buttons use the display limits. Invalid or fractional coordinates stop Apply.",
+      "acceptance": "Move one monitor to the left of another, test the limits, revert, then confirm a new position at fractional scale.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-settings-4.20.5/dialogs/display-settings/main.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/hexface/src/settings_controls.rs",
+          "anchor": 7
+        },
+        {
+          "file": "apps/hexface/src/settings_controls.rs",
+          "anchor": 8
+        },
+        {
+          "file": "apps/xfce_session/display_settings.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/xfce_session/display_settings.rs",
+          "anchor": 1
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/src/settings_controls.rs",
+          "anchor": 9
+        },
+        {
+          "file": "apps/hexface/tests/display_modes.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/tests/settings_display_native.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --locked --offline -p hexface --lib settings_controls",
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test display_modes --test settings_display_native -- --test-threads=1"
+        ]
+      }
+    },
+    {
+      "id": "GW29",
+      "area": "M10 · Native Wayland settings dashboard",
+      "behavior": "Settings discovery and navigation",
+      "comment": "The Wayland desktop shortcut opens Settings with native search, category selection and keyboard navigation.",
+      "contract_kind": "hextk-extension",
+      "priority": "P0",
+      "trigger": "Open Settings from the Wayland desktop without an X11 display.",
+      "expected": "The desktop shortcut opens a usable dashboard. Search, category selection and keyboard focus follow the shared catalog.",
+      "edge_cases": "Display empty results and unavailable modules clearly. Keep focus visible during resize and scale changes.",
+      "rust_plan": "The Wayland desktop shortcut opens Settings with native search, category selection and keyboard navigation.",
+      "acceptance": "On a private compositor with DISPLAY unset, open Settings, search by keyword, filter categories and navigate with Tab and arrows at 125% scale.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-settings-4.20.5/xfce4-settings-manager/xfce-settings-manager-dialog.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hex-desktop/wayland_interaction.rs",
+          "anchor": 11
+        },
+        {
+          "file": "apps/xfce_session/settings_wayland.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/xfce_session/settings_wayland.rs",
+          "anchor": 1
+        },
+        {
+          "file": "apps/xfce_session/settings_wayland.rs",
+          "anchor": 2
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/tests/hex_desktop_wayland_native_interaction.rs",
+          "anchor": 8
+        },
+        {
+          "file": "apps/hexface/tests/hex_desktop_wayland_native_interaction.rs",
+          "anchor": 9
+        }
+      ],
+      "depends_on": [],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --manifest-path hexface-wayland/Cargo.toml --locked --offline -p hexface --test hex_desktop_wayland_native_interaction --no-run",
+          "python3 -B tools/run_wayland_fixture.py --sway \"$(command -v sway)\" --grim \"$(command -v grim)\" -- \"$(find hexface-wayland/target/debug/deps -name 'hex_desktop_wayland_native_interaction-*' -type f -executable -print -quit)\" --ignored --test-threads=1"
+        ]
+      }
+    },
+    {
+      "id": "GW30",
+      "area": "M10 · Native Wayland settings dashboard",
+      "behavior": "Settings module activation",
+      "comment": "Settings rechecks launchers, retains the selected row on return and explains unavailable or failed launches.",
+      "contract_kind": "hextk-extension",
+      "priority": "P0",
+      "trigger": "Activate a settings result by click or Enter and return to the dashboard.",
+      "expected": "Open the intended module once and restore focus to the selected row on return.",
+      "edge_cases": "Handle stale launchers, unavailable backends and failed launches without closing the dashboard or starting an X11 session.",
+      "rust_plan": "Settings rechecks launchers, retains the selected row on return and explains unavailable or failed launches.",
+      "acceptance": "Open a supported module with Enter, return to its row, then remove a launcher and verify that activation fails safely.",
+      "status": "existing",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-settings-4.20.5/xfce4-settings-manager/xfce-settings-manager-dialog.c",
+          "anchor": 1
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/xfce_session/settings_wayland.rs",
+          "anchor": 3
+        },
+        {
+          "file": "apps/xfce_session/settings_wayland.rs",
+          "anchor": 4
+        },
+        {
+          "file": "apps/hexface/src/settings_catalog.rs",
+          "anchor": 2
+        },
+        {
+          "file": "apps/hexface/src/panel_applications.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/tests/hex_desktop_wayland_native_interaction.rs",
+          "anchor": 8
+        },
+        {
+          "file": "apps/hexface/tests/settings_catalog.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [
+        "GW29"
+      ],
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "HEXTK_GPU=cpu cargo test --locked --offline -p hexface --test settings_catalog",
+          "cargo test --manifest-path hexface-wayland/Cargo.toml --locked --offline -p hexface --test hex_desktop_wayland_native_interaction --no-run",
+          "python3 -B tools/run_wayland_fixture.py --sway \"$(command -v sway)\" --grim \"$(command -v grim)\" -- \"$(find hexface-wayland/target/debug/deps -name 'hex_desktop_wayland_native_interaction-*' -type f -executable -print -quit)\" --ignored --test-threads=1"
+        ]
+      }
+    }
+  ],
+  "related_reports": [
+    {
+      "path": "reports/xfce-rust-behavior-matrix.html",
+      "label": "Desktop behavior matrix ↗"
+    },
+    {
+      "path": "milestones/hexface-thunar-native-widgets-milestones.html",
+      "label": "Thunar native widgets ↗"
+    },
+    {
+      "path": "milestones/hex-appfinder-milestones.html",
+      "label": "App Finder ↗"
+    },
+    {
+      "path": "milestones/hexface-migration-milestones.html",
+      "label": "System libraries ↗"
+    }
+  ],
+  "presentation": {
+    "title": "Native widgets across Hexface",
+    "browser_title": "Hexface · Native widget migration",
+    "subtitle": "Track native HexTk controls from Thunar and App Finder through desktop settings and the Wayland dashboard.",
+    "summary_heading": "Implementation by milestone",
+    "section_label": "Milestone",
+    "search_placeholder": "Find a component or widget",
+    "scoring_note": "Each control group counts equally. Testing earns no implementation credit.",
+    "focus_cards": []
+  },
+  "guidance": {
+    "Scope": [
+      "All 30 control groups across ten milestones use native HexTk widgets. Wayland Settings opens Power Manager, Screensaver and standalone launchers. Other built-in modules show when X11 is required.",
+      "Keep window decorations, workspace previews, wallpaper, gestures and custom panel artwork. Replace controls that imitate standard widgets."
+    ],
+    "File and directory selection": [
+      "M08 uses system HexTk file and folder choosers. You can still type a path and preview wallpaper before applying it.",
+      "Thunar’s Open With dialog selects an application. It remains outside the file and folder selection work."
+    ],
+    "System libraries": [
+      "Link the prebuilt system libhextk-dev 0.6.0-14. Wayland also uses the separate libhextk-wayland-dev 0.6.0-2. Keep the X11 build independent of that add-on."
+    ],
+    "Verification": [
+      "Check pointer and keyboard input, focus, accessibility, resizing and fractional scaling on each applicable backend. Verification is tracked separately."
+    ],
+    "Checks on 15 December 2026": [
+      "Thunar passed native widget checks, X11 menus, dialogs and preferences, and Wayland navigation. One X11 menu run logged a worker backpressure warning and completed.",
+      "App Finder passed five X11 suites. Panel integration logged two drawing warnings during launch and reopen. Wayland passed at 100–200% scale, including Unicode editing and Run completion. Nested XWayland also passed.",
+      "Power checks used simulated devices and private services. They covered locks, timeout bounds, slider pixels, keyboard input and device removal.",
+      "Notification checks covered light and dark tracks, replacement during a click, keyboard dismissal and expiry. X11 logged drawing warnings during the service suite.",
+      "The private Wayland compositor checked all four corners, nested menus, saved cells, keyboard selection and file transfers at 125% scale.",
+      "Panel checks covered both divider orientations, all five saved clock modes, custom fields and live settings on an isolated X11 display.",
+      "Chooser checks covered font reset, color precision, locked fields, Unicode paths and cancellation. X11 checks covered font and folder saves, keyboard wallpaper previews and isolated panel updates. ICC import ran at 200% scale.",
+      "Panel checks covered orientations, radio groups, delays and grouped window activation on a narrow output. Display checks covered signed limits and confirmation or rollback on private Xorg.",
+      "Private Wayland checks covered the desktop shortcut, search and categories, 125% and 150% scales, Power Manager, removed launchers and command failures with X11 disabled."
+    ],
+    "Wayland package": [
+      "Use libhextk-wayland-dev 0.6.0-2 or later with HexTk 0.6.0. The fix lets a new window reuse a retired clipboard ID without restarting the desktop."
+    ]
+  }
+}

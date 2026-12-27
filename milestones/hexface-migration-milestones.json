@@ -1,0 +1,2790 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-15",
+  "hextk_version": "0.6.0-14",
+  "hextk_git_head": "Unavailable for this Debian build",
+  "desktop_name": "Hexface",
+  "scope": "Hexface uses native widgets from the prebuilt system toolkit. These goals track compatibility across desktop components.",
+  "baseline": [
+    {
+      "id": "xfconf",
+      "directory": "xfconf-4.20.0",
+      "version": "4.20.0",
+      "root": "reference/upstream/xfconf-4.20.0",
+      "archive": "reference/downloads/xfconf-4.20.0.tar.bz2",
+      "archive_sha256": "8bc43c60f1716b13cf35fc899e2a36ea9c6cdc3478a8f051220eef0f53567efd",
+      "url": "https://archive.xfce.org/src/xfce/xfconf/4.20/xfconf-4.20.0.tar.bz2"
+    },
+    {
+      "id": "libxfce4ui",
+      "directory": "libxfce4ui-4.20.2",
+      "version": "4.20.2",
+      "root": "reference/upstream/libxfce4ui-4.20.2",
+      "archive": "reference/downloads/libxfce4ui-4.20.2.tar.bz2",
+      "archive_sha256": "5d3d67b1244a10cee0e89b045766c05fe1035f7938f0410ac6a3d8222b5df907",
+      "url": "https://archive.xfce.org/src/xfce/libxfce4ui/4.20/libxfce4ui-4.20.2.tar.bz2"
+    },
+    {
+      "id": "xorg-server",
+      "version": "21.1.22",
+      "archive_sha256": "f8e4f677b313642d9e175b7c69a8aa5453b85636166407232e8b55870c700fa0",
+      "archive": "reference/downloads/xorg-server_21.1.22.orig.tar.gz",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/x/xorg-server/xorg-server_21.1.22.orig.tar.gz",
+      "directory": "xorg-server-21.1.22",
+      "root": "reference/upstream/xorg-server-21.1.22"
+    },
+    {
+      "id": "wm",
+      "directory": "xfwm4-4.20.0",
+      "version": "4.20.0",
+      "root": "reference/upstream/xfwm4-4.20.0",
+      "archive": "reference/downloads/xfwm4-4.20.0.tar.bz2",
+      "archive_sha256": "a58b63e49397aa0d8d1dcf0636be93c8bb5926779aef5165e0852890190dcf06",
+      "url": "https://archive.xfce.org/src/xfce/xfwm4/4.20/xfwm4-4.20.0.tar.bz2"
+    },
+    {
+      "id": "settings",
+      "directory": "xfce4-settings-4.20.5",
+      "version": "4.20.5",
+      "root": "reference/upstream/xfce4-settings-4.20.5",
+      "archive": "reference/downloads/xfce4-settings-4.20.5.tar.bz2",
+      "archive_sha256": "a5fbe0e511cce29d603320ade575ad4001bd570e60f37760233237ba478affe8",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-settings/4.20/xfce4-settings-4.20.5.tar.bz2"
+    },
+    {
+      "id": "panel",
+      "directory": "xfce4-panel-4.20.8",
+      "version": "4.20.8",
+      "root": "reference/upstream/xfce4-panel-4.20.8",
+      "archive": "reference/downloads/xfce4-panel-4.20.8.tar.bz2",
+      "archive_sha256": "d69cb1f377953aeb1fb9bdbcef12c246bea66586e3f2868f3b758e0e8ce3d3fe",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-panel/4.20/xfce4-panel-4.20.8.tar.bz2"
+    },
+    {
+      "id": "wayland",
+      "version": "1.24.0",
+      "archive_sha256": "c6d416e207d4d80d2577c316ce1554062b37f6e8776f81f25fb4f5a3515590f7",
+      "archive": "reference/downloads/wayland_1.24.0.orig.tar.gz",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/w/wayland/wayland_1.24.0.orig.tar.gz",
+      "directory": "wayland-1.24.0",
+      "root": "reference/upstream/wayland-1.24.0"
+    },
+    {
+      "id": "wlroots",
+      "version": "0.19.2",
+      "archive_sha256": "804bd3eab10f03556628c4e977351b0b1b17bc34084342dfaff5086c54ce1fa0",
+      "archive": "reference/downloads/wlroots_0.19.2.orig.tar.bz2",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/w/wlroots/wlroots_0.19.2.orig.tar.bz2",
+      "directory": "wlroots-0.19.2",
+      "root": "reference/upstream/wlroots-0.19.2"
+    },
+    {
+      "id": "thunar",
+      "version": "4.20.7",
+      "directory": "thunar-4.20.7",
+      "root": "hexface-thunar/upstream/thunar-4.20.7",
+      "archive": "reference/downloads/thunar-4.20.7.tar.bz2",
+      "archive_sha256": "e0dfbb732c3d7c9174d1c0216dd6177f1d4e9297e623dbced32efd3f3e8682e5",
+      "url": "https://archive.xfce.org/src/xfce/thunar/4.20/thunar-4.20.7.tar.bz2"
+    },
+    {
+      "id": "sway",
+      "version": "1.11",
+      "archive_sha256": "034ec4519326d6af5275814700dde46e852c5174614109affe4c86b2fbee062a",
+      "archive": "reference/downloads/sway_1.11.orig.tar.gz",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/s/sway/sway_1.11.orig.tar.gz",
+      "directory": "sway-1.11",
+      "root": "reference/upstream/sway-1.11"
+    }
+  ],
+  "evidence": {
+    "reference/upstream/xfconf-4.20.0/xfconfd/main.c": {
+      "path": "reference/upstream/xfconf-4.20.0/xfconfd/main.c",
+      "sha256": "b1b9f6a3911f1c85943de9455b2933cf3ca29b4e78de8c05290b4d478e191d51",
+      "anchors": [
+        {
+          "line": 144,
+          "text": "gboolean print_version = FALSE;"
+        },
+        {
+          "line": 239,
+          "text": "g_bus_own_name(G_BUS_TYPE_SESSION,"
+        },
+        {
+          "line": 56,
+          "text": "#define DEFAULT_BACKEND \"xfce-perchannel-xml\""
+        },
+        {
+          "line": 89,
+          "text": "signal_pipe_io(GIOChannel *source,"
+        }
+      ],
+      "package": "xfconf",
+      "relative_path": "xfconfd/main.c",
+      "url": "https://archive.xfce.org/src/xfce/xfconf/4.20/xfconf-4.20.0.tar.bz2"
+    },
+    ".cargo/config.toml": {
+      "path": ".cargo/config.toml",
+      "sha256": "386db85030d8f3de7bf6ad8fd35c5b6a5c60a03314e091a3113ddb78caa89dc6",
+      "anchors": [
+        {
+          "text": "hex-toolkit =",
+          "line": 2
+        }
+      ]
+    },
+    "reference/upstream/xfconf-4.20.0/common/xfconf-gvaluefuncs.c": {
+      "path": "reference/upstream/xfconf-4.20.0/common/xfconf-gvaluefuncs.c",
+      "sha256": "69d9beeeb450770835a7b57bc71366571fdb7ce582219ec7786e63e86d4d84de",
+      "anchors": [
+        {
+          "line": 612,
+          "text": "xfconf_gvariant_to_gvalue(GVariant *in_variant)"
+        },
+        {
+          "line": 476,
+          "text": "xfconf_gvalue_to_gvariant(const GValue *value)"
+        },
+        {
+          "line": 313,
+          "text": "_xfconf_gvalue_is_equal(const GValue *value1,"
+        }
+      ],
+      "package": "xfconf",
+      "relative_path": "common/xfconf-gvaluefuncs.c",
+      "url": "https://archive.xfce.org/src/xfce/xfconf/4.20/xfconf-4.20.0.tar.bz2"
+    },
+    "Cargo.lock": {
+      "path": "Cargo.lock",
+      "sha256": "24cfab25748d060d1e01697c35aaf92a9882a124f4601102ed5d1c4f81c34e63",
+      "anchors": [
+        {
+          "text": "name = \"serde_json\"",
+          "line": 772
+        }
+      ]
+    },
+    "tools/build_hexface.py": {
+      "path": "tools/build_hexface.py",
+      "sha256": "960a5ed6ffe597316e479f8a8e56b0825c4570e88fcdb10961bfaa6ee918992d",
+      "anchors": [
+        {
+          "text": "def sdk_inputs()",
+          "line": 117
+        },
+        {
+          "text": "CORE_BINARIES =",
+          "line": 23
+        },
+        {
+          "text": "def wayland_inputs(",
+          "line": 27
+        },
+        {
+          "text": "def metadata(wayland=False)",
+          "line": 56
+        }
+      ]
+    },
+    "hexface-core/src/lib.rs": {
+      "path": "hexface-core/src/lib.rs",
+      "sha256": "1e6f8409fcdd9b65a0b478a26ff7eda04e25b1004dc087422137815fcdf0e774",
+      "anchors": [
+        {
+          "text": "mod xfconf;",
+          "line": 5
+        }
+      ]
+    },
+    "reference/upstream/xfconf-4.20.0/xfconf/xfconf-cache.c": {
+      "path": "reference/upstream/xfconf-4.20.0/xfconf/xfconf-cache.c",
+      "sha256": "e3c60090ebdb93ded247c8c3b864d46f2d31c4c1561354279ea7fb3bcd34e172",
+      "anchors": [
+        {
+          "line": 715,
+          "text": "xfconf_cache_prefetch(XfconfCache *cache,"
+        },
+        {
+          "line": 598,
+          "text": "xfconf_cache_set_property_reply_handler(GDBusProxy *proxy,"
+        },
+        {
+          "line": 545,
+          "text": "xfconf_cache_handle_property_removed(XfconfCache *cache, GVariant *parameters)"
+        },
+        {
+          "line": 577,
+          "text": "xfconf_cache_proxy_signal_received_cb(GDBusProxy *proxy,"
+        }
+      ],
+      "package": "xfconf",
+      "relative_path": "xfconf/xfconf-cache.c",
+      "url": "https://archive.xfce.org/src/xfce/xfconf/4.20/xfconf-4.20.0.tar.bz2"
+    },
+    "hexface-core/src/config/live.rs": {
+      "path": "hexface-core/src/config/live.rs",
+      "sha256": "913abf8d936ae124bc7e3acc17f57b1640c740ec8d1b29763a811dff618e3196",
+      "anchors": [
+        {
+          "text": "fn publish(",
+          "line": 35
+        }
+      ]
+    },
+    "reference/upstream/libxfce4ui-4.20.2/libxfce4ui/xfce-gtk-extensions.c": {
+      "path": "reference/upstream/libxfce4ui-4.20.2/libxfce4ui/xfce-gtk-extensions.c",
+      "sha256": "6e4e1b4477c91923403eecfc43d4530878cabc7329fcf9215e35ceb5700442fb",
+      "anchors": [
+        {
+          "line": 293,
+          "text": "xfce_gtk_menu_item_new_from_action_entry (const XfceGtkActionEntry *action_entry,"
+        },
+        {
+          "line": 369,
+          "text": "xfce_gtk_tool_button_new_from_action_entry (const XfceGtkActionEntry *action_entry,"
+        },
+        {
+          "line": 640,
+          "text": "xfce_gtk_handle_tab_accels (GdkEventKey *key_event,"
+        },
+        {
+          "line": 847,
+          "text": "xfce_gtk_window_center_on_active_screen (GtkWindow *window)"
+        },
+        {
+          "line": 1210,
+          "text": "xfce_gtk_label_set_a11y_relation (GtkLabel *label,"
+        }
+      ],
+      "package": "libxfce4ui",
+      "relative_path": "libxfce4ui/xfce-gtk-extensions.c",
+      "url": "https://archive.xfce.org/src/xfce/libxfce4ui/4.20/libxfce4ui-4.20.2.tar.bz2"
+    },
+    "reference/upstream/libxfce4ui-4.20.2/libxfce4kbd-private/xfce-shortcuts-provider.c": {
+      "path": "reference/upstream/libxfce4ui-4.20.2/libxfce4kbd-private/xfce-shortcuts-provider.c",
+      "sha256": "41a9ee678a0c0ade7fda28ff9302fb55649360faf96a60fc6e9eba1a0fdaca74",
+      "anchors": [
+        {
+          "line": 64,
+          "text": "xfce_shortcuts_provider_register (XfceShortcutsProvider *provider);"
+        },
+        {
+          "line": 338,
+          "text": "xfce_shortcuts_provider_get_providers (void)"
+        },
+        {
+          "line": 442,
+          "text": "xfce_shortcuts_provider_clone_defaults (XfceShortcutsProvider *provider)"
+        },
+        {
+          "line": 401,
+          "text": "xfce_shortcuts_provider_reset_to_defaults (XfceShortcutsProvider *provider)"
+        },
+        {
+          "line": 66,
+          "text": "xfce_shortcuts_provider_property_changed (XfconfChannel *channel,"
+        },
+        {
+          "line": 641,
+          "text": "xfce_shortcuts_provider_set_shortcut (XfceShortcutsProvider *provider,"
+        },
+        {
+          "line": 677,
+          "text": "xfce_shortcuts_provider_reset_shortcut (XfceShortcutsProvider *provider,"
+        },
+        {
+          "line": 383,
+          "text": "xfce_shortcuts_provider_is_custom (XfceShortcutsProvider *provider)"
+        }
+      ],
+      "package": "libxfce4ui",
+      "relative_path": "libxfce4kbd-private/xfce-shortcuts-provider.c",
+      "url": "https://archive.xfce.org/src/xfce/libxfce4ui/4.20/libxfce4ui-4.20.2.tar.bz2"
+    },
+    "reference/upstream/xorg-server-21.1.22/hw/xfree86/common/xf86Init.c": {
+      "path": "reference/upstream/xorg-server-21.1.22/hw/xfree86/common/xf86Init.c",
+      "sha256": "26345a2fe0477ce0a4891ab6122bcc874024e457001f9d418b5dd2bbd597bcd8",
+      "anchors": [
+        {
+          "line": 287,
+          "text": "InitOutput(ScreenInfo * pScreenInfo, int argc, char **argv)"
+        }
+      ],
+      "package": "xorg-server",
+      "relative_path": "hw/xfree86/common/xf86Init.c",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/x/xorg-server/xorg-server_21.1.22.orig.tar.gz"
+    },
+    "reference/upstream/xfwm4-4.20.0/src/netwm.c": {
+      "path": "reference/upstream/xfwm4-4.20.0/src/netwm.c",
+      "sha256": "10d8ed204e07e95482b59866331cd276d42ea9e6b9a13b8ff742690533d3a174",
+      "anchors": [
+        {
+          "text": "clientSetNetState (",
+          "line": 54
+        },
+        {
+          "text": "clientUpdateFullscreenState (",
+          "line": 492
+        },
+        {
+          "text": "clientSendNetWMPing (",
+          "line": 1533
+        },
+        {
+          "text": "clientNetMoveResize (",
+          "line": 624
+        }
+      ],
+      "package": "wm",
+      "relative_path": "src/netwm.c",
+      "url": "https://archive.xfce.org/src/xfce/xfwm4/4.20/xfwm4-4.20.0.tar.bz2"
+    },
+    "reference/upstream/xfwm4-4.20.0/src/moveresize.c": {
+      "path": "reference/upstream/xfwm4-4.20.0/src/moveresize.c",
+      "sha256": "13dc1ce7c155e5a5b215152b8c0bf930d6bd3927614776aeca74c89b120054bd",
+      "anchors": [
+        {
+          "text": "clientResize (",
+          "line": 1681
+        },
+        {
+          "text": "clientMoveTile (",
+          "line": 785
+        },
+        {
+          "text": "clientDrawOutline (",
+          "line": 343
+        },
+        {
+          "text": "clientMove (",
+          "line": 1141
+        },
+        {
+          "text": "clientSnapPosition (",
+          "line": 467
+        }
+      ],
+      "package": "wm",
+      "relative_path": "src/moveresize.c",
+      "url": "https://archive.xfce.org/src/xfce/xfwm4/4.20/xfwm4-4.20.0.tar.bz2"
+    },
+    "reference/upstream/xfce4-settings-4.20.5/xfsettingsd/xsettings.xml": {
+      "path": "reference/upstream/xfce4-settings-4.20.5/xfsettingsd/xsettings.xml",
+      "sha256": "d6209f9b4f7e9bbe1bcd4cd89636294a25d58e60876b8bf8bff012f106299c89",
+      "anchors": [
+        {
+          "text": "<property name=\"ThemeName\"",
+          "line": 9
+        },
+        {
+          "text": "<property name=\"WindowScalingFactor\"",
+          "line": 44
+        },
+        {
+          "text": "<property name=\"DPI\"",
+          "line": 21
+        }
+      ],
+      "package": "settings",
+      "relative_path": "xfsettingsd/xsettings.xml",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-settings/4.20/xfce4-settings-4.20.5.tar.bz2"
+    },
+    "reference/upstream/xfce4-panel-4.20.8/panel/panel-window.c": {
+      "path": "reference/upstream/xfce4-panel-4.20.8/panel/panel-window.c",
+      "sha256": "206cc35d873a1ab738f8455963f8222e3afedd624af2d254fc469a7809eba554",
+      "anchors": [
+        {
+          "text": "g_param_spec_string (\"output-name\"",
+          "line": 585
+        },
+        {
+          "text": "g_param_spec_double (\"length\"",
+          "line": 541
+        },
+        {
+          "text": "panel_window_autohide_queue (",
+          "line": 211
+        },
+        {
+          "text": "net_wm_strut_partial_atom",
+          "line": 453
+        },
+        {
+          "text": "panel_window_size_allocate",
+          "line": 142
+        }
+      ],
+      "package": "panel",
+      "relative_path": "panel/panel-window.c",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-panel/4.20/xfce4-panel-4.20.8.tar.bz2"
+    },
+    "reference/upstream/xfce4-settings-4.20.5/dialogs/color-settings/main.c": {
+      "path": "reference/upstream/xfce4-settings-4.20.5/dialogs/color-settings/main.c",
+      "sha256": "aa24cb448613be57fe8eb7caf584fb5ecd9e5bf4dd7b2b311936618e6c4ae691",
+      "anchors": [
+        {
+          "text": "color_settings_device_enabled_changed",
+          "line": 908
+        },
+        {
+          "text": "color_settings_file_chooser_get_icc_profile",
+          "line": 115
+        },
+        {
+          "text": "color_settings_add_device_profile",
+          "line": 772
+        },
+        {
+          "text": "color_settings_make_profile_default_cb",
+          "line": 104
+        },
+        {
+          "text": "color_settings_device_calibrate_cb",
+          "line": 597
+        },
+        {
+          "text": "color_settings_profile_import_cb",
+          "line": 528
+        }
+      ],
+      "package": "settings",
+      "relative_path": "dialogs/color-settings/main.c",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-settings/4.20/xfce4-settings-4.20.5.tar.bz2"
+    },
+    "reference/upstream/wayland-1.24.0/protocol/wayland.xml": {
+      "path": "reference/upstream/wayland-1.24.0/protocol/wayland.xml",
+      "sha256": "60abb5864546288a660f3d8af0c838fc87c85bb386582da23e52cb8476e9adbf",
+      "anchors": [
+        {
+          "line": 1889,
+          "text": "<interface name=\"wl_seat\" version=\"10\">"
+        },
+        {
+          "line": 193,
+          "text": "<interface name=\"wl_compositor\" version=\"6\">"
+        },
+        {
+          "line": 1030,
+          "text": "<interface name=\"wl_data_device_manager\" version=\"3\">"
+        }
+      ],
+      "package": "wayland",
+      "relative_path": "protocol/wayland.xml",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/w/wayland/wayland_1.24.0.orig.tar.gz"
+    },
+    "reference/upstream/wlroots-0.19.2/protocol/wlr-layer-shell-unstable-v1.xml": {
+      "path": "reference/upstream/wlroots-0.19.2/protocol/wlr-layer-shell-unstable-v1.xml",
+      "sha256": "87e0b9c837aecd6977f76f3c47d73088b7159871f5d979dc1840f6cadb5e2ed8",
+      "anchors": [
+        {
+          "line": 28,
+          "text": "<interface name=\"zwlr_layer_shell_v1\" version=\"5\">"
+        }
+      ],
+      "package": "wlroots",
+      "relative_path": "protocol/wlr-layer-shell-unstable-v1.xml",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/w/wlroots/wlroots_0.19.2.orig.tar.bz2"
+    },
+    "reference/upstream/libxfce4ui-4.20.2/libxfce4ui/xfce-spawn.c": {
+      "path": "reference/upstream/libxfce4ui-4.20.2/libxfce4ui/xfce-spawn.c",
+      "sha256": "1f62734db1ac68ef129448ecf37dab54cb531b7399ddd82a4c9a900dbb8dacd8",
+      "anchors": [
+        {
+          "line": 266,
+          "text": "xfce_spawn_process (GdkScreen *screen,"
+        },
+        {
+          "line": 557,
+          "text": "xfce_spawn_on_screen_with_child_watch (GdkScreen *screen,"
+        },
+        {
+          "line": 95,
+          "text": "xfce_spawn_startup_timeout (gpointer user_data)"
+        }
+      ],
+      "package": "libxfce4ui",
+      "relative_path": "libxfce4ui/xfce-spawn.c",
+      "url": "https://archive.xfce.org/src/xfce/libxfce4ui/4.20/libxfce4ui-4.20.2.tar.bz2"
+    },
+    "hex-appfinder/wayland.rs": {
+      "path": "hex-appfinder/wayland.rs",
+      "sha256": "1ca988be1d7bd93f7f8e069187f3b1be0e751f976e8929ea1a033932b77a8b67",
+      "anchors": [
+        {
+          "text": ".launch(&mut self.client,",
+          "line": 690
+        },
+        {
+          "text": ".launch(&mut self.client,",
+          "line": 690
+        }
+      ]
+    },
+    "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-dbus-service.c": {
+      "path": "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-dbus-service.c",
+      "sha256": "6b2a68562f973abfabe3edf68943017724f8d9e195b523869f7fd578524826f5",
+      "anchors": [
+        {
+          "line": 104,
+          "text": "thunar_dbus_service_display_folder_and_select (ThunarDBusFileManager *object,"
+        },
+        {
+          "line": 1696,
+          "text": "thunar_dbus_service_export_on_connection (ThunarDBusService *service,"
+        }
+      ],
+      "package": "thunar",
+      "relative_path": "thunar/thunar-dbus-service.c",
+      "url": "https://archive.xfce.org/src/xfce/thunar/4.20/thunar-4.20.7.tar.bz2"
+    },
+    "hexface-thunar/src/lib.rs": {
+      "path": "hexface-thunar/src/lib.rs",
+      "sha256": "5f84c5b600d14281830b6f2b7b4b7043f7401120ef2a85fecc9b9d1bf4bd9dac",
+      "anchors": [
+        {
+          "text": "use hextk::file_chooser",
+          "line": 16
+        }
+      ]
+    },
+    "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-standard-view.c": {
+      "path": "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-standard-view.c",
+      "sha256": "7cef3986915a4a40364a0326e901ce3fb4ff714d5a5a959cc4d3df702e45c140",
+      "anchors": [
+        {
+          "line": 185,
+          "text": "thunar_standard_view_reload (ThunarView *view,"
+        },
+        {
+          "line": 224,
+          "text": "thunar_standard_view_select_by_pattern (ThunarView *view);"
+        },
+        {
+          "line": 135,
+          "text": "thunar_standard_view_scale_changed (GObject    *object,"
+        },
+        {
+          "line": 1602,
+          "text": "thunar_standard_view_scroll_position_save (ThunarStandardView *standard_view)"
+        },
+        {
+          "line": 4348,
+          "text": "thunar_standard_view_selection_changed (ThunarStandardView *standard_view)"
+        },
+        {
+          "line": 313,
+          "text": "thunar_standard_view_search_done (ThunarStandardViewModel *model,"
+        },
+        {
+          "line": 3906,
+          "text": "thunar_standard_view_search_done (ThunarStandardViewModel *model,"
+        },
+        {
+          "line": 321,
+          "text": "thunar_standard_view_drag_scroll_timer (gpointer user_data);"
+        },
+        {
+          "line": 3993,
+          "text": "thunar_standard_view_drag_scroll_timer (gpointer user_data)"
+        },
+        {
+          "line": 1378,
+          "text": "thunar_standard_view_scale_changed (GObject    *object,"
+        }
+      ],
+      "package": "thunar",
+      "relative_path": "thunar/thunar-standard-view.c",
+      "url": "https://archive.xfce.org/src/xfce/thunar/4.20/thunar-4.20.7.tar.bz2"
+    },
+    "reference/upstream/xfce4-panel-4.20.8/plugins/tasklist/tasklist-widget.c": {
+      "path": "reference/upstream/xfce4-panel-4.20.8/plugins/tasklist/tasklist-widget.c",
+      "sha256": "73b3b611cafeda513226672070303e2d0296dbe53794375c1da64237ec3161a1",
+      "anchors": [
+        {
+          "text": "xfce_tasklist_active_window_changed",
+          "line": 374
+        },
+        {
+          "text": "xfce_tasklist_get_property",
+          "line": 317
+        },
+        {
+          "text": "xfce_tasklist_scroll_event",
+          "line": 350
+        },
+        {
+          "text": "if (xfw_window_is_active (child->window))",
+          "line": 3450
+        }
+      ],
+      "package": "panel",
+      "relative_path": "plugins/tasklist/tasklist-widget.c",
+      "url": "https://archive.xfce.org/src/xfce/xfce4-panel/4.20/xfce4-panel-4.20.8.tar.bz2"
+    },
+    "reference/upstream/sway-1.11/sway/server.c": {
+      "path": "reference/upstream/sway-1.11/sway/server.c",
+      "sha256": "75b8f5bfd21a53fd359a8badc44eab7ab58c75db910eeac3e734bde189e12097",
+      "anchors": [
+        {
+          "line": 237,
+          "text": "server->wl_display = wl_display_create();"
+        },
+        {
+          "line": 514,
+          "text": "wlr_xwayland_create(server->wl_display, server->compositor,"
+        }
+      ],
+      "package": "sway",
+      "relative_path": "sway/server.c",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/s/sway/sway_1.11.orig.tar.gz"
+    },
+    "hexface-core/src/ui/actions.rs": {
+      "path": "hexface-core/src/ui/actions.rs",
+      "sha256": "2082c27a7afdf7977a9f5af250b7b2fe28b358987b90f9575bbdf91e75ac980e",
+      "anchors": [
+        {
+          "text": "pub fn tool_button(",
+          "line": 192
+        },
+        {
+          "text": "pub fn handle_tab(",
+          "line": 214
+        }
+      ]
+    },
+    "hexface-core/tests/ui.rs": {
+      "path": "hexface-core/tests/ui.rs",
+      "sha256": "5c3913e71e535e4a4c29c488a1b8de846b740b2b8edc6e5eac1be51d84e38cf8",
+      "anchors": [
+        {
+          "text": "fn menu_and_toolbar(",
+          "line": 210
+        },
+        {
+          "text": "fn about_and_system(",
+          "line": 371
+        },
+        {
+          "text": "fn confirmation_routes(",
+          "line": 55
+        },
+        {
+          "text": "fn help_redirect_and_preference(",
+          "line": 111
+        },
+        {
+          "text": "fn live_controls(",
+          "line": 461
+        },
+        {
+          "text": "fn native_desktop_widgets(",
+          "line": 588
+        }
+      ]
+    },
+    "hexface-core/src/ui/about.rs": {
+      "path": "hexface-core/src/ui/about.rs",
+      "sha256": "2a0313e97831ee23b9f578330778c30a14eaa6c7a5889d8f875b21fbec69ff68",
+      "anchors": [
+        {
+          "text": "pub fn view(",
+          "line": 188
+        }
+      ]
+    },
+    "hexface-core/src/ui/dialogs.rs": {
+      "path": "hexface-core/src/ui/dialogs.rs",
+      "sha256": "88ef6bb92a56ff4517e94ebeb5358ff9599171a3bfe88caa0c053c0cc321a328",
+      "anchors": [
+        {
+          "text": "pub fn confirm(",
+          "line": 59
+        }
+      ]
+    },
+    "hexface-core/src/ui/placement.rs": {
+      "path": "hexface-core/src/ui/placement.rs",
+      "sha256": "22e58f943d1792b7d3bbe6749a958c024b440b9081cce28f8c392cf2b8b1ea4a",
+      "anchors": [
+        {
+          "text": "pub fn follow(",
+          "line": 435
+        }
+      ]
+    },
+    "hexface-core/src/ui/accessibility.rs": {
+      "path": "hexface-core/src/ui/accessibility.rs",
+      "sha256": "f738fba6f013d2d3e41bd236ae4f33f9a21f4f796314734fc97686b0d2daf8d2",
+      "anchors": [
+        {
+          "text": "pub fn snapshot(",
+          "line": 85
+        },
+        {
+          "text": "pub fn install(",
+          "line": 214
+        }
+      ]
+    },
+    "hexface-core/tests/read_atspi.py": {
+      "path": "hexface-core/tests/read_atspi.py",
+      "sha256": "040589c1056061bf57b12e81764e89d8633bba550c72941cae1d638313857a22",
+      "anchors": [
+        {
+          "text": "actions.do_action(index)",
+          "line": 24
+        }
+      ]
+    },
+    "hexface-wm/src/manager.rs": {
+      "path": "hexface-wm/src/manager.rs",
+      "sha256": "c5c7111018ec5b0588a6760dc5c2f9013cb6469af45d8ad67b55fd8c8ab033fe",
+      "anchors": [
+        {
+          "text": "pub fn run(",
+          "line": 125
+        },
+        {
+          "text": "fn refresh(",
+          "line": 365
+        },
+        {
+          "text": "fn focus(",
+          "line": 937
+        },
+        {
+          "text": "fn button(",
+          "line": 1205
+        },
+        {
+          "text": "fn key(",
+          "line": 1289
+        },
+        {
+          "text": "fn finish(",
+          "line": 1186
+        },
+        {
+          "text": "Target::from_profile(",
+          "line": 411
+        }
+      ]
+    },
+    "hexface-wm/src/workarea.rs": {
+      "path": "hexface-wm/src/workarea.rs",
+      "sha256": "f581e5b61357def0851667c0f5de4d9220dbd53b316f5a8410f2652de863eb72",
+      "anchors": [
+        {
+          "text": "pub fn desktop_workarea(",
+          "line": 19
+        }
+      ]
+    },
+    "hexface-wm/tests/x11.rs": {
+      "path": "hexface-wm/tests/x11.rs",
+      "sha256": "1b0a9a99f79840299ed3bde41c869c20b16c15f9dc6990222da87b56d8454478",
+      "anchors": [
+        {
+          "text": "fn isolated_x11(",
+          "line": 31
+        },
+        {
+          "text": "monitor addition",
+          "line": 254
+        },
+        {
+          "text": "Alt Tab",
+          "line": 212
+        },
+        {
+          "text": "second monitor snap",
+          "line": 262
+        },
+        {
+          "text": "wait(\"restored geometry\"",
+          "line": 196
+        }
+      ]
+    },
+    "hexface-wm/src/title.rs": {
+      "path": "hexface-wm/src/title.rs",
+      "sha256": "0bac5081afb8969b5fc33e83007c250cc6e5870fdb209e4c951913775dc38287",
+      "anchors": [
+        {
+          "text": "pub fn render(",
+          "line": 19
+        },
+        {
+          "text": "fn centered_at_fractional_scale(",
+          "line": 87
+        }
+      ]
+    },
+    "hexface-wm/src/desktop_snap.rs": {
+      "path": "hexface-wm/src/desktop_snap.rs",
+      "sha256": "cebe2255dbe395e830ee58413d69687d2f2adafcf04b48181a5a018a67fb1a7d",
+      "anchors": [
+        {
+          "text": "pub fn on_output(",
+          "line": 45
+        },
+        {
+          "text": "pub fn at_pointer(",
+          "line": 342
+        }
+      ]
+    },
+    "tests/verify_desktop_snap.rs": {
+      "path": "tests/verify_desktop_snap.rs",
+      "sha256": "72b12c9d0ff12a1c5a0087875351bc90bd3e2357e2dfaa8d63dd8fe19205a50c",
+      "anchors": [
+        {
+          "text": "fn restore_snapshots_keep_fractional_logical_detail",
+          "line": 415
+        }
+      ]
+    },
+    "hexface-display/src/scale.rs": {
+      "path": "hexface-display/src/scale.rs",
+      "sha256": "1896e59b5b9a30d475929e73da56c145557b7a6594e0914e2d0c1c6e8ef309a7",
+      "anchors": [
+        {
+          "text": "pub struct OutputScaleConfig {",
+          "line": 123
+        }
+      ]
+    },
+    "hexface-display/src/publish.rs": {
+      "path": "hexface-display/src/publish.rs",
+      "sha256": "8447b16da158af49cbae82b1d449398ef8ece64571f61b3a3f57ccdd0d81218a",
+      "anchors": [
+        {
+          "text": "pub fn apply(",
+          "line": 40
+        }
+      ]
+    },
+    "hexface-display/src/placement.rs": {
+      "path": "hexface-display/src/placement.rs",
+      "sha256": "bc5722fa9fd27f45a3fa68490b7b2f390b36d4f60db2b2ed485be75acd99539f",
+      "anchors": [
+        {
+          "text": "pub fn physical(",
+          "line": 38
+        },
+        {
+          "text": "pub fn fit_bottom_menu(",
+          "line": 83
+        },
+        {
+          "text": "pub fn hit(",
+          "line": 131
+        }
+      ]
+    },
+    "hexface-display/tests/desktop.rs": {
+      "path": "hexface-display/tests/desktop.rs",
+      "sha256": "d44d5128c412e9121d3b166ee3b81f38cff5d6826ebf1eb4ab7e0c6813bc435a",
+      "anchors": [
+        {
+          "text": "fn live_scale_roundtrip(",
+          "line": 107
+        },
+        {
+          "text": "fn mixed_outputs_and_bottom_panel(",
+          "line": 16
+        },
+        {
+          "text": "fn preview_and_final_use_the_same_working_pixels(",
+          "line": 63
+        },
+        {
+          "text": "fn embedded_linear_pixels_are_converted_once(",
+          "line": 142
+        }
+      ]
+    },
+    "hexface-wayland/tests/native.rs": {
+      "path": "hexface-wayland/tests/native.rs",
+      "sha256": "9d2d7a13e8c4284b7f98411ac480b25995a282f580f1f365c12d403ed754d020",
+      "anchors": [
+        {
+          "text": "for scale in [120",
+          "line": 152
+        },
+        {
+          "text": "fn native()",
+          "line": 119
+        },
+        {
+          "text": "output HEADLESS-2 transform flipped-90",
+          "line": 165
+        },
+        {
+          "text": "output HEADLESS-2 disable",
+          "line": 258
+        },
+        {
+          "text": "fn launch(",
+          "line": 94
+        },
+        {
+          "text": "launch(&mut h, app, Some(seat), true)",
+          "line": 230
+        }
+      ]
+    },
+    "apps/xfce_session/application_panel.rs": {
+      "path": "apps/xfce_session/application_panel.rs",
+      "sha256": "31e56de943a21609231d1e67701c7b783bcfad7036a1d1dce270a5e2fb17b732",
+      "anchors": [
+        {
+          "text": ".fit_bottom_menu(",
+          "line": 506
+        }
+      ]
+    },
+    "apps/xfce_session/shell.rs": {
+      "path": "apps/xfce_session/shell.rs",
+      "sha256": "888d58ca60f23693f1d471062c0623e67fa51d45c8c12e4d4be5f7db7467a82a",
+      "anchors": [
+        {
+          "text": "hexface_display::placement::complete_rows(",
+          "line": 941
+        },
+        {
+          "text": "let last_release",
+          "line": 581
+        },
+        {
+          "text": "let panel_grid = Grid::new();",
+          "line": 461
+        },
+        {
+          "text": "let files = FlowBox::new();",
+          "line": 538
+        }
+      ]
+    },
+    "hexface-display/src/color.rs": {
+      "path": "hexface-display/src/color.rs",
+      "sha256": "7998b091f8d71c97792ffd3fb90d63e12af6e4e6be06679db4e4744ed87573ff",
+      "anchors": [
+        {
+          "text": "pub fn decode(",
+          "line": 83
+        },
+        {
+          "text": "pub fn replace(",
+          "line": 51
+        }
+      ]
+    },
+    "apps/hexface/src/color_policy/render.rs": {
+      "path": "apps/hexface/src/color_policy/render.rs",
+      "sha256": "42d938c75321a3a971148a66a9a1600f75590b5fc0627722cf438627c6ccaedf",
+      "anchors": [
+        {
+          "text": "hexface_display::color::device_rgb",
+          "line": 266
+        }
+      ]
+    },
+    "Cargo.toml": {
+      "path": "Cargo.toml",
+      "sha256": "b63d863a535ac823b7c395760f04507df83fd1051673d10f2c451f2cca7b3611",
+      "anchors": [
+        {
+          "text": "exclude = [\"hexface-wayland\"]",
+          "line": 9
+        }
+      ]
+    },
+    "hexface-wayland/Cargo.toml": {
+      "path": "hexface-wayland/Cargo.toml",
+      "sha256": "b15f28aaa73d01f2fb5ef507e1050542f1ab708db966fc0941ef7a6a4c54dd53",
+      "anchors": [
+        {
+          "text": "hextk-wayland = { path",
+          "line": 15
+        }
+      ]
+    },
+    "tests/test_hexface_sdk_cache.py": {
+      "path": "tests/test_hexface_sdk_cache.py",
+      "sha256": "dc54771c5f634485158cbd7575346863bd33d0fb76b350852cd2f15af21ec7ea",
+      "anchors": [
+        {
+          "text": "def test_isolated_system_wayland_resolution(",
+          "line": 90
+        },
+        {
+          "text": "def test_addon_is_required_only_on_request(",
+          "line": 82
+        }
+      ]
+    },
+    "hexface-wayland/src/lib.rs": {
+      "path": "hexface-wayland/src/lib.rs",
+      "sha256": "691b7bfb0e01c84b950c4a19fb65afd6dec959bac15f97c3bfaddc74e3905b25",
+      "anchors": [
+        {
+          "text": "pub fn poll(",
+          "line": 164
+        },
+        {
+          "text": "pub fn present(",
+          "line": 216
+        },
+        {
+          "text": "pub fn menu(",
+          "line": 87
+        },
+        {
+          "text": "pub fn paste(",
+          "line": 124
+        }
+      ]
+    },
+    "hexface-wayland/src/main.rs": {
+      "path": "hexface-wayland/src/main.rs",
+      "sha256": "00d50e3c531fa74b933e0366502e63f84501ddad649b25d01505a4545515a6a6",
+      "anchors": [
+        {
+          "text": "host.wallpaper(",
+          "line": 14
+        }
+      ]
+    },
+    "hex-appfinder/activation.rs": {
+      "path": "hex-appfinder/activation.rs",
+      "sha256": "af2f05df5cf4155c53be32fc64fafd126fa0b014b17a32a42752b6f0fb0d572e",
+      "anchors": [
+        {
+          "text": ".launch_token(r)?",
+          "line": 23
+        }
+      ]
+    },
+    "hexface-core/src/utils/launch.rs": {
+      "path": "hexface-core/src/utils/launch.rs",
+      "sha256": "4f5cddd5e40a0efaa8eb8ae0c21d4fe229cf9f2e49d72ba4c024faf68592aa89",
+      "anchors": [
+        {
+          "text": ".env_remove(\"XDG_ACTIVATION_TOKEN\")",
+          "line": 27
+        }
+      ]
+    },
+    "hexface-thunar/desktop/shortcuts.rs": {
+      "path": "hexface-thunar/desktop/shortcuts.rs",
+      "sha256": "39fce657b10c983948200b10c002176ce9ecb0c4517c8b4ae75e04aa8ddbd851",
+      "anchors": [
+        {
+          "text": "fn open_with_scale_config",
+          "line": 28
+        }
+      ]
+    },
+    "hexface-thunar/ui/x11.rs": {
+      "path": "hexface-thunar/ui/x11.rs",
+      "sha256": "db665a4c0c2099110161ab39adb6bb4716e2da4b46c162ddedfaafbac50a8e7d",
+      "anchors": [
+        {
+          "text": "fn open(app:",
+          "line": 375
+        }
+      ]
+    },
+    "apps/hexface/src/lib.rs": {
+      "path": "apps/hexface/src/lib.rs",
+      "sha256": "b12cc51b120d50192c4294d69ab03489040b460f20b0f51acc84221c50590060",
+      "anchors": [
+        {
+          "text": "pub fn configure_presentation",
+          "line": 124
+        }
+      ]
+    },
+    "tools/check_hexface_shortcuts.py": {
+      "path": "tools/check_hexface_shortcuts.py",
+      "sha256": "f8f40d0f7ee2e668f53fb7d4d95672cccfcb9feb53b975cb22edaafdb8a0a331",
+      "anchors": [
+        {
+          "text": "def probe(",
+          "line": 151
+        },
+        {
+          "text": "def probe(",
+          "line": 151
+        },
+        {
+          "text": "def probe(",
+          "line": 151
+        }
+      ]
+    },
+    "apps/hexface/tests/desktop_ui.rs": {
+      "path": "apps/hexface/tests/desktop_ui.rs",
+      "sha256": "0bea03621c4bbea237f2e71b665fde50afb0f00e095c5cb76cba4b2efef75c47",
+      "anchors": [
+        {
+          "text": "fn workareas_reconstruct",
+          "line": 40
+        },
+        {
+          "text": "fn notifications_exclude",
+          "line": 74
+        }
+      ]
+    },
+    "apps/hexface/src/desktop_shell.rs": {
+      "path": "apps/hexface/src/desktop_shell.rs",
+      "sha256": "650ee721d72620fb92203a17fa3f68e4384d562bb76a2d82906049f1b9758143",
+      "anchors": [
+        {
+          "text": "pub struct DesktopShell",
+          "line": 60
+        },
+        {
+          "text": "worker.wait_for_capacity()?.await?",
+          "line": 84
+        }
+      ]
+    },
+    "apps/hexface/src/native_plugins.rs": {
+      "path": "apps/hexface/src/native_plugins.rs",
+      "sha256": "00c75073c419d88d65f5f147616b6e5c7498bffe9cbf53a2d975d55c1600e1b9",
+      "anchors": [
+        {
+          "text": "pub struct NativePluginHost",
+          "line": 96
+        }
+      ]
+    },
+    "apps/hexface/src/desktop_notifications.rs": {
+      "path": "apps/hexface/src/desktop_notifications.rs",
+      "sha256": "94c1b96363b9301c1121b0df0ee585538308623787aca17be37d6f897b573964",
+      "anchors": [
+        {
+          "text": "pub struct NotificationPolicy",
+          "line": 103
+        }
+      ]
+    },
+    "hex-appfinder/completion.rs": {
+      "path": "hex-appfinder/completion.rs",
+      "sha256": "8537fdc4e8cc3da824b95fd46d0e26bbeb607b0f62c571a17901df984f295848",
+      "anchors": [
+        {
+          "text": "menu.popup_at_widget(",
+          "line": 262
+        }
+      ]
+    },
+    "hex-power_management/src/manager/saver/mod.rs": {
+      "path": "hex-power_management/src/manager/saver/mod.rs",
+      "sha256": "553478aa51fe5f5599183ab33d48b4a9c40ff7924d0e82b11ccc936dffe37841",
+      "anchors": [
+        {
+          "text": "pub fn serve(",
+          "line": 781
+        }
+      ]
+    },
+    "apps/hexface/tests/native_plugins.rs": {
+      "path": "apps/hexface/tests/native_plugins.rs",
+      "sha256": "f050ab8c06a23b3056a1366fd247ee3fb9c089b135fc303a2d1d66f352b94d1a",
+      "anchors": [
+        {
+          "text": "fn real_child_updates",
+          "line": 41
+        }
+      ]
+    },
+    "apps/hexface/tests/panel_tasks.rs": {
+      "path": "apps/hexface/tests/panel_tasks.rs",
+      "sha256": "b7e9efcde69deedf4bdac7b423fe218c2a565e62d1616f03e854c74b31ae5e01",
+      "anchors": [
+        {
+          "text": "fn groups_apply_workspace",
+          "line": 110
+        }
+      ]
+    },
+    "tools/build_bundle.py": {
+      "path": "tools/build_bundle.py",
+      "sha256": "14f08ebde1cb361cc62396b37e9ed8c81987ff9be42015ec90b21f524b3e94e1",
+      "anchors": [
+        {
+          "text": "def publish(",
+          "line": 60
+        },
+        {
+          "text": "def dependencies(",
+          "line": 52
+        }
+      ]
+    },
+    "apps/hexface/src/main.rs": {
+      "path": "apps/hexface/src/main.rs",
+      "sha256": "e279f51a39333cbebc5d7493db032649feb6d4b49f48324e04844bcf9d58ac06",
+      "anchors": [
+        {
+          "text": "Some(\"hexface-wm\")",
+          "line": 22
+        }
+      ]
+    },
+    "tests/test_bundle_upgrade.py": {
+      "path": "tests/test_bundle_upgrade.py",
+      "sha256": "1cab08b7a53ab5dc4ffd94c7349d5c5667ee9d588f2b2094562478dd6bf9cba3",
+      "anchors": [
+        {
+          "text": "def test_rejected_generation",
+          "line": 16
+        }
+      ]
+    },
+    "tools/test_bundle.py": {
+      "path": "tools/test_bundle.py",
+      "sha256": "6252ef5184d544a7e0ba51c1887638b56bce8eda4187f6d26aa1adc73151aa69",
+      "anchors": [
+        {
+          "text": "def smoke_test",
+          "line": 13
+        }
+      ]
+    },
+    "tools/stage_hexface_login.py": {
+      "path": "tools/stage_hexface_login.py",
+      "sha256": "a71b181c80b7c34a79df7499c6bba8f306f1b3ada42b20b338650fa871d58f46",
+      "anchors": [
+        {
+          "text": "def stage(",
+          "line": 32
+        }
+      ]
+    },
+    "hexface-session/native.rs": {
+      "path": "hexface-session/native.rs",
+      "sha256": "85b795bdfc0d5accb57dfc726887f6f0110c91f9aec18c56c2b98cc81cbf2dc6",
+      "anchors": [
+        {
+          "text": "Supervise the installed shell",
+          "line": 4489
+        }
+      ]
+    },
+    "hexface-session/installation.rs": {
+      "path": "hexface-session/installation.rs",
+      "sha256": "bd5758e3378b6367e44ea795a5277e7723be4616372b95d9a4c96c796393075a",
+      "anchors": [
+        {
+          "text": "pub fn initialize_managed_profile",
+          "line": 657
+        }
+      ]
+    },
+    "hexface-wm/src/manager/session.rs": {
+      "path": "hexface-wm/src/manager/session.rs",
+      "sha256": "d2b0a8a46910e5208650d99bd31458e105179683505b52b32543bd6ff212984e",
+      "anchors": [
+        {
+          "text": "fn restore_client",
+          "line": 100
+        }
+      ]
+    },
+    "tools/check_hexface_login.py": {
+      "path": "tools/check_hexface_login.py",
+      "sha256": "82f61c5f9f94ab38e246411b086b06d7d6ea4f0784c4af658356bfa7bb79b5f6",
+      "anchors": [
+        {
+          "text": "def mapped(",
+          "line": 42
+        },
+        {
+          "text": "def restored(",
+          "line": 67
+        },
+        {
+          "text": "def restored(",
+          "line": 67
+        },
+        {
+          "text": "def restored(",
+          "line": 67
+        }
+      ]
+    },
+    "apps/hexface/tests/session_installation.rs": {
+      "path": "apps/hexface/tests/session_installation.rs",
+      "sha256": "7b79c69401bd4d3180d5eb9d15a6cc7ebf2144eab2b46ca1310b8d51527be53a",
+      "anchors": [
+        {
+          "text": "fn returned_late_failure",
+          "line": 199
+        }
+      ]
+    },
+    "hex-desktop/wayland_session.rs": {
+      "path": "hex-desktop/wayland_session.rs",
+      "sha256": "c0e067d31d206763546fbd813d490a95bc74f56bdec4cd5160aedf42b9ba2415",
+      "anchors": [
+        {
+          "text": "fn supervise(",
+          "line": 280
+        },
+        {
+          "text": "fn supervise(",
+          "line": 280
+        }
+      ]
+    },
+    "hex-desktop/wayland_restore.rs": {
+      "path": "hex-desktop/wayland_restore.rs",
+      "sha256": "3402b84b13e6c8a266a1471e65f3adc6cd061c2440f40c53464313c4e58b2e14",
+      "anchors": [
+        {
+          "text": "pub fn start(",
+          "line": 45
+        }
+      ]
+    },
+    "hexface-thunar/ui/host.rs": {
+      "path": "hexface-thunar/ui/host.rs",
+      "sha256": "7e70a5092ea31e0345584d8ef69f780461bc20208a8ffccb077b5e3937339902",
+      "anchors": [
+        {
+          "text": "HEXFACE_WAYLAND_WINDOWS",
+          "line": 233
+        }
+      ]
+    },
+    "hex-desktop/wayland_switcher.rs": {
+      "path": "hex-desktop/wayland_switcher.rs",
+      "sha256": "34d8ad2141e65bd798afd101583b15e403ba9d391192a998a50a757ffee8d413",
+      "anchors": [
+        {
+          "text": "fn clients(",
+          "line": 169
+        }
+      ]
+    },
+    "tools/check_hexface_start_menu.py": {
+      "path": "tools/check_hexface_start_menu.py",
+      "sha256": "f6486a6c7c229f23b0764738c3d1a785688ebaf2e56a91969ad75738f60bea68",
+      "anchors": [
+        {
+          "text": "def probe(",
+          "line": 16
+        }
+      ]
+    },
+    "apps/xfce_session/plugins.rs": {
+      "path": "apps/xfce_session/plugins.rs",
+      "sha256": "4c9661882857a44abefa94f462bf785ceaa1f3bea2872a6897f80b46e2cc04dc",
+      "anchors": [
+        {
+          "text": "let calendar = hex_toolkit::Calendar::new()?;",
+          "line": 1004
+        }
+      ]
+    }
+  },
+  "behaviors": [
+    {
+      "id": "MG01",
+      "area": "M01 · System dependencies and builds",
+      "behavior": "System toolkit selection",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "Cargo links the system HexTk binary. Build checks verify the adapter path and fingerprint the installed libraries.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfconf-4.20.0/xfconfd/main.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": ".cargo/config.toml",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [],
+      "depends_on": [],
+      "trigger": "A developer builds Hexface",
+      "expected": "Both workspaces link the installed prebuilt HexTk package.",
+      "edge_cases": "A second local copy has the same version.",
+      "rust_plan": "Read the native compiler contract and hash the installed Rust library, adapter and dependencies.",
+      "acceptance": "Try a local toolkit override and verify that the build rejects it before compilation.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "python3 -B tests/test_hexface_sdk_cache.py",
+          "CARGO_TARGET_DIR=\"$PWD/target/system\" python3 -B tools/build_hexface.py --core"
+        ]
+      }
+    },
+    {
+      "id": "MG02",
+      "area": "M01 · System dependencies and builds",
+      "behavior": "Application dependencies",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "Resolve JSON and ordered maps from Cargo’s locked registry cache. Keep the base system package unchanged.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfconf-4.20.0/common/xfconf-gvaluefuncs.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "Cargo.lock",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [],
+      "depends_on": [
+        "MG01"
+      ],
+      "trigger": "A developer builds offline",
+      "expected": "The cached JSON and index-map crates satisfy the lockfile.",
+      "edge_cases": "An empty registry cache needs a one-time fetch.",
+      "rust_plan": "Pin application-only transitive dependencies in Cargo.lock and keep SDK dependencies under the package directory.",
+      "acceptance": "Build offline after fetching the lockfile. Confirm that the system package owns neither dependency.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "python3 -B tests/test_hexface_sdk_cache.py",
+          "CARGO_TARGET_DIR=\"$PWD/target/system\" python3 -B tools/build_hexface.py --core"
+        ]
+      }
+    },
+    {
+      "id": "MG03",
+      "area": "M01 · System dependencies and builds",
+      "behavior": "Build identity and cache",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "Hash the installed library, its dependencies and the Cargo adapter. Keep separate core and desktop receipts.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfconf-4.20.0/xfconfd/main.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "tools/build_hexface.py",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [],
+      "depends_on": [
+        "MG01",
+        "MG02"
+      ],
+      "trigger": "An SDK update keeps its version",
+      "expected": "Replacing a system library invalidates stale binaries.",
+      "edge_cases": "The package has an empty checksum list or unchanged timestamps.",
+      "rust_plan": "Hash the binary inputs and compiler metadata. Record independent receipts for both build targets.",
+      "acceptance": "Change a fixture source without changing its version. Check cache invalidation and receipt separation.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "python3 -B tests/test_hexface_sdk_cache.py",
+          "CARGO_TARGET_DIR=\"$PWD/target/system\" python3 -B tools/build_hexface.py --core"
+        ]
+      }
+    },
+    {
+      "id": "MG04",
+      "area": "M02 · Configuration and service tools",
+      "behavior": "Xfconf transport and values",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "The Core package uses the Hexface Xfconf client over the installed D-Bus transport.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfconf-4.20.0/common/xfconf-gvaluefuncs.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-core/src/lib.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [],
+      "depends_on": [
+        "MG01"
+      ],
+      "trigger": "A client reads or writes a channel",
+      "expected": "Both native and XFCE clients receive the same typed value.",
+      "edge_cases": "Type mismatches and malformed arrays leave stored values intact.",
+      "rust_plan": "Route the Core configuration API through the workspace protocol client and the system D-Bus connection.",
+      "acceptance": "Round-trip typed values and reject malformed data on a private bus.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --offline --locked --no-default-features -p hexface-core -p hexface-thunar -- --test-threads=1"
+        ]
+      }
+    },
+    {
+      "id": "MG05",
+      "area": "M02 · Configuration and service tools",
+      "behavior": "Storage, policy and subscriptions",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "Persist XML, apply policy and recover live subscriptions when the configuration service restarts.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfconf-4.20.0/xfconf/xfconf-cache.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-core/src/config/live.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [],
+      "depends_on": [
+        "MG04"
+      ],
+      "trigger": "A service restarts or reloads policy",
+      "expected": "Readers recover without duplicating notifications or replaying writes.",
+      "edge_cases": "Locked settings and stale provider generations reject edits.",
+      "rust_plan": "Reconcile live snapshots after a generation change and persist per-channel XML.",
+      "acceptance": "Test locked properties, ordered signals, restart recovery and failed writes with isolated user directories.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --offline --locked --no-default-features -p hexface-core -p hexface-thunar -- --test-threads=1"
+        ]
+      }
+    },
+    {
+      "id": "MG06",
+      "area": "M02 · Configuration and service tools",
+      "behavior": "Configuration programs",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "Build hexconf, hexconfd and hexface-kiosk-query without a display server or Wayland library.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfconf-4.20.0/xfconfd/main.c",
+          "anchor": 1
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "tools/build_hexface.py",
+          "anchor": 1
+        }
+      ],
+      "test_refs": [],
+      "depends_on": [
+        "MG03",
+        "MG05"
+      ],
+      "trigger": "A user starts a configuration tool",
+      "expected": "All three commands run independently of the graphical desktop.",
+      "edge_cases": "A competing provider retains its bus name.",
+      "rust_plan": "Allow Core builds without desktop-ui and keep toolkit widgets out of command startup.",
+      "acceptance": "Check all three binaries and exercise a private daemon with the query client.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --offline --locked --no-default-features -p hexface-core -p hexface-thunar -- --test-threads=1"
+        ]
+      }
+    },
+    {
+      "id": "MG07",
+      "area": "M03 · Desktop widgets and accessibility",
+      "behavior": "Layouts and toolbar buttons",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "HexTk provides Grid, Fixed, FlowBox and toolbar items. Actions update labels and sensitivity.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/libxfce4ui-4.20.2/libxfce4ui/xfce-gtk-extensions.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/xfce_session/shell.rs",
+          "anchor": 2
+        },
+        {
+          "file": "apps/xfce_session/shell.rs",
+          "anchor": 3
+        },
+        {
+          "file": "hexface-core/src/ui/actions.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-core/tests/ui.rs",
+          "anchor": 5
+        },
+        {
+          "file": "hexface-core/tests/ui.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [
+        "MG02"
+      ],
+      "trigger": "A toolbar or panel is resized",
+      "expected": "Controls stay reachable in logical order.",
+      "edge_cases": "Narrow workareas, RTL and hidden children change packing.",
+      "rust_plan": "Use native grid attachments, fixed coordinates and wrapping children. Create toolbar items from actions.",
+      "acceptance": "Check packing, focus order, hit regions, sensitivity and mnemonic activation on a narrow window.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "dbus-run-session -- cargo test --locked --offline -p hexface-core -p hexface-wm -- --test-threads=1"
+        ]
+      }
+    },
+    {
+      "id": "MG08",
+      "area": "M03 · Desktop widgets and accessibility",
+      "behavior": "About and settings dialogs",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "The native About dialog presents credits, license and system details. Prompts share keyboard dismissal.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/libxfce4ui-4.20.2/libxfce4ui/xfce-gtk-extensions.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-core/src/ui/about.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-core/src/ui/dialogs.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-core/src/ui/placement.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-core/tests/ui.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hexface-core/tests/ui.rs",
+          "anchor": 2
+        },
+        {
+          "file": "hexface-core/tests/ui.rs",
+          "anchor": 3
+        }
+      ],
+      "depends_on": [
+        "MG07"
+      ],
+      "trigger": "A user opens application information",
+      "expected": "Credits, licenses and system details remain readable.",
+      "edge_cases": "Large text or missing system metadata must not hide dismissal controls.",
+      "rust_plan": "Populate HexTk AboutDialog and use shared prompts for explicit confirmation.",
+      "acceptance": "Check credits, links, keyboard dismissal, transient ownership and settings apply or cancel behavior.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "dbus-run-session -- cargo test --locked --offline -p hexface-core -p hexface-wm -- --test-threads=1"
+        ]
+      }
+    },
+    {
+      "id": "MG09",
+      "area": "M03 · Desktop widgets and accessibility",
+      "behavior": "Accessibility and shortcuts",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "AT-SPI exposes native control names, focus, relationships and actions. Shortcuts retain conflict detection.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/libxfce4ui-4.20.2/libxfce4kbd-private/xfce-shortcuts-provider.c",
+          "anchor": 4
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-core/src/ui/accessibility.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-core/src/ui/accessibility.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hexface-core/src/ui/actions.rs",
+          "anchor": 1
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-core/tests/ui.rs",
+          "anchor": 4
+        },
+        {
+          "file": "hexface-core/tests/read_atspi.py",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [
+        "MG07"
+      ],
+      "trigger": "A user navigates without a mouse",
+      "expected": "Assistive clients identify each focused control and its label.",
+      "edge_cases": "Rebuilt controls must discard stale focus and relationships.",
+      "rust_plan": "Read HexTk accessibility objects. Use weak references and dispatch supported actions on the UI thread.",
+      "acceptance": "Inspect the accessibility tree with a real client and navigate all controls without a mouse.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "dbus-run-session -- cargo test --locked --offline -p hexface-core -p hexface-wm -- --test-threads=1",
+          "sh tools/check_hexface_accessibility.sh"
+        ]
+      }
+    },
+    {
+      "id": "MG10",
+      "area": "M04 · X11 and window management",
+      "behavior": "X11 outputs and ownership",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "The standalone X11 manager claims the screen, tracks RandR changes and publishes panel workareas per output.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xorg-server-21.1.22/hw/xfree86/common/xf86Init.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-wm/src/manager.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-wm/src/manager.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hexface-wm/src/workarea.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-wm/tests/x11.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-wm/tests/x11.rs",
+          "anchor": 1
+        }
+      ],
+      "depends_on": [
+        "MG04"
+      ],
+      "trigger": "An X display changes topology",
+      "expected": "The correct owner publishes each output and panel workarea.",
+      "edge_cases": "A second manager must leave the original owner in control.",
+      "rust_plan": "Use HexTk output discovery and x11rb requests. Support logical monitors, native panel reservations and EWMH struts.",
+      "acceptance": "Check window-manager ownership, hotplug, workareas and conflicting requests on isolated X displays.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "dbus-run-session -- cargo test --locked --offline -p hexface-core -p hexface-wm -- --test-threads=1"
+        ]
+      }
+    },
+    {
+      "id": "MG11",
+      "area": "M04 · X11 and window management",
+      "behavior": "Window frames and focus",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "Scaled title bars center text and expose minimize, maximize and close. Alt+Tab follows windows across desktops.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfwm4-4.20.0/src/netwm.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-wm/src/title.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-wm/src/manager.rs",
+          "anchor": 2
+        },
+        {
+          "file": "hexface-wm/src/manager.rs",
+          "anchor": 3
+        },
+        {
+          "file": "hexface-wm/src/manager.rs",
+          "anchor": 4
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-wm/src/title.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hexface-wm/tests/x11.rs",
+          "anchor": 2
+        }
+      ],
+      "depends_on": [
+        "MG10"
+      ],
+      "trigger": "Windows open, move or close",
+      "expected": "Controls act on the selected client and focus returns predictably.",
+      "edge_cases": "Transient and minimized clients may disappear during a switch.",
+      "rust_plan": "The X11 manager frames windows, restores transient focus and processes EWMH actions. HexTk shapes and renders the title.",
+      "acceptance": "Check framed, maximized and transient clients and keyboard switching across workspaces.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "dbus-run-session -- cargo test --locked --offline -p hexface-core -p hexface-wm -- --test-threads=1"
+        ]
+      }
+    },
+    {
+      "id": "MG12",
+      "area": "M04 · X11 and window management",
+      "behavior": "Window snapping and previews",
+      "status": "existing",
+      "priority": "P1",
+      "contract_kind": "hextk-extension",
+      "comment": "Drag and keyboard snapping share output workareas. Escape or a scale change clears the preview.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfwm4-4.20.0/src/moveresize.c",
+          "anchor": 1
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-wm/src/desktop_snap.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-wm/src/desktop_snap.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hexface-wm/src/manager.rs",
+          "anchor": 5
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-wm/tests/x11.rs",
+          "anchor": 3
+        },
+        {
+          "file": "tests/verify_desktop_snap.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [
+        "MG11"
+      ],
+      "trigger": "A user drags a window to an edge",
+      "expected": "The preview agrees with the final bounds.",
+      "edge_cases": "A scale change or cancellation must clear the previous preview.",
+      "rust_plan": "The manager commits the preview rectangle on release and retains the original floating geometry and scale for restoration.",
+      "acceptance": "Drag across outputs, snap by keyboard and restore the original position and size.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "dbus-run-session -- cargo test --locked --offline -p hexface-core -p hexface-wm -- --test-threads=1"
+        ]
+      }
+    },
+    {
+      "id": "MG13",
+      "area": "M05 · Scaling and color",
+      "behavior": "Per-output scale policy",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "Hexface publishes exact connector scales and verifies RandR readback. Each output keeps its own origin and ratio.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-settings-4.20.5/xfsettingsd/xsettings.xml",
+          "anchor": 1
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-display/src/scale.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-display/src/publish.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-display/src/placement.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-display/tests/desktop.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-wayland/tests/native.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [
+        "MG10"
+      ],
+      "trigger": "An output changes scale",
+      "expected": "Native size, text and pointer coordinates agree.",
+      "edge_cases": "Negative origins and mixed scales require independent edge rounding.",
+      "rust_plan": "Read back each override after synchronization. Restore matching outputs on failure and leave disconnected preferences intact.",
+      "acceptance": "Switch 100%, 125%, 150%, 175%, 200% and back with two differently scaled outputs.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "dbus-run-session -- cargo test --locked --offline -p hexface-core -p hexface-wm -p hexface-display -- --test-threads=1",
+          "bash tools/check_hexface_wayland.sh"
+        ]
+      }
+    },
+    {
+      "id": "MG14",
+      "area": "M05 · Scaling and color",
+      "behavior": "Panels, popups and hit targets",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "Start uses the physical panel edge. Menu scrolling keeps the last row reachable and shortcuts wrap above the panel.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-panel-4.20.8/panel/panel-window.c",
+          "anchor": 4
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-display/src/placement.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hexface-display/src/placement.rs",
+          "anchor": 2
+        },
+        {
+          "file": "apps/xfce_session/application_panel.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/xfce_session/shell.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-display/tests/desktop.rs",
+          "anchor": 1
+        }
+      ],
+      "depends_on": [
+        "MG07",
+        "MG13"
+      ],
+      "trigger": "A popup opens at a screen edge",
+      "expected": "The menu stays attached and the final control remains visible.",
+      "edge_cases": "Small workareas require scrollable menus and wrapping icons.",
+      "rust_plan": "Fit measured menus to the active output and use half-open hit regions. The shared layout runs independently of the full shell.",
+      "acceptance": "Verify the Start menu meets the panel at 3835×2021 and shortcuts wrap above the panel at 1280×800.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "dbus-run-session -- cargo test --locked --offline -p hexface-core -p hexface-wm -p hexface-display -- --test-threads=1"
+        ]
+      }
+    },
+    {
+      "id": "MG15",
+      "area": "M05 · Scaling and color",
+      "behavior": "Unified color profiles",
+      "status": "existing",
+      "priority": "P1",
+      "contract_kind": "hextk-extension",
+      "comment": "PNG decoding keeps straight alpha in sRGB. Output profiles apply once. Invalid profiles return recoverable errors.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-settings-4.20.5/dialogs/color-settings/main.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-display/src/color.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-display/src/color.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hexface-wm/src/manager.rs",
+          "anchor": 6
+        },
+        {
+          "file": "apps/hexface/src/color_policy/render.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-display/tests/desktop.rs",
+          "anchor": 2
+        },
+        {
+          "file": "hexface-display/tests/desktop.rs",
+          "anchor": 3
+        }
+      ],
+      "depends_on": [
+        "MG13"
+      ],
+      "trigger": "A monitor profile changes",
+      "expected": "Wallpaper and compositor output use the correct target profile.",
+      "edge_cases": "Invalid metadata must give a recoverable error.",
+      "rust_plan": "Use the decoded working pixels for previews. Encode X11 output once and leave Wayland device conversion to the compositor.",
+      "acceptance": "Compare pixel samples after profile changes. Check missing and unsupported profiles without crashes.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "dbus-run-session -- cargo test --locked --offline -p hexface-core -p hexface-wm -p hexface-display -- --test-threads=1"
+        ]
+      }
+    },
+    {
+      "id": "MG16",
+      "area": "M06 · Separate Wayland support",
+      "behavior": "Optional system package",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "The X11 workspace excludes Wayland. The separate build verifies the installed add-on and rejects local replacements.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/wayland-1.24.0/protocol/wayland.xml",
+          "anchor": 1
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "tools/build_hexface.py",
+          "anchor": 2
+        },
+        {
+          "file": "tools/build_hexface.py",
+          "anchor": 3
+        },
+        {
+          "file": "Cargo.toml",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-wayland/Cargo.toml",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "tests/test_hexface_sdk_cache.py",
+          "anchor": 0
+        },
+        {
+          "file": "tests/test_hexface_sdk_cache.py",
+          "anchor": 1
+        }
+      ],
+      "depends_on": [
+        "MG01"
+      ],
+      "trigger": "A machine lacks the Wayland add-on",
+      "expected": "The X11 desktop still builds and starts.",
+      "edge_cases": "A missing optional package cannot silently change a requested Wayland session.",
+      "rust_plan": "Check the package file list, hashes and resolved Cargo graph. Each build mode has a separate artifact receipt.",
+      "acceptance": "Build with and without the system add-on. Reject local toolkit replacements in both cases.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "python3 -B tests/test_hexface_sdk_cache.py",
+          "python3 -B tools/build_hexface.py --x11",
+          "python3 -B tools/build_hexface.py --wayland"
+        ]
+      }
+    },
+    {
+      "id": "MG17",
+      "area": "M06 · Separate Wayland support",
+      "behavior": "Native surfaces and input",
+      "status": "existing",
+      "priority": "P1",
+      "contract_kind": "hextk-extension",
+      "comment": "Native layers, overlays, menus, clipboard and input follow current compositor geometry and retire stale surfaces.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/wlroots-0.19.2/protocol/wlr-layer-shell-unstable-v1.xml",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-wayland/src/lib.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-wayland/src/lib.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hexface-wayland/src/lib.rs",
+          "anchor": 2
+        },
+        {
+          "file": "hexface-wayland/src/lib.rs",
+          "anchor": 3
+        },
+        {
+          "file": "hexface-wayland/src/main.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-wayland/tests/native.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hexface-wayland/tests/native.rs",
+          "anchor": 2
+        },
+        {
+          "file": "hexface-wayland/tests/native.rs",
+          "anchor": 3
+        }
+      ],
+      "depends_on": [
+        "MG16",
+        "MG13"
+      ],
+      "trigger": "A Wayland client maps a surface",
+      "expected": "Inputs and buffers follow the compositor’s current output.",
+      "edge_cases": "A seat or output may disappear during a menu interaction.",
+      "rust_plan": "Drive buffers from current configure events. Close affected menus on seat loss and retire layers on output removal.",
+      "acceptance": "Check fractional scale, transforms and seat changes under a private compositor without DISPLAY.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "bash tools/check_hexface_wayland.sh"
+        ]
+      }
+    },
+    {
+      "id": "MG18",
+      "area": "M06 · Separate Wayland support",
+      "behavior": "Launch and activation",
+      "status": "existing",
+      "priority": "P1",
+      "contract_kind": "hextk-extension",
+      "comment": "App Finder requests a token once per fresh press. Core clears inherited launch data before spawning each child.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/libxfce4ui-4.20.2/libxfce4ui/xfce-spawn.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hex-appfinder/wayland.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hex-appfinder/activation.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-core/src/utils/launch.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "hexface-wayland/tests/native.rs",
+          "anchor": 4
+        },
+        {
+          "file": "hexface-wayland/tests/native.rs",
+          "anchor": 5
+        }
+      ],
+      "depends_on": [
+        "MG16"
+      ],
+      "trigger": "App Finder launches a program",
+      "expected": "Only the authorized launch receives an activation token.",
+      "edge_cases": "No valid input receipt means no inherited token.",
+      "rust_plan": "Match the seat receipt to its live surface. Use the same activation code in the Wayland host and App Finder.",
+      "acceptance": "Exercise a fresh input receipt, no token and a stale receipt. Never carry a previous token into a launch.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "bash tools/check_hexface_wayland.sh"
+        ]
+      }
+    },
+    {
+      "id": "MG19",
+      "area": "M07 · Desktop applications and services",
+      "behavior": "Thunar file operations",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "Build the Thunar library for browsing, file transfers, Trash and removable media independently of the GUI.",
+      "source_refs": [
+        {
+          "file": "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-dbus-service.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hexface-thunar/src/lib.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [],
+      "depends_on": [
+        "MG02"
+      ],
+      "trigger": "The file service operates without a desktop",
+      "expected": "File jobs retain their normal progress, rollback and media behavior.",
+      "edge_cases": "A read-only volume or missing device must not lose data.",
+      "rust_plan": "Compile the file engine separately using system URI and bus APIs.",
+      "acceptance": "Run isolated filesystem and storage tests. Record physical drive and cross-volume checks separately.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --offline --locked --no-default-features -p hexface-core -p hexface-thunar -- --test-threads=1",
+          "THUNAR_TEST_SECOND_FS=/dev/shm cargo test --offline --locked -p hexface-thunar --test files cross_volume_move -- --ignored --exact",
+          "THUNAR_TEST_MOUNTED_USB=\"<mounted USB nodes>\" cargo test --offline --locked -p hexface-thunar --test storage mounted_usb_inventory -- --ignored --exact"
+        ]
+      }
+    },
+    {
+      "id": "MG20",
+      "area": "M07 · Desktop applications and services",
+      "behavior": "Thunar and desktop shortcuts",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "Computer, Documents, Trash and Settings open once per double-click at all five desktop scales.",
+      "source_refs": [
+        {
+          "file": "hexface-thunar/upstream/thunar-4.20.7/thunar/thunar-standard-view.c",
+          "anchor": 9
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/xfce_session/shell.rs",
+          "anchor": 1
+        },
+        {
+          "file": "hexface-thunar/desktop/shortcuts.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-thunar/ui/x11.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/src/lib.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "tools/check_hexface_shortcuts.py",
+          "anchor": 2
+        },
+        {
+          "file": "apps/hexface/tests/desktop_ui.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [
+        "MG19",
+        "MG09",
+        "MG14"
+      ],
+      "trigger": "A shortcut opens a folder",
+      "expected": "One window opens at the correct location and scale.",
+      "edge_cases": "A double click must not produce duplicate windows.",
+      "rust_plan": "Use the installed toolkit for layout and input. Route file shortcuts through Thunar and share the selected scale profile.",
+      "acceptance": "Open Computer, Documents, Trash and Settings at each scale. A double click opens one destination.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "./build.sh --wayland",
+          "python3 -B tools/check_hexface_shortcuts.py"
+        ]
+      }
+    },
+    {
+      "id": "MG21",
+      "area": "M07 · Desktop applications and services",
+      "behavior": "Panel, services and tools",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "Panels use native calendars, spin buttons, menu buttons and drawing areas. Wayland uses its separate SDK.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfce4-panel-4.20.8/plugins/tasklist/tasklist-widget.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "apps/hexface/src/desktop_shell.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/src/desktop_shell.rs",
+          "anchor": 1
+        },
+        {
+          "file": "apps/hexface/src/native_plugins.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/src/desktop_notifications.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/xfce_session/plugins.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hex-appfinder/completion.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hex-power_management/src/manager/saver/mod.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "apps/hexface/tests/native_plugins.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/tests/panel_tasks.rs",
+          "anchor": 0
+        },
+        {
+          "file": "apps/hexface/tests/desktop_ui.rs",
+          "anchor": 1
+        },
+        {
+          "file": "tools/check_hexface_start_menu.py",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [
+        "MG09",
+        "MG11",
+        "MG14"
+      ],
+      "trigger": "A user starts the desktop",
+      "expected": "Interactive services start with the expected settings.",
+      "edge_cases": "A failed optional plugin must not terminate the session.",
+      "rust_plan": "Use system controls for panel plugins and retain Hexface policies for clocks, menus and services.",
+      "acceptance": "Check task grouping, plugin restarts, notification placement, settings persistence and power actions in isolation. Hover across open Start submenus in both directions. Escape and an outside click must still dismiss the menu.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "cargo test --offline --locked -p hexface --test native_plugins --test panel_tasks --test panel_plugins --test desktop_settings --test settings_device_policy -- --test-threads=1",
+          "cargo test --offline --locked -p hex-power_management",
+          "python3 -B tools/check_hexface_start_menu.py"
+        ]
+      }
+    },
+    {
+      "id": "MG22",
+      "area": "M08 · Packaging and login",
+      "behavior": "Complete desktop bundle",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "The release verifies 20 commands across eight executables before switching generations. A failed upgrade keeps the old one.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xfconf-4.20.0/xfconfd/main.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "tools/build_bundle.py",
+          "anchor": 0
+        },
+        {
+          "file": "tools/build_bundle.py",
+          "anchor": 1
+        },
+        {
+          "file": "apps/hexface/src/main.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "tests/test_bundle_upgrade.py",
+          "anchor": 0
+        },
+        {
+          "file": "tools/test_bundle.py",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [
+        "MG12",
+        "MG15",
+        "MG20",
+        "MG21"
+      ],
+      "trigger": "A complete build succeeds",
+      "expected": "All command aliases reference the intended programs.",
+      "edge_cases": "A partial build must never replace an earlier complete generation.",
+      "rust_plan": "Verify both installed packages and lockfiles for dual builds. Check dispatch, hashes and link groups before replacing current.",
+      "acceptance": "Verify each dispatch name, inode group and receipt. Simulate a failed upgrade and retain the previous bundle.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "./build.sh --wayland",
+          "./build.sh --check --wayland",
+          "python3 -B tests/test_bundle_upgrade.py"
+        ]
+      }
+    },
+    {
+      "id": "MG23",
+      "area": "M08 · Packaging and login",
+      "behavior": "X11 login and restore",
+      "status": "existing",
+      "priority": "P0",
+      "contract_kind": "hextk-extension",
+      "comment": "The X11 entry starts the native shell and restores window layouts. Physical login screens still need verification.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/xorg-server-21.1.22/hw/xfree86/common/xf86Init.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "tools/stage_hexface_login.py",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-session/native.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-session/installation.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-wm/src/manager/session.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "tools/check_hexface_login.py",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-wm/tests/x11.rs",
+          "anchor": 4
+        },
+        {
+          "file": "apps/hexface/tests/session_installation.rs",
+          "anchor": 0
+        }
+      ],
+      "depends_on": [
+        "MG22"
+      ],
+      "trigger": "A user selects X11 at login",
+      "expected": "The session restores clients and exits cleanly.",
+      "edge_cases": "A failed login must preserve other desktop entries.",
+      "rust_plan": "Stage a separate X session. Start the shell under supervision and hand layout data to the current window manager when ready.",
+      "acceptance": "Verify real display-manager selection and rollback on supported Ubuntu, Mint and Debian installations.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "python3 -B tools/check_hexface_login.py",
+          "cargo test --locked --offline -p hexface-wm --test x11",
+          "cargo test --locked --offline -p hexface --test session_installation"
+        ]
+      }
+    },
+    {
+      "id": "MG24",
+      "area": "M08 · Packaging and login",
+      "behavior": "Wayland login and restore",
+      "status": "existing",
+      "priority": "P1",
+      "contract_kind": "hextk-extension",
+      "comment": "Dedicated Sway sessions restore Thunar and App Finder when saving is enabled. XWayland stays disabled.",
+      "source_refs": [
+        {
+          "file": "reference/upstream/sway-1.11/sway/server.c",
+          "anchor": 0
+        }
+      ],
+      "rust_refs": [
+        {
+          "file": "hex-desktop/wayland_session.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hex-desktop/wayland_restore.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hexface-thunar/ui/host.rs",
+          "anchor": 0
+        },
+        {
+          "file": "hex-desktop/wayland_switcher.rs",
+          "anchor": 0
+        }
+      ],
+      "test_refs": [
+        {
+          "file": "tools/check_hexface_login.py",
+          "anchor": 1
+        }
+      ],
+      "depends_on": [
+        "MG17",
+        "MG18",
+        "MG22"
+      ],
+      "trigger": "A user selects Wayland at login",
+      "expected": "Native clients start and restore without a nested test server.",
+      "edge_cases": "Unavailable compositor protocols must give actionable errors.",
+      "rust_plan": "Only dual builds ship the Sway entry. Check compositor protocols and seat support, supervise the desktop and restore known clients once.",
+      "acceptance": "Verify native login, reconnect and logout without XWayland. Keep optional XWayland coverage separate.",
+      "verification": "scoped-passed",
+      "validation": {
+        "commands": [
+          "python3 -B tools/check_hexface_login.py --sway /usr/bin/sway"
+        ]
+      }
+    }
+  ],
+  "implementation_scoring": {
+    "status_percent": {
+      "existing": 100,
+      "partial": 50,
+      "gap": 0,
+      "retained": 0,
+      "source-needed": 0
+    },
+    "weighting": "equal-per-contract",
+    "testing_counts": false,
+    "basis": "Completed work earns 100%, partial work 50% and planned work 0%.",
+    "denominator": "All 24 migration goals count equally.",
+    "scope": "This score tracks compatibility with the system SDK independently of Xfce feature coverage."
+  },
+  "related_reports": [
+    {
+      "path": "milestones/hexface-native-widgets-milestones.html",
+      "label": "Project-wide native widgets ↗"
+    },
+    {
+      "path": "reports/xfce-rust-behavior-matrix.html",
+      "label": "XFCE behavior matrix ↗"
+    },
+    {
+      "path": "milestones/hexface-core-milestones.html",
+      "label": "Core ↗"
+    },
+    {
+      "path": "milestones/hexface-platform-milestones.html",
+      "label": "Platforms ↗"
+    },
+    {
+      "path": "milestones/hexface-thunar-native-widgets-milestones.html",
+      "label": "Thunar native widgets ↗"
+    }
+  ],
+  "guidance": {
+    "Current build": [
+      "Run ./build.sh for X11 or ./build.sh --wayland to include native Wayland. Install libhextk-dev 0.6.0-14 and add libhextk-wayland-dev 0.6.0-2 for the dual build.",
+      "Use ./build.sh --check to verify target/bundle/current. Package maintainers can stage display-manager entries with python3 -B tools/stage_hexface_login.py NEW_DIRECTORY."
+    ],
+    "Package boundaries": [
+      "Keep basic drawing, input, widgets and transport in system HexTk. Hexface owns Xfconf, desktop layout and window-management policy. Wayland is a separate system dependency."
+    ],
+    "How to read progress": [
+      "A completed XFCE port can still need migration. Each row measures implementation on the current system SDK. Expand rows for acceptance checks and source locations."
+    ],
+    "Recorded checks": [
+      "HexTk 0.6.0 passed eight core UI tests and AT-SPI button activation. Xvfb checked menu and tooltip pixels at five scales on the CPU renderer.",
+      "The prebuilt desktop bundle passed all 20 command checks. Earlier private Sway checks covered mixed scales and clipboard. Physical displays remain unverified.",
+      "Xvfb checked all three Verano wallpapers, four shortcuts and titlebar pointers across five scales. Xephyr kept taskbar icons visible from 980×720 to 3836×2038.",
+      "Live panel changes covered 42, 76 and 56 pixels with Thunar open. Private Sway restored Documents and App Finder with SaveOnExit enabled.",
+      "X11 demo runs still log occasional frame and stale-window warnings. The session and window manager both exited normally.",
+      "Physical login screens on Ubuntu, Mint and Debian, real media and interactive authorization remain unverified. The score excludes testing."
+    ]
+  },
+  "presentation": {
+    "title": "Hexface on system HexTk",
+    "browser_title": "Hexface · System HexTk migration",
+    "subtitle": "The desktop builds on system HexTk. X11 is the base release and native Wayland uses a separate SDK package.",
+    "summary_heading": "Implementation by milestone",
+    "section_label": "Milestone",
+    "search_placeholder": "Try MG07, Wayland, Xfconf, scaling…",
+    "scoring_note": "This migration has its own score. Tests and hardware checks add no implementation credit.",
+    "focus_cards": [
+      {
+        "area": "M01 · System dependencies and builds",
+        "description": "Verify the installed toolkit and keep application dependencies separate."
+      },
+      {
+        "area": "M07 · Desktop applications and services",
+        "description": "Thunar, the panel, settings and power services share system HexTk controls."
+      },
+      {
+        "area": "M08 · Packaging and login",
+        "description": "Twenty commands share eight executables. The release can stage separate X11 and Wayland login entries."
+      }
+    ]
+  },
+  "validation_summary": {
+    "date": "2026-12-14",
+    "testing_counts": false,
+    "scope": "Isolated application, bundle, X11 and native Wayland checks. Physical display managers and hardware remain unverified.",
+    "passed": {
+      "hexface-core": 50,
+      "hexface-thunar": 81,
+      "build_helper": 7,
+      "hexface-wm": 13,
+      "hexface-display": 4,
+      "hexface-wayland": 1,
+      "shortcut_cases": 20,
+      "plugin_recovery": 8,
+      "bundle_commands": 20,
+      "failed_upgrade": 1,
+      "start_menu_scales": 3
+    },
+    "native_widgets": {
+      "date": "2026-12-15",
+      "core_ui": 8,
+      "menu_and_tooltip": 2,
+      "menu_scales": 3,
+      "atspi_activation": true,
+      "renderer": "Xvfb CPU"
+    }
+  },
+  "system_build": {
+    "sdk_source_sha256": "3aa58f7a8a035b522929ba3cbd0e7faad7e6ad1878f388d19c880a2c8215ca0a",
+    "sdk_manifest": "/usr/lib/x86_64-linux-gnu/hextk/Cargo.toml",
+    "sdk_manifest_sha256": "121b2a70c7b81fd434f4f6431fb0a2a8a48771ca5948838ebb231a251f85f7c3",
+    "cargo_lock_sha256": "24cfab25748d060d1e01697c35aaf92a9882a124f4601102ed5d1c4f81c34e63",
+    "package": "libhextk-dev",
+    "package_version": "0.6.0-14",
+    "artifacts": [
+      "hex-appfinder",
+      "hex-desktop",
+      "hex-desktop-settings",
+      "hex-power-manager",
+      "hex-power-manager-settings",
+      "hex-screensaver",
+      "hex-screensaver-command",
+      "hex-screensaver-settings",
+      "hexconf",
+      "hexconfd",
+      "hexface-kiosk-query",
+      "hexface-notifications",
+      "hexface-notifications-settings",
+      "hexface-platform",
+      "hexface-session-logout",
+      "hexface-session-settings",
+      "hexface-thunar",
+      "hexface-wm",
+      "hextk-desktop-session",
+      "hextk-display-scaling"
+    ],
+    "desktop_bundle": true,
+    "wayland": {
+      "manifest": "/usr/share/hextk/rust-vendor/hextk-wayland-0.6.0/Cargo.toml",
+      "package": "libhextk-wayland-dev",
+      "source": "60fb13f3b63b3fdc347e3fed6147e6702c5350b1eaf827ad9f6d0077af957cc2",
+      "version": "0.6.0-2"
+    },
+    "bundle_receipt_sha256": "f0d9181ed931b32f0321bf9bbfc0e5fc1361a1f40aea08380ae6d5f4b2509abd",
+    "sdk_archive": "/usr/lib/x86_64-linux-gnu/hextk/libhex_toolkit.rlib",
+    "sdk_archive_sha256": "2525abbb780f09814eb01f706adac004cd672b5d91f19e9bf9b0df0270ae5229",
+    "sdk_linkage": "static",
+    "sdk_package": "libhextk-dev",
+    "sdk_version": "0.6.0-14"
+  }
+}

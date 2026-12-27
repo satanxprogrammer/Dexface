@@ -5,6 +5,8 @@
 //! bindings. Window-system and renderer integrations live in separate crates,
 //! keeping the core usable in tests, headless tools, and low-memory sessions.
 
+pub mod raster;
+
 use std::fmt;
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Hash)]

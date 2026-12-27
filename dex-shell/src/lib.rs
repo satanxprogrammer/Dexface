@@ -70,7 +70,7 @@ impl ShellLayout {
 pub enum ShellEvent {
     OpenLauncher, CloseLauncher, SearchChanged(String), Launch(String),
     FocusWindow(u64), MinimizeWindow(u64), ToggleMaximize(u64),
-    SwitchWorkspace(u8), SettingsChanged(ShellSettings),
+    SwitchWorkspace(u8), OpenSettings, CloseSettings, SettingsChanged(ShellSettings),
 }
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum ShellEffect { LaunchApplication(String), FocusWindow(u64), MinimizeWindow(u64), MaximizeWindow(u64), PersistSettings(ShellSettings) }
@@ -79,13 +79,13 @@ pub enum ShellEffect { LaunchApplication(String), FocusWindow(u64), MinimizeWind
 pub struct DexShell {
     pub settings:ShellSettings, pub apps:Vec<AppEntry>, pub windows:Vec<Window>,
     pub workspaces:Vec<Workspace>, pub active_workspace:u8,
-    pub launcher_open:bool, pub search:String,
+    pub launcher_open:bool, pub settings_open:bool, pub search:String,
 }
 impl Default for DexShell {
     fn default()->Self {
         Self { settings:ShellSettings::default(), apps:Vec::new(), windows:Vec::new(),
             workspaces:(1..=4).map(|index|Workspace{index,name:format!("Workspace {index}")}).collect(),
-            active_workspace:1, launcher_open:false, search:String::new() }
+            active_workspace:1, launcher_open:false, settings_open:false, search:String::new() }
     }
 }
 impl DexShell {
@@ -97,8 +97,10 @@ impl DexShell {
     }
     pub fn dispatch(&mut self,event:ShellEvent)->Option<ShellEffect> {
         match event {
-            ShellEvent::OpenLauncher=>{self.launcher_open=true;None}
+            ShellEvent::OpenLauncher=>{self.launcher_open=true;self.settings_open=false;None}
             ShellEvent::CloseLauncher=>{self.launcher_open=false;self.search.clear();None}
+            ShellEvent::OpenSettings=>{self.settings_open=true;self.launcher_open=false;None}
+            ShellEvent::CloseSettings=>{self.settings_open=false;None}
             ShellEvent::SearchChanged(v)=>{self.search=v;None}
             ShellEvent::Launch(id)=>Some(ShellEffect::LaunchApplication(id)),
             ShellEvent::FocusWindow(id)=>{for w in &mut self.windows{w.focused=w.id==id;}Some(ShellEffect::FocusWindow(id))}
@@ -142,7 +144,60 @@ impl DexShell {
             }
         }
 
-        if self.launcher_open {
+        if self.settings_open {
+            let width = screen.width.min(560);
+            let height = screen.height.min(480);
+            let x = screen.width.saturating_sub(width) / 2;
+            let y = screen.height.saturating_sub(height) / 2;
+            let panel = Rect::new(x as i32, y as i32, width, height);
+            frame.fill(panel, palette.surface, 12);
+            frame.stroke(panel, palette.border, 1, 12);
+            frame.text(
+                Point { x: panel.origin.x.saturating_add(24), y: panel.origin.y.saturating_add(38) },
+                "DEXFACE SETTINGS",
+                palette.text,
+                16,
+            );
+            frame.text(
+                Point { x: panel.origin.x.saturating_add(24), y: panel.origin.y.saturating_add(62) },
+                "PERSONALIZE YOUR DESKTOP",
+                palette.muted_text,
+                10,
+            );
+
+            let appearance = match self.settings.appearance {
+                Appearance::Dark => "DARK",
+                Appearance::Light => "LIGHT",
+                Appearance::System => "SYSTEM",
+            };
+            let position = match self.settings.panel_position {
+                PanelPosition::Top => "TOP",
+                PanelPosition::Bottom => "BOTTOM",
+                PanelPosition::Left => "LEFT",
+                PanelPosition::Right => "RIGHT",
+            };
+            let accent = format!("#{:02X}{:02X}{:02X}", self.settings.accent.red, self.settings.accent.green, self.settings.accent.blue);
+            let rows = [
+                ("Appearance", appearance.to_owned()),
+                ("Accent colour", accent),
+                ("Panel position", position.to_owned()),
+                ("Panel size", format!("{} PX", self.settings.panel_size)),
+                ("Show seconds", if self.settings.show_seconds { "ON" } else { "OFF" }.to_owned()),
+                ("Animations", if self.settings.animations { "ON" } else { "OFF" }.to_owned()),
+                ("Reduce transparency", if self.settings.reduce_transparency { "ON" } else { "OFF" }.to_owned()),
+            ];
+            for (index, (label, value)) in rows.iter().enumerate() {
+                let row_y = panel.origin.y.saturating_add(104).saturating_add((index as i32).saturating_mul(44));
+                frame.text(Point { x: panel.origin.x.saturating_add(24), y: row_y }, *label, palette.text, 13);
+                frame.text(Point { x: panel.origin.x.saturating_add(width as i32).saturating_sub(150), y: row_y }, value.clone(), palette.muted_text, 12);
+                frame.commands.push(dextk::PaintCommand::Line {
+                    from: Point { x: panel.origin.x.saturating_add(24), y: row_y.saturating_add(12) },
+                    to: Point { x: panel.origin.x.saturating_add(width as i32).saturating_sub(24), y: row_y.saturating_add(12) },
+                    color: palette.border,
+                    width: 1,
+                });
+            }
+        } else if self.launcher_open {
             let width = screen.width.min(440);
             let height = screen.height.min(520);
             let x = screen.width.saturating_sub(width) / 2;
@@ -175,6 +230,24 @@ mod tests {
         let frame = shell.render_frame(Size { width: 1280, height: 720 });
         assert!(frame.commands.iter().any(|command| matches!(command, dextk::PaintCommand::Text { value, .. } if value == "Files")));
         assert!(frame.commands.iter().any(|command| matches!(command, dextk::PaintCommand::StrokeRect { .. })));
+    }
+
+    #[test]
+    fn settings_frame_shows_current_preferences() {
+        let mut shell = DexShell::default();
+        shell.dispatch(ShellEvent::OpenSettings);
+        let frame = shell.render_frame(Size { width: 1280, height: 720 });
+        assert!(frame.commands.iter().any(|command| matches!(command, dextk::PaintCommand::Text { value, .. } if value == "DEXFACE SETTINGS")));
+        assert!(frame.commands.iter().any(|command| matches!(command, dextk::PaintCommand::Text { value, .. } if value == "BOTTOM")));
+    }
+
+    #[test]
+    fn opening_launcher_closes_settings() {
+        let mut shell = DexShell::default();
+        shell.dispatch(ShellEvent::OpenSettings);
+        shell.dispatch(ShellEvent::OpenLauncher);
+        assert!(!shell.settings_open);
+        assert!(shell.launcher_open);
     }
 
     #[test] fn oversized_panel_is_clamped_to_screen() {

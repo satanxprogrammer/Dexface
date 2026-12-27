@@ -6,7 +6,7 @@ use std::num::NonZeroU32;
 use std::sync::Arc;
 
 use dex_shell::{DexShell, ShellEvent, settings::SettingsStore};
-use dextk::{RasterBuffer, Size};
+use dextk::{raster::RasterBuffer, Size};
 use softbuffer::{Context, Surface};
 use winit::{
     application::ApplicationHandler,

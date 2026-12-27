@@ -1,2 +1,0 @@
-[patch.crates-io]
-hex-toolkit = { path = "/usr/lib/x86_64-linux-gnu/hextk" }

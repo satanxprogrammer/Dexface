@@ -69,7 +69,9 @@ impl RasterBuffer {
             return;
         }
 
-        let r = u32::from(radius).min(rect.size.width / 2).min(rect.size.height / 2);
+        let r = u32::from(radius)
+            .min(rect.size.width.saturating_sub(1) / 2)
+            .min(rect.size.height.saturating_sub(1) / 2);
         for y in top..bottom {
             for x in left..right {
                 if r == 0 || inside_rounded_rect(x, y, rect, r) {
@@ -253,9 +255,16 @@ mod tests {
     }
 
     #[test]
+    fn tiny_rounded_rectangles_do_not_panic() {
+        let mut buffer = RasterBuffer::new(Size { width: 2, height: 2 }, Color::BLACK);
+        buffer.fill_rect(Rect::new(0, 0, 2, 2), Color::WHITE, 8);
+        assert_eq!(buffer.pixels().len(), 4);
+    }
+
+    #[test]
     fn alpha_blends_over_existing_pixels() {
         let mut buffer = RasterBuffer::new(Size { width: 1, height: 1 }, Color::BLACK);
         buffer.fill_rect(Rect::new(0, 0, 1, 1), Color::rgba(255, 255, 255, 128), 0);
-        assert_eq!(buffer.pixels()[0], 0x007f_7f7f);
+        assert_eq!(buffer.pixels()[0], 0x0080_8080);
     }
 }

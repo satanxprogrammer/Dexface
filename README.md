@@ -1,34 +1,46 @@
 # Dexface
 
-Dexface is an independent Rust desktop environment focused on a restrained, customizable interface and efficient use of system resources.
+Dexface is a lightweight, Rust-first desktop project with a restrained
+monochrome visual direction and a Hyprland-inspired workflow.
 
-The project is being rebuilt in stages from an LGPL-licensed upstream desktop codebase. Upstream copyright notices and license terms are retained. The goal is to replace inherited toolkit coupling with native Dexface components while preserving useful desktop functionality.
+## Active Rust foundation
 
-## Design
+- **DexTK** (`dextk/`) — dependency-free UI primitives, event dispatch,
+  drawing commands, and a small CPU rasterizer.
+- **DexShell** (`dex-shell/`) — desktop state, panel layout, launcher/settings
+  surfaces, workspace model, and persistent preferences.
+- **Dex Display** (`dex-display/`) — the first native graphical session,
+  using winit for a Wayland/X11 client window and softbuffer for CPU
+  framebuffer presentation.
 
-- **DexTK** — backend-neutral Rust UI primitives and monochrome theme system.
-- **DexShell** — panel, launcher, window and workspace state.
-- **DexCore** — session, settings, configuration and desktop services.
-- **DexApps** — native desktop applications.
-
-The visual direction is black and white by default, with optional accent colors, compact spacing, configurable panel placement, wallpaper and icon themes. Performance work prioritizes bounded allocations, low idle activity, lazy optional services, and measured rendering.
-
-## Current status
-
-The active root Cargo workspace contains the independent `dextk` and `dex-shell` crates. The inherited Hexface components remain in the repository for staged migration, but are deliberately excluded from the default build because they still depend on a system-installed HexTk SDK. Dexface now has a persistent settings store and a `dex-settings` command-line preferences utility. This is a functional foundation, not yet a complete graphical desktop session or compositor.
-
-## Build and test
-
-From the repository root:
+## Run the graphical session
 
 ```sh
-cargo test --workspace
-cargo run -p dex-shell --bin dex-settings -- show
-cargo run -p dex-shell --bin dex-settings -- set appearance light
-cargo run -p dex-shell --bin dex-settings -- set panel_position left
-cargo run -p dex-shell --bin dex-settings -- reset
+cargo run -p dex-display --bin dex-session
 ```
 
-Preferences are stored in `$XDG_CONFIG_HOME/dexface/settings.conf`, or `~/.config/dexface/settings.conf` when XDG_CONFIG_HOME is not set.
+Keyboard shortcuts: `F1` opens the launcher, `F2` opens settings, and
+`Escape` closes the active overlay.
+
+The session renders the actual DexTK/DexShell frame in a native window. It is
+a client application, not yet a full Wayland compositor or layer-shell desktop.
+
+## Settings
+
+```sh
+cargo run -p dex-shell --bin dex-settings -- show
+cargo run -p dex-shell --bin dex-settings -- set appearance light
+cargo run -p dex-shell --bin dex-settings -- set panel_position top
+```
+
+Preferences are stored under `$XDG_CONFIG_HOME/dexface/settings.conf`, or
+`$HOME/.config/dexface/settings.conf`.
+
+## Current limitations
+
+Pointer-driven controls, application launching, wallpaper and icon-theme
+loading, layer-shell integration, and compositor/window management are still
+being migrated. The inherited Hexface/HexTk tree remains available for staged
+porting and retains its required licensing notices.
 
 See [DEXFACE_REWRITE.md](DEXFACE_REWRITE.md) for the migration plan.

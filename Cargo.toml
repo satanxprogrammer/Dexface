@@ -2,8 +2,8 @@
 # Hexface/HexTk source tree. Legacy components remain available for staged
 # migration, but are not pulled into the default build.
 [workspace]
-members = ["dextk", "dex-shell"]
-default-members = ["dextk", "dex-shell"]
+members = ["dextk", "dex-shell", "dex-display"]
+default-members = ["dextk", "dex-shell", "dex-display"]
 resolver = "3"
 
 [workspace.package]
